@@ -91,6 +91,10 @@ NIVELES = [
     },
 ]
 
+EXPLICACION = ("<p><strong>¿Para qué sirve el juego?</strong> Para saber de qué temas tenemos que preguntarte y cuánto: "
+               "lo que coloques en «nada» no saldrá; en «poco», te haremos una pregunta general; en «regular», "
+               "dos más concretas; y en «mucho», tres que van más al fondo.</p>")
+
 GRADOS = {"poco": 1, "regular": 2, "mucho": 3}
 
 
@@ -161,9 +165,14 @@ def pagina_examen(plantilla, n):
     titulo = f"Examen de conciencia para {n['para']} · yomeconfieso"
     s = cabecera(s, titulo, f"Examen de conciencia interactivo para {n['para']}.", "2-examen" + suf)
     s = sub1(r'<p class="yc-sub">[^<]*</p>', f'<p class="yc-sub">Para {n["para"]}</p>', s)
-    intro = "".join(f"<p>{p}</p>" for p in n["intro"])
+    intro = "".join(f"<p>{p}</p>" for p in n["intro"]) + EXPLICACION
     s = sub1(r'(?<=<div class="yc-texto yc-lectura" id="examenIntro">).*?(?=<button type="button" class="yc-boton yc-boton-izq" id="empezarExamen">)',
              intro, s)
+    # «Ir directamente a las preguntas», justo después de «Comenzar»
+    s = re.sub(r'<p class="examen-directo">.*?</p>', "", s)
+    s = sub1(r'(?<=id="empezarExamen">Comenzar</button>)',
+             f'<p class="examen-directo">¿Prefieres no hacer el juego? '
+             f'<a href="../examen-completo{suf}/">Ir directamente a todas las preguntas</a></p>', s)
     s = sub1(r'(?<=<div class="juego-modal-cabecera"><span>Examen de conciencia · )[^<]*', n["nombre"], s)
     palabras = [p for p, _, _ in n["palabras"]]
     lista = ",\n".join("    " + json.dumps(p, ensure_ascii=False) for p in palabras)
@@ -201,14 +210,57 @@ def pagina_preguntas(plantilla, n):
              resumen, s, re.S)
     return s
 
+def leer_literal():
+    """Examen de San Sebastián Mártir tal cual: {nivel: (introducción, [preguntas])}."""
+    datos, nivel = {}, None
+    for linea in open(os.path.join(RAIZ, "herramientas", "examen-sansebastian.txt"), encoding="utf-8"):
+        linea = linea.strip()
+        if not linea or linea.startswith("#"):
+            continue
+        if linea.startswith("= "):
+            nivel = linea[2:].strip(); datos[nivel] = ["", []]
+        elif linea.startswith("> "):
+            datos[nivel][0] = linea[2:].strip()
+        else:
+            datos[nivel][1].append(linea)
+    return datos
+
+
+JS_DIRECTO = open(os.path.join(RAIZ, "herramientas", "examen-completo.js.html"), encoding="utf-8").read()
+
+
+def pagina_directa(plantilla, n, intro_nivel, preguntas):
+    suf = n["sufijo"]
+    s = rutas(plantilla, suf)
+    s = cabecera(s, f"Examen de conciencia completo para {n['para']} · yomeconfieso",
+                 f"Todas las preguntas del examen de conciencia para {n['para']}.", "examen-completo" + suf)
+    s = sub1(r"<h1>[^<]*</h1></header>", f"<h1>Examen de conciencia para {n['para']}</h1></header>", s)
+    s = sub1(r'(?<=<p class="yc-etiqueta">Parte 1 de 5 · Examen de conciencia · )[^<]*', "Todas las preguntas", s)
+    texto = ('<div class="yc-texto"><p>Aquí tienes todas las preguntas del examen, sin juego. Se trata de examinar nuestra conciencia '
+             'a partir de nuestra última confesión. El fin del examen no es angustiarse con las culpas sino reconocerlas con seriedad '
+             'y confianza en Dios para confesarlas sabiendo que seremos perdonados.</p>'
+             '<p>En cada pregunta marca si te ha pasado “Muchas veces”, “Algunas veces”, “Pocas veces” o “Nunca”. Puedes cambiar '
+             'la respuesta cuando quieras. Lo que marques se guarda solo en este dispositivo y lo verás en el momento de la confesión.</p>'
+             + (f'<p><strong>{intro_nivel}</strong></p>' if intro_nivel else "") + FUENTE.replace("Con preguntas basadas en el", "Preguntas tomadas del") +
+             f'<p class="yc-mini"><a href="../2-examen{suf}/">Prefiero hacer el juego de selección</a></p></div>')
+    s = sub1(r'<div class="yc-texto"><p>Vamos con las preguntas.*?</div>\n', texto + "\n", s, re.S)
+    s = sub1(r'<button class="start" onclick="iniciarChat\(\)">INICIAR CHAT</button>\n', '<p id="contador" class="yc-mini" style="padding:0 24px"></p>\n', s)
+    preguntas = [q[0].upper() + q[1:] for q in preguntas]
+    js = JS_DIRECTO.replace("__PREGUNTAS__", json.dumps(preguntas, ensure_ascii=False))
+    s = sub1(r"<script>\nfunction centrar.*?</script>", js.strip(), s, re.S)
+    return s
+
+
 if __name__ == "__main__":
     examen = leer("2-examen-jovenes")
     preguntas = leer("3-preguntas-jovenes")
     datos = leer_examenes()
+    literal = leer_literal()
     assert set(datos) == {n["nombre"] for n in NIVELES}, sorted(datos)
     for n in NIVELES:
         n["palabras"] = datos[n["nombre"]]
         escribir("2-examen" + n["sufijo"], pagina_examen(examen, n))
         escribir("3-preguntas" + n["sufijo"], pagina_preguntas(preguntas, n))
+        escribir("examen-completo" + n["sufijo"], pagina_directa(preguntas, n, *literal[n["nombre"]]))
         print("ok", n["nombre"], len(n["palabras"]), "palabras",
               6 * len(n["palabras"]), "preguntas")

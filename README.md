@@ -12,6 +12,7 @@ Web [www.yomeconfieso.es](https://www.yomeconfieso.es): guía para el examen de 
   3. Propósito de la enmienda — `proposito/`
   4. Decir los pecados al confesor — `5-ayudas/` (antes de entrar) y `6-paso-a-paso/`
   5. Cumplir la penitencia — `7-final/`
+- «Ir directamente a todas las preguntas»: `examen-completo*/`, con el examen de San Sebastián Mártir tal cual (`herramientas/examen-sansebastian.txt`); cada pregunta se responde con su frecuencia y se guarda para la confesión
 - `contacto/`
 - `0-intro/`, `0-dudas/`, `1-prepara/`, `4-dos-cosas/` — redirecciones a las páginas nuevas
 - `css/estilo.css` — diseño común · `js/` — cartas, parroquias y funciones comunes
