@@ -7,3 +7,4 @@ python3 herramientas/mejoras_juego.py
 python3 herramientas/mejoras_chat.py
 python3 herramientas/mejoras_cartas.py
 python3 herramientas/mejoras_paso.py
+python3 herramientas/niveles.py

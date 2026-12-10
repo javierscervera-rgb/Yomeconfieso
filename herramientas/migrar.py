@@ -493,9 +493,12 @@ def construir_dolor_y_proposito():
 def construir_comenzar():
     examenes = "".join(
         f'<a class="yc-examen" href="/{slug}/"><span><strong>{t}</strong><small>{sub}</small></span>{ICONO_FLECHA}</a>'
-        for slug, t, sub in [("2-examen", "Adultos", "Más de 30 años"),
+        for slug, t, sub in [("2-examen-primaria", "Niños", "Hasta 14 años"),
                              ("2-examen-jovenes", "Jóvenes", "De 15 a 30 años"),
-                             ("2-examen-primaria", "Chicos y chicas", "De 10 a 15 años")])
+                             ("2-examen-novios", "Novios", "Preparando el matrimonio"),
+                             ("2-examen", "Adultos", "Más de 30 años"),
+                             ("2-examen-matrimonios", "Matrimonios", "Esposos y padres"),
+                             ("2-examen-abuelos", "Abuelos", "Mayores")])
     cuerpo = f"""<div class="yc-texto yc-lectura">
   <p>Empezamos por la primera de las cinco partes de la confesión: el <strong>examen de conciencia</strong>.</p>
   <p>Examinar la conciencia es mirar con calma tu vida a la luz del amor de Dios para reconocer en qué le has fallado a Él, a los demás y a ti mismo desde tu última confesión. No se trata de agobiarte, sino de ver con sinceridad lo que hay en tu corazón para poder ponerlo en manos de Dios.</p>
