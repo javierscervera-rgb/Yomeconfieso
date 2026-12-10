@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/estilo.css?v=466a6731">
+<link rel="stylesheet" href="../css/estilo.css?v=e19ea0a5">
 </head>
 <body class="yc">
 <aside class="yc-cuadro">
@@ -34,7 +34,7 @@
   </header>
   <main class="yc-principal">
 <header class="yc-titular"><nav class="yc-pasos" aria-label="Las cinco partes de la confesión"><ol><li class="activo"><span class="yc-num">1</span><span class="yc-nom">Examen de conciencia</span></li><li class=""><span class="yc-num">2</span><span class="yc-nom">Dolor de los pecados</span></li><li class=""><span class="yc-num">3</span><span class="yc-nom">Propósito de la enmienda</span></li><li class=""><span class="yc-num">4</span><span class="yc-nom">Decir los pecados al confesor</span></li><li class=""><span class="yc-num">5</span><span class="yc-nom">Cumplir la penitencia</span></li></ol></nav><p class="yc-etiqueta">Parte 1 de 5 · Examen de conciencia · Preguntas</p><h1>Algunas preguntas para jóvenes como tú</h1></header>
-<div class="yc-texto"><p>Vamos con las preguntas sobre la lista 📋 que has ordenado antes.&nbsp;</p><p>En cada pregunta piensa, desde la última vez que te has confesado, si has cometido ese pecado “Muchas veces”, “Algunas veces”, “Pocas veces” o “Nunca”. Cada vez que selecciones la frecuencia de una pregunta saldrá la siguiente y así hasta completar todas.</p><p>Al finalizar verás un botón para continuar con tu preparación.</p></div>
+<div class="yc-texto"><p>Vamos con las preguntas sobre la lista 📋 que has ordenado antes.&nbsp;</p><p>En cada pregunta piensa, desde la última vez que te has confesado, si has cometido ese pecado “Muchas veces”, “Algunas veces”, “Pocas veces” o “Nunca”. Cada vez que selecciones la frecuencia de una pregunta saldrá la siguiente y así hasta completar todas.</p><p>Al finalizar verás un botón para continuar con tu preparación.</p><p class="yc-mini">Con preguntas basadas en el examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p><p class="yc-mini">Con preguntas basadas en el examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p></div>
 <div class="pagina">
 <style>
 .pagina #chat {
@@ -186,15 +186,15 @@ const preguntasMap = {
 "Sin Dios": {
   0: [],
   1: ["He dudado o negado las verdades de la fe católica."],
-  2: ["He dudado o negado las verdades de la fe católica.", "He rezado poco sin atención o solo cuando necesito algo."],
-  3: ["He dudado o negado las verdades de la fe católica.", "He rezado poco, sin atención, solo cuando necesito algo o he descuidado mi relación con Dios.", "Hay muchas personas, cosas o actividades más importantes para mí que Dios."]
+  2: ["He puesto en peligro mi fe con lecturas o contenidos contrarios a la fe católica.", "He rezado poco sin atención o solo cuando necesito algo."],
+  3: ["He asistido a reuniones de sectas que no son católicas.", "He rezado poco, sin atención, solo cuando necesito algo o he descuidado mi relación con Dios.", "Hay muchas personas, cosas o actividades más importantes para mí que Dios."]
 },
 
 "Idolatría": {
   0: [],
   1: ["He puesto a otras personas o cosas por delante de Dios (ídolos, supersticiones, horóscopos)."],
   2: ["He puesto a otras personas o cosas por delante de Dios (ídolos, supersticiones, horóscopos).", "He convertido a personas en ídolos."],
-  3: ["Convierto a personas o cosas en ídolos (amigos, pareja, trabajo, dinero, etc.).", "He sido supersticioso, he practicado adivinación, horóscopos o creído en energías.", "He dado a criaturas el lugar que solo corresponde a Dios."]
+  3: ["Convierto a personas o cosas en ídolos (amigos, pareja, trabajo, dinero, etc.).", "He sido supersticioso, he practicado el espiritismo, la adivinación, los horóscopos o he creído en energías.", "He dado a criaturas el lugar que solo corresponde a Dios."]
 },
 
 "Irreverencia": {
@@ -214,7 +214,7 @@ const preguntasMap = {
 "Sin Misa": {
   0: [],
   1: ["He faltado a Misa los domingos o fiestas sin razón grave."],
-  2: ["He faltado a Misa los domingos o fiestas sin razón grave.", "Me distraigo y le doy poca importancia a la Misa en mi vida."],
+  2: ["No he cumplido los días de ayuno y abstinencia.", "Me distraigo y le doy poca importancia a la Misa en mi vida."],
   3: ["He faltado a Misa los domingos o fiestas de precepto sin razón grave.", "Le quito a la Misa la importancia que tiene.", "He dejado de ir a Misa por pereza, comodidad o planes personales."]
 },
 
@@ -222,7 +222,7 @@ const preguntasMap = {
   0: [],
   1: ["He asistido a Misa con distracción o sin respeto."],
   2: ["Hago con desgana y distraídamente las cosas que se refieren a Dios.", "He comulgado sin estar confesado o sin respeto."],
-  3: ["He asistido a Misa distraído, sin respeto o con prisas.", "He comulgado sin preparación, en pecado mortal o sin respeto.", "He hecho las cosas de Dios con desgana o sin atención."]
+  3: ["He asistido a Misa distraído, sin respeto o con prisas.", "He comulgado sin preparación, en pecado mortal o sin respeto.", "He callado por vergüenza algún pecado mortal en la confesión."]
 },
 
 "Desobediencia": {
@@ -256,7 +256,7 @@ const preguntasMap = {
 "Impureza": {
   0: [],
   1: ["He realizado actos impuros solo o con otras personas."],
-  2: ["He realizado actos impuros solo o con otras personas (masturbación, relaciones sexuales).", "No he vivido la castidad."],
+  2: ["He realizado actos impuros solo o con otras personas (masturbación, relaciones sexuales).", "He tomado píldoras anticonceptivas o usado preservativos."],
   3: ["No he vivido la castidad como corresponde a mi estado de vida.", "He realizado actos impuros solo o con otras personas (masturbación, relaciones fuera del matrimonio).", "He incitado a otros a pecar contra la pureza."]
 },
 
@@ -271,7 +271,7 @@ const preguntasMap = {
   0: [],
   1: ["He robado, dañado o tomado lo que no es mío."],
   2: ["He tomado o dañado cosas que no son mías.", "No he devuelto lo prestado o encontrado."],
-  3: ["He tomado o dañado cosas que no son mías.", "Me he quedado lo prestado o lo que he encontrado sin tratar de devolverlo.", "He evadido impuestos o no he sido justo en cuestiones económicas."]
+  3: ["No he restituido ni reparado el daño causado.", "Me he quedado lo prestado o lo que he encontrado sin tratar de devolverlo.", "He evadido impuestos o no he sido justo en cuestiones económicas."]
 },
 
 "Avaricia": {
@@ -298,7 +298,7 @@ const preguntasMap = {
 "Impureza mental": {
   0: [],
   1: ["He consentido pensamientos o deseos impuros."],
-  2: ["He consentido pensamientos, deseos o miradas impuras.", "He tenido pensamientos o deseos impuros voluntarios."],
+  2: ["He consentido pensamientos, deseos o miradas impuras.", "He tenido conversaciones vulgares o impuras."],
   3: ["He consentido pensamientos, deseos o miradas impuras voluntariamente.", "Consentido en mi imaginación fantasías impuras de forma deliberada.", "He jugado con las tentaciones contra la pureza en mi mente."]
 },
 
@@ -321,6 +321,13 @@ const preguntasMap = {
   1: ["He sido ambicioso, orgulloso o he deseado lo que no me pertenece."],
   2: ["Soy arrogante, ambicioso o quiero siempre estar primero.", "Me cuesta perdonar, renunciar a mis cosas o ser generoso."],
   3: ["He deseado lo que no es mío (bienes, posición, pareja, etc.).", "Soy arrogante, ambicioso, desordenado o quiero siempre estar primero.", "Busco ser el centro de atención, me cuesta perdonar y tiendo a justificarme."]
+},
+
+"Aborto": {
+  0: [],
+  1: ["He colaborado de alguna forma en un aborto."],
+  2: ["He aconsejado o facilitado un aborto.", "He usado la píldora del día después."],
+  3: ["He abortado o he practicado un aborto.", "He presionado o pagado para que alguien abortara.", "He callado este pecado en la confesión por miedo o vergüenza."]
 }
 };
 
@@ -409,7 +416,7 @@ function guardarRespuestasBackend() {
 
     Object.entries(respuestasUsuario).forEach(([pregunta, valor]) => {
         if (valor !== "Nunca.") {
-            textoFinal += "• " + valor + " " + pregunta + "\n";
+            textoFinal += "• " + valor.replace(/\.$/, ":") + " " + pregunta + "\n";
         }
     });
 
@@ -509,6 +516,6 @@ function guardarRespuestasBackend() {
   </main>
   <footer class="yc-pie">Esta web te ayuda a prepararte. El perdón lo da el sacerdote en la confesión. · <a href="../saber-mas/#dudas">Dudas</a> · <a href="../contacto/">Contacto</a></footer>
 </div>
-<script src="../js/comun.js?v=3e19dfa9"></script>
+<script src="../js/comun.js?v=66ba2889"></script>
 </body>
 </html>

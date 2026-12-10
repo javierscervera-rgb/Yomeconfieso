@@ -4,14 +4,14 @@
   function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function leer(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 
-  // 1) Recordar la versión del examen (adultos, jóvenes, chicos/as) para que «Examen de conciencia»
+  // 1) Recordar la versión del examen (niños, jóvenes, novios, adultos, matrimonios, abuelos) para que «Examen de conciencia»
   //    en el camino lleve siempre a la misma versión.
-  var m = /\/(2-examen|3-preguntas)(-jovenes|-primaria)?\//.exec(location.pathname);
+  var m = /\/(2-examen|3-preguntas)(-primaria|-jovenes|-novios|-matrimonios|-abuelos)?\//.exec(location.pathname);
   if (m) guardar("variante", m[2] || "");
   var variante = leer("variante");
   if (variante) {
     document.querySelectorAll('a[data-parte="1"]').forEach(function (a) {
-      a.setAttribute("href", a.getAttribute("href").replace(/2-examen(-jovenes|-primaria)?\//, "2-examen" + variante + "/"));
+      a.setAttribute("href", a.getAttribute("href").replace(/2-examen(-primaria|-jovenes|-novios|-matrimonios|-abuelos)?\//, "2-examen" + variante + "/"));
     });
   }
 

@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  var DESCRIPCIONES = {
+  var DESCRIPCIONES = window.DESCRIPCIONES_EXAMEN || {
     // Adultos
     "Sin rezar": "Dejar la oración o rezar con desgana.",
     "Superstición": "Horóscopos, amuletos, buscar la suerte fuera de Dios.",

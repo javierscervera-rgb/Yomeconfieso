@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Examen de conciencia para jóvenes · yomeconfieso</title>
-<meta name="description" content="Examen de conciencia interactivo para jóvenes de 15 a 30 años.">
+<meta name="description" content="Examen de conciencia interactivo para jóvenes.">
 <link rel="canonical" href="https://www.yomeconfieso.es/2-examen-jovenes/">
 <meta property="og:title" content="Examen de conciencia para jóvenes · yomeconfieso">
-<meta property="og:description" content="Examen de conciencia interactivo para jóvenes de 15 a 30 años.">
+<meta property="og:description" content="Examen de conciencia interactivo para jóvenes.">
 <meta property="og:image" content="https://www.yomeconfieso.es/img/abrazo.jpg">
 <meta property="og:locale" content="es_ES">
 <meta name="theme-color" content="#2A2238">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/estilo.css?v=466a6731">
+<link rel="stylesheet" href="../css/estilo.css?v=e19ea0a5">
 </head>
 <body class="yc">
 <aside class="yc-cuadro">
@@ -34,7 +34,7 @@
   </header>
   <main class="yc-principal">
 <header class="yc-titular"><nav class="yc-pasos" aria-label="Las cinco partes de la confesión"><ol><li class="activo"><span class="yc-num">1</span><span class="yc-nom">Examen de conciencia</span></li><li class=""><span class="yc-num">2</span><span class="yc-nom">Dolor de los pecados</span></li><li class=""><span class="yc-num">3</span><span class="yc-nom">Propósito de la enmienda</span></li><li class=""><span class="yc-num">4</span><span class="yc-nom">Decir los pecados al confesor</span></li><li class=""><span class="yc-num">5</span><span class="yc-nom">Cumplir la penitencia</span></li></ol></nav><p class="yc-etiqueta">Parte 1 de 5 · Examen de conciencia · Examen</p><h1>Examen de conciencia</h1><p class="yc-sub">Para jóvenes</p></header>
-<div class="yc-texto yc-lectura" id="examenIntro"><p>El examen de conciencia es parar un momento y mirar tu vida con los ojos de Dios: qué ha ido bien y en qué le has fallado a Él, a los demás o a ti mismo desde tu última confesión.</p><p>Primero colocarás unas palabras según cuánto han estado presentes en tu vida: <strong>mucho, regular, poco o nada</strong>. Con lo que marques te prepararemos después unas preguntas pensadas para ti.</p><p>No le des muchas vueltas: lo importante es ser sincero. Tus respuestas se quedan solo en tu móvil.</p><button type="button" class="yc-boton yc-boton-izq" id="empezarExamen">Comenzar</button></div>
+<div class="yc-texto yc-lectura" id="examenIntro"><p>El examen de conciencia es parar un momento y mirar tu vida con los ojos de Dios: qué ha ido bien y en qué le has fallado a Él, a los demás o a ti mismo desde tu última confesión.</p><p>Primero colocarás unas palabras según cuánto han estado presentes en tu vida: <strong>mucho, regular, poco o nada</strong>. Con lo que marques te prepararemos después unas preguntas pensadas para ti.</p><p>No le des muchas vueltas: lo importante es ser sincero. Tus respuestas se quedan solo en tu móvil.</p><p><strong>¿Para qué sirve el juego?</strong> Para saber de qué temas tenemos que preguntarte y cuánto: lo que coloques en «nada» no saldrá; en «poco», te haremos una pregunta general; en «regular», dos más concretas; y en «mucho», tres que van más al fondo.</p><button type="button" class="yc-boton yc-boton-izq" id="empezarExamen">Comenzar</button><p class="examen-directo">¿Prefieres no hacer el juego? <a href="../examen-completo-jovenes/">Ir directamente a todas las preguntas</a></p></div>
 <div class="yc-texto examen-fin" id="finExamen" hidden><p class="examen-fin-titulo">¡Hecho! Ya has colocado todas las palabras.</p><p>Ahora vienen unas preguntas concretas sobre lo que has marcado.</p><a class="yc-boton yc-boton-izq" href="../3-preguntas-jovenes/">Iniciar chat</a><button type="button" class="examen-repetir" id="repetirExamen">Volver a empezar</button></div>
 <div class="pagina ancha">
 <style>
@@ -301,7 +301,9 @@ Pulsa el botón de aquí 👇🏻 abajo para comenzar: <br><br>
     "Impureza mental",
     "Falta de respeto",
     "Envidia",
-    "Codicia"            ];
+    "Codicia",
+    "Aborto"
+            ];
 
             const FALL_SPEED_NORMAL = 1;
             const SPAWN_INTERVAL    = 3000;
@@ -577,9 +579,10 @@ Pulsa el botón de aquí 👇🏻 abajo para comenzar: <br><br>
   </main>
   <footer class="yc-pie">Esta web te ayuda a prepararte. El perdón lo da el sacerdote en la confesión. · <a href="../saber-mas/#dudas">Dudas</a> · <a href="../contacto/">Contacto</a></footer>
 </div>
-<script src="../js/comun.js?v=3e19dfa9"></script>
-<script>window.PALABRAS_EXAMEN = ["Sin Dios", "Idolatría", "Irreverencia", "Blasfemia", "Sin Misa", "Irrespetuoso con Dios", "Desobediencia", "Irrespetuoso con otros", "Violento", "Imprudente", "Impureza", "Pornografía", "Robo", "Avaricia", "Mentira", "Calumnia", "Impureza mental", "Falta de respeto", "Envidia", "Codicia"];
+<script src="../js/comun.js?v=66ba2889"></script>
+<script>window.PALABRAS_EXAMEN = ["Sin Dios", "Idolatría", "Irreverencia", "Blasfemia", "Sin Misa", "Irrespetuoso con Dios", "Desobediencia", "Irrespetuoso con otros", "Violento", "Imprudente", "Impureza", "Pornografía", "Robo", "Avaricia", "Mentira", "Calumnia", "Impureza mental", "Falta de respeto", "Envidia", "Codicia", "Aborto"];
+window.DESCRIPCIONES_EXAMEN = {"Sin Dios": "Dudar de la fe o acordarme de Dios solo cuando lo necesito.", "Idolatría": "Poner personas, cosas o supersticiones por delante de Dios.", "Irreverencia": "Usar el nombre de Dios sin respeto o jurar sin necesidad.", "Blasfemia": "Insultar o burlarse de Dios y de lo sagrado.", "Sin Misa": "Faltar a Misa el domingo o comulgar sin estar preparado.", "Irrespetuoso con Dios": "Ir a Misa o comulgar distraído y sin respeto.", "Desobediencia": "No obedecer a quien tiene autoridad sobre mí.", "Irrespetuoso con otros": "No respetar a la autoridad ni cumplir con estudio o trabajo.", "Violento": "Herir, insultar o desear el mal a alguien.", "Imprudente": "Poner en peligro mi vida o la de otros.", "Impureza": "Actos impuros, a solas o con otros.", "Pornografía": "Buscar o ver imágenes o vídeos sexuales.", "Robo": "Quedarme con lo ajeno o no ser honrado.", "Avaricia": "Apego al dinero; no compartir pudiendo hacerlo.", "Mentira": "Engañar, fingir o esconder la verdad.", "Calumnia": "Hablar mal de otros, chismes o juicios precipitados.", "Impureza mental": "Consentir pensamientos o deseos impuros.", "Falta de respeto": "No tratar con respeto a las personas del otro sexo.", "Envidia": "Entristecerme por el bien de otros o alegrarme de su mal.", "Codicia": "Desear lo que no me pertenece, ambición desordenada.", "Aborto": "Practicar, aconsejar o facilitar un aborto."};
 window.DESTINO_PREGUNTAS = "../3-preguntas-jovenes/";</script>
-<script src="../js/cartas.js?v=6e57045a"></script>
+<script src="../js/cartas.js?v=59b40bee"></script>
 </body>
 </html>

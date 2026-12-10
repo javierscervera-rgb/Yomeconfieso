@@ -1,0 +1,922 @@
+# Preguntas de los seis exámenes de conciencia de yomeconfieso.es
+#
+# Niños, jóvenes y adultos: las palabras y preguntas de yomeconfieso, completadas con lo que
+# faltaba del examen de la Parroquia San Sebastián Mártir. Novios, matrimonios y abuelos: basadas
+# en el examen de San Sebastián Mártir (https://www.sansebastianmartir.es/confesion#examen).
+#
+# Formato:
+#   = Nivel                      (Niños, Jóvenes, Novios, Adultos, Matrimonios, Abuelos)
+#   * Palabra | descripción      (lo que se ve en el juego y en las cartas)
+#   poco: pregunta               1 pregunta genérica sobre el tema
+#   regular: pregunta            2 preguntas concretas
+#   mucho: pregunta              3 preguntas más incisivas
+# Si se marca «Nada», no se hace ninguna pregunta de esa palabra.
+# Las líneas que empiezan por # no cuentan. Tras editar: ./herramientas/construir.sh
+
+= Niños
+
+* NO REZO | Me olvido de rezar o rezo poco.
+poco: A veces no rezo.
+regular: No rezo con atención todos los días, ni al levantarme ni al acostarme.
+regular: No visito a Jesús en la Iglesia o el oratorio.
+mucho: No rezo nada en todo el día
+mucho: No le agradezco a Dios al comenzar el día ni al terminar
+mucho: No rezo a la Virgen ni al Ángel de la guarda, ni ofrezco a Dios mis estudios.
+
+* BLASFEMIA | Digo palabras feas con las cosas de Dios.
+poco: He dicho insultos con cosas de Dios.
+regular: He dicho palabras que ofenden a Dios o a la Virgen Santísima.
+regular: He jurado por Dios.
+mucho: He jugado con cosas supersticiosas.
+mucho: Me he burlado de las cosas de Dios o de la Iglesia
+mucho: He jurado por Dios.
+
+* SIN MISA | No voy a Misa aunque podía ir.
+poco: He dejado de ir a Misa por pereza, aunque podía hacerlo.
+regular: Me he portado mal en la Iglesia o he hablado con otros niños.
+regular: He preferido callarme o mentir a los mayores para no tener que ir a Misa.
+mucho: He comulgado sabiendo que tenía algún pecado mortal.
+mucho: He estado distraído o jugando en Misa
+mucho: He preferido callarme o mentir a los mayores para no tener que ir a Misa.
+
+* DESOBEDIENCIA | No hago caso a mis padres o profesores.
+poco: No obedezco a mis padres/profesores, etc.
+regular: No obedezco a mis padres en todo lo que me mandan.
+regular: Obedezco a mis padres pero quejándome, tarde y con mala cara.
+mucho: He faltado al respeto a mis padres de palabra o con el pensamiento.
+mucho: He dejado de ayudar en casa o he sido desordenado con mis cosas.
+mucho: No obedezco o lo hago mal a mis profesores, cuidadores, hermanos mayores…
+
+* NO RESPETAR | Falto al respeto a otras personas.
+poco: Falto al respeto con algunas personas
+regular: No trato con respeto a los profesores.
+regular: No trato con respeto a algunas personas mayores.
+mucho: He faltado al respeto y al cariño a mi familia.
+mucho: He maltratado las cosas que no eran mías.
+mucho: Me burlo de profesores o de otros mayores.
+
+* HABLAR MAL | Hablo mal de otros cuando no están.
+poco: He hablado mal de otras personas.
+regular: He insultado o hablado mal de otras personas.
+regular: He contado a otros los fallos de mis compañeros.
+mucho: He hablado mal de otras personas.
+mucho: He insultado a compañeros o amigos.
+mucho: He dicho cosas falsas de otras personas.
+
+* PELEAS | Me peleo con mis hermanos o amigos.
+poco: Me he peleado con hermanos o amigos.
+regular: Me he peleado con mis hermanos.
+regular: Me he peleado con mis amigos o compañeros.
+mucho: Me he peleado con mis hermanos.
+mucho: Me he peleado con mis amigos o compañeros.
+mucho: He hecho rabiar a hermanos, amigos o compañeros.
+
+* BURLAS | Me río de otros o los dejo en ridículo.
+poco: Me he reído de otras personas.
+regular: Me he reído de los defectos de otros.
+regular: Deseaba que a otros les pasen cosas malas.
+mucho: He dado mal ejemplo o he animado a otros a portarse mal.
+mucho: He hecho burla de hermanos, amigos o compañeros.
+mucho: Deseaba que a otros les pasen cosas malas.
+
+* ENFADOS | Me enfado a menudo.
+poco: Me enfado con frecuencia.
+regular: Me enfado con frecuencia.
+regular: Cuando me enfado grito y digo palabrotas.
+mucho: Me enfado con frecuencia.
+mucho: Cuando me enfado grito y digo palabrotas.
+mucho: He roto cosas y he sido violento cuando me enfadaba.
+
+* NO PERDONO | No perdono o no pido perdón.
+poco: No pido perdón a quien he hecho daño.
+regular: No pido perdón a quien he hecho daño.
+regular: No hago pronto las paces.
+mucho: No pido perdón a quien he hecho daño.
+mucho: No perdono enseguida a quien me disgusta, aunque el Señor me perdona a mí.
+mucho: No quiero hacer las paces cuando me enfado
+
+* RENCOROSO/A | Me guardo el enfado y no olvido.
+poco: Me cuesta olvidar cuando alguien me hace algo.
+regular: Me guardo el enfado durante mucho tiempo.
+regular: Echo en cara a otros lo que me hicieron.
+mucho: No quiero volver a hablar con alguien que me hizo daño.
+mucho: He deseado que a quien me molestó le pase algo malo.
+mucho: He buscado la manera de vengarme.
+
+* ORGULLOSO/A | Me molesta que me corrijan.
+poco: Me enfado cuando me dicen las cosas
+regular: No reconozco mis defectos y me enfado cuando me los dicen.
+regular: Me creo que soy perfecto y no dejo que me corrijan.
+mucho: No reconozco mis defectos y me enfado cuando me los dicen.
+mucho: He despreciado a otros niños creyéndome más que ellos.
+mucho: Digo "y tú más" cuando me dicen algo.
+
+* QUEJAS | Me quejo mucho de todo.
+poco: Me quejo mucho
+regular: Me quejo muchas veces.
+regular: Siempre estoy en plan: Estoy cansado, no me gusta, tengo frío, etc
+mucho: Me quejo muchas veces.
+mucho: Siempre estoy en plan: Estoy cansado, no me gusta, tengo frío, etc
+mucho: Me olvido de cómo están los demás y solo pienso en mí mismo.
+
+* IMPUREZA | Veo, digo o hago cosas impuras.
+poco: He visto, hablado o hecho cosas impuras
+regular: He visto o hecho cosas que no haría delante de mis padres.
+regular: He tenido curiosidad y he mirado o escuchado cosas contra la pureza.
+mucho: He visto o he hecho cosas impuras
+mucho: He tenido conversaciones impuras que ofenden a Dios.
+mucho: He estado pensando pensamientos que van contra la pureza.
+
+* PEREZA | No hago lo que no me apetece.
+poco: Soy perezoso en las cosas que no me apetece
+regular: Dejo sin hacer las cosas que no me apetecen por pereza.
+regular: He hecho los deberes mal, sin prestar atención, sin esforzarme.
+mucho: Me distraigo en clase y no presto atención.
+mucho: No hago las tareas cuando debo y me dejo llevar por la pereza.
+mucho: He sido perezoso al levantarme o al cumplir mis obligaciones.
+
+* EGOÍSTA | No comparto mis cosas ni mi tiempo.
+poco: He sido egoísta cuando tenía que dejar mis cosas o estar con otros.
+regular: He sido egoísta cuando tenía que dejar mis cosas.
+regular: No estoy con los que no me caen bien aunque estén solos o lo estén pasando mal
+mucho: No doy limosna en la Iglesia ni ayudo a la gente necesitada.
+mucho: No estoy con los que no me caen bien aunque estén solos o lo estén pasando mal
+mucho: Siempre quiero quedar por encima de los demás.
+
+* ME LO QUEDO | Cojo cosas que no son mías.
+poco: He cogido cosas que no son mías
+regular: He cogido cosas que no son mías.
+regular: No devuelvo enseguida las cosas que encuentro y no son mías.
+mucho: He robado cosas a mis compañeros o en las tiendas.
+mucho: He cogido dinero en casa que no era mío.
+mucho: No devuelvo enseguida las cosas que encuentro y no son mías.
+
+* CAPRICHOSO | Siempre quiero tener más.
+poco: Siempre quiero tener más
+regular: Deseo tener cosas inútiles por puro capricho.
+regular: Me enfado cuando no me dan lo que pido.
+mucho: Dedico mucho tiempo a la televisión o a los juegos.
+mucho: Gasto demasiado de mi dinero o del dinero de mis padres/abuelos solo en caprichos.
+mucho: He comido más de lo necesario.
+
+* MENTIROSO | Digo mentiras o engaño.
+poco: He engañado o he dicho mentiras
+regular: He dicho mentiras a mis padres, profesores o amigos.
+regular: He mentido para quedar bien o para evitar una corrección.
+mucho: No digo la verdad y tengo miedo de reconocer mis defectos.
+mucho: He mentido para quedar bien o para evitar una corrección.
+mucho: Hago trampas en los juegos.
+
+* ENVIDIOSO | Me da envidia lo que tienen otros.
+poco: Siento envidia y no hago nada para solucionarlo
+regular: Cuando siento envidia dejo que me ponga triste y no hago nada.
+regular: Me da tristeza que otros tengan cosas que yo no tengo y me enfado.
+mucho: Cuando siento envidia dejo que me ponga triste y no hago nada.
+mucho: Me da tristeza que otros tengan cosas que yo no tengo y me enfado.
+mucho: A veces siento que no me quieren como a los demás pero no lo digo.
+
+* CABEZOTA | Quiero tener siempre la razón.
+poco: Quiero llevar la razón y soy cabezota
+regular: Intento quedar por encima de los demás y llevar siempre la razón.
+regular: Insisto con cabezonería cuando las cosas no son como a mi me gustaría.
+mucho: Intento quedar por encima de los demás.
+mucho: Quiero llevar siempre la razón y estoy insistiendo hasta que me dan la razón.
+mucho: Insisto con cabezonería cuando las cosas no son como a mi me gustaría.
+
+= Jóvenes
+
+* Sin Dios | Dudar de la fe o acordarme de Dios solo cuando lo necesito.
+poco: He dudado o negado las verdades de la fe católica.
+regular: He puesto en peligro mi fe con lecturas o contenidos contrarios a la fe católica.
+regular: He rezado poco sin atención o solo cuando necesito algo.
+mucho: He asistido a reuniones de sectas que no son católicas.
+mucho: He rezado poco, sin atención, solo cuando necesito algo o he descuidado mi relación con Dios.
+mucho: Hay muchas personas, cosas o actividades más importantes para mí que Dios.
+
+* Idolatría | Poner personas, cosas o supersticiones por delante de Dios.
+poco: He puesto a otras personas o cosas por delante de Dios (ídolos, supersticiones, horóscopos).
+regular: He puesto a otras personas o cosas por delante de Dios (ídolos, supersticiones, horóscopos).
+regular: He convertido a personas en ídolos.
+mucho: Convierto a personas o cosas en ídolos (amigos, pareja, trabajo, dinero, etc.).
+mucho: He sido supersticioso, he practicado el espiritismo, la adivinación, los horóscopos o he creído en energías.
+mucho: He dado a criaturas el lugar que solo corresponde a Dios.
+
+* Irreverencia | Usar el nombre de Dios sin respeto o jurar sin necesidad.
+poco: He usado el nombre de Dios sin respeto o he jurado sin necesidad.
+regular: He dicho palabras irreverentes contra Dios.
+regular: He jurado sin necesidad sin verdad o por cosas sin importancia.
+mucho: He dicho palabras irreverentes o sin respeto contra Dios.
+mucho: He jurado sin necesidad, sin verdad o por cosas sin importancia.
+mucho: He sido irreverente en las cosas de Dios, de los sacramentos o en otras cosas sagradas.
+
+* Blasfemia | Insultar o burlarse de Dios y de lo sagrado.
+poco: Me he burlado de Dios de la Iglesia o de las cosas sagradas.
+regular: Me he burlado de Dios o de las cosas sagradas.
+regular: He criticado a la Iglesia.
+mucho: Me he burlado de Dios, de la Virgen, de los santos o de las cosas sagradas.
+mucho: He criticado o hablado mal de la Iglesia de forma irrespetuosa.
+mucho: He hecho chistes o burlas sobre temas sagrados.
+
+* Sin Misa | Faltar a Misa el domingo o comulgar sin estar preparado.
+poco: He faltado a Misa los domingos o fiestas sin razón grave.
+regular: No he cumplido los días de ayuno y abstinencia.
+regular: Me distraigo y le doy poca importancia a la Misa en mi vida.
+mucho: He faltado a Misa los domingos o fiestas de precepto sin razón grave.
+mucho: Le quito a la Misa la importancia que tiene.
+mucho: He dejado de ir a Misa por pereza, comodidad o planes personales.
+
+* Irrespetuoso con Dios | Ir a Misa o comulgar distraído y sin respeto.
+poco: He asistido a Misa con distracción o sin respeto.
+regular: Hago con desgana y distraídamente las cosas que se refieren a Dios.
+regular: He comulgado sin estar confesado o sin respeto.
+mucho: He asistido a Misa distraído, sin respeto o con prisas.
+mucho: He comulgado sin preparación, en pecado mortal o sin respeto.
+mucho: He callado por vergüenza algún pecado mortal en la confesión.
+
+* Desobediencia | No obedecer a quien tiene autoridad sobre mí.
+poco: No he respetado, obedecido ni tratado con cariño a mis padres.
+regular: No he manifestado respeto ni cariño a mis padres.
+regular: No les he obedecido con prontitud y alegría.
+mucho: He desobedecido o no he obedecido a mis padres con prontitud y alegría.
+mucho: He descuidado mis deberes de estudio o trabajo con orden y esfuerzo.
+mucho: He desobedecido o tratado sin respeto a profesores, autoridades o superiores.
+
+* Irrespetuoso con otros | No respetar a la autoridad ni cumplir con estudio o trabajo.
+poco: No he respetado a las autoridades ni cumplido mis deberes de estudio o trabajo.
+regular: No he respetado a profesores y autoridades.
+regular: He estudiado sin orden, sin esfuerzo o sin cumplir mis deberes.
+mucho: He sido poco cariñoso o incluso irrespetuoso con mis padres o abuelos.
+mucho: He reñido, insultado o dado mal ejemplo a hermanos o compañeros.
+mucho: He tratado sin respeto a quienes tienen autoridad sobre mí.
+
+* Violento | Herir, insultar o desear el mal a alguien.
+poco: He herido, insultado o deseado mal a alguien.
+regular: He herido, insultado o deseado mal a alguien.
+regular: He agredido físicamente a alguien o participado en peleas.
+mucho: He agredido físicamente a alguien o participado en peleas.
+mucho: He herido a otros con palabras, acciones o deseos de venganza.
+mucho: He sido rencoroso y no he buscado la reconciliación ni la paz.
+
+* Imprudente | Poner en peligro mi vida o la de otros.
+poco: He puesto en peligro mi vida o la de otros (drogas, exceso de alcohol, imprudencias).
+regular: He puesto en peligro mi vida o la de otros mediante drogas, exceso de alcohol o imprudencias.
+regular: He descuidado mi salud, por desorden en el sueño, exceso de comida o bebida, o de otras formas.
+mucho: Perjudico mi salud (desórdenes en sueño, comida, bebida, drogas, imprudencias).
+mucho: He puesto en peligro mi vida o la de otros.
+mucho: He llevado a otros a hacer el mal (alcohol, drogas, conductas de riesgo).
+
+* Impureza | Actos impuros, a solas o con otros.
+poco: He realizado actos impuros solo o con otras personas.
+regular: He realizado actos impuros solo o con otras personas (masturbación, relaciones sexuales).
+regular: He tomado píldoras anticonceptivas o usado preservativos.
+mucho: No he vivido la castidad como corresponde a mi estado de vida.
+mucho: He realizado actos impuros solo o con otras personas (masturbación, relaciones fuera del matrimonio).
+mucho: He incitado a otros a pecar contra la pureza.
+
+* Pornografía | Buscar o ver imágenes o vídeos sexuales.
+poco: He visto pornografía o entretenimiento indecente.
+regular: He visto pornografía, imágenes o series con alto contenido sexual.
+regular: He asistido a fiestas o espectáculos que me incitaban al pecado.
+mucho: He visto pornografía, imágenes, vídeos o series con alto contenido sexual.
+mucho: He asistido a fiestas o espectáculos que incitaban a la impureza.
+mucho: He buscado (o consentido) estímulos sexuales a través de música o de cualquier medio digital o visual.
+
+* Robo | Quedarme con lo ajeno o no ser honrado.
+poco: He robado, dañado o tomado lo que no es mío.
+regular: He tomado o dañado cosas que no son mías.
+regular: No he devuelto lo prestado o encontrado.
+mucho: No he restituido ni reparado el daño causado.
+mucho: Me he quedado lo prestado o lo que he encontrado sin tratar de devolverlo.
+mucho: He evadido impuestos o no he sido justo en cuestiones económicas.
+
+* Avaricia | Apego al dinero; no compartir pudiendo hacerlo.
+poco: He sido avaro, tacaño o no he ayudado a los necesitados.
+regular: He sido avaricioso, tacaño o excesivamente apegado a mis cosas.
+regular: No he sido generoso con los demás ni he ayudado a los necesitados.
+mucho: He sido avaricioso, tacaño o excesivamente apegado a mis cosas.
+mucho: He malgastado dinero por capricho, vanidad o envidia.
+mucho: He sido tacaño con los necesitados o no he ayudado a la Iglesia o en otras obras de caridad.
+
+* Mentira | Engañar, fingir o esconder la verdad.
+poco: He mentido o engañado a otros.
+regular: He mentido o engañado.
+regular: He presumido o he querido aparentar más de lo que soy.
+mucho: He mentido o engañado de cualquier forma incluso con mi silencio.
+mucho: He guardado mal los secretos confiados o he sido desleal.
+mucho: He presumido o he querido aparentar más de lo que soy.
+
+* Calumnia | Hablar mal de otros, chismes o juicios precipitados.
+poco: He hablado mal de otros (calumnias, chismes, o juicios precipitados).
+regular: He hablado mal de otros, calumniando, con chismes o revelando sus defectos sin necesidad.
+regular: He juzgado o pensado mal del prójimo sin fundamento.
+mucho: He hablado mal de otros (calumnias, chismes, revelar defectos sin necesidad).
+mucho: He juzgado o pensado mal del prójimo sin fundamento.
+mucho: No he reparado el daño causado con mis palabras.
+
+* Impureza mental | Consentir pensamientos o deseos impuros.
+poco: He consentido pensamientos o deseos impuros.
+regular: He consentido pensamientos, deseos o miradas impuras.
+regular: He tenido conversaciones vulgares o impuras.
+mucho: He consentido pensamientos, deseos o miradas impuras voluntariamente.
+mucho: Consentido en mi imaginación fantasías impuras de forma deliberada.
+mucho: He jugado con las tentaciones contra la pureza en mi mente.
+
+* Falta de respeto | No tratar con respeto a las personas del otro sexo.
+poco: No he tratado con respeto a las personas del otro sexo.
+regular: No he tratado a las personas del otro sexo con respeto.
+regular: No soy consciente de que la sexualidad es un don de Dios para el amor.
+mucho: He tratado a las personas del otro sexo de forma irrespetuosa, sin reconocer la dignidad que tienen.
+mucho: Me olvido de que la sexualidad es un don de Dios para el amor y no para el egoísmo.
+mucho: He usado a otras personas como objetos de placer en mi mente o actitud.
+
+* Envidia | Entristecerme por el bien de otros o alegrarme de su mal.
+poco: He sentido envidia del bien ajeno.
+regular: He sentido envidia y me molesta el bien de los demás.
+regular: He deseado lo que no es mío.
+mucho: He sentido envidia y me molesta el bien o la felicidad de los demás.
+mucho: Me cuesta alegrarme por el éxito o los dones de otros.
+mucho: He comparado mi vida con la de los demás de forma negativa y resentida.
+
+* Codicia | Desear lo que no me pertenece, ambición desordenada.
+poco: He sido ambicioso, orgulloso o he deseado lo que no me pertenece.
+regular: Soy arrogante, ambicioso o quiero siempre estar primero.
+regular: Me cuesta perdonar, renunciar a mis cosas o ser generoso.
+mucho: He deseado lo que no es mío (bienes, posición, pareja, etc.).
+mucho: Soy arrogante, ambicioso, desordenado o quiero siempre estar primero.
+mucho: Busco ser el centro de atención, me cuesta perdonar y tiendo a justificarme.
+
+* Aborto | Practicar, aconsejar o facilitar un aborto.
+poco: He colaborado de alguna forma en un aborto.
+regular: He aconsejado o facilitado un aborto.
+regular: He usado la píldora del día después.
+mucho: He abortado o he practicado un aborto.
+mucho: He presionado o pagado para que alguien abortara.
+mucho: He callado este pecado en la confesión por miedo o vergüenza.
+
+= Novios
+
+* Fe débil | Una fe poco firme, sin formación ni testimonio.
+poco: ¿He descuidado mi fe?
+regular: ¿He dejado de adherirme firmemente a la doctrina de la Iglesia?
+regular: ¿He perdido el interés por mi formación cristiana y por escuchar la Palabra de Dios?
+mucho: ¿He dejado que mi fe se enfríe por comodidad o por no complicarme?
+mucho: ¿He escondido mi condición de cristiano en la vida pública o privada?
+mucho: ¿He buscado o consentido lo que podía dañar mi fe?
+
+* Sin oración | Rezar poco o solo por fuera.
+poco: ¿He rezado poco?
+regular: ¿He dejado de rezar por la mañana y por la noche?
+regular: ¿Ha sido mi oración un puro rito exterior más que una conversación de mente y corazón con Dios?
+mucho: ¿He pasado días sin acordarme de Dios?
+mucho: ¿He dejado de ofrecer a Dios mis trabajos, dolores y gozos?
+mucho: ¿He dejado de rezar con mi novio/a y por nuestro futuro matrimonio?
+
+* Blasfemia | Ofender el nombre de Dios o jurar en falso.
+poco: ¿He faltado al respeto al nombre de Dios?
+regular: ¿He usado el nombre de Dios en vano?
+regular: ¿He hecho falsos juramentos?
+mucho: ¿He ofendido a Dios con blasfemias?
+mucho: ¿Me he burlado de la fe o de las cosas sagradas?
+mucho: ¿He reído o aplaudido las blasfemias de otros?
+
+* Sin Misa | No vivir la Misa del domingo ni confesarme.
+poco: ¿He faltado a Misa algún domingo?
+regular: ¿He faltado a Misa los domingos o días de fiesta de la Iglesia?
+regular: ¿He participado en la Misa de forma distraída, sin atención ni piedad?
+mucho: ¿He faltado a Misa con frecuencia por planes o comodidad?
+mucho: ¿He dejado sin cumplir el precepto anual de la confesión?
+mucho: ¿He llevado a mi novio/a a faltar a Misa?
+
+* Familia | Poca paciencia en casa o poco cuidado de mis padres.
+poco: ¿He descuidado a mi familia?
+regular: ¿He sido poco paciente o poco cariñoso en casa?
+regular: ¿He faltado al respeto a mis padres?
+mucho: ¿He dejado de prestar atención y ayuda a mis padres en sus necesidades?
+mucho: ¿He quitado la alegría y la paz a mi familia?
+mucho: ¿He despreciado a la familia de mi novio/a?
+
+* Desprecio | Despreciar a los débiles, ancianos o extranjeros.
+poco: ¿He despreciado a alguien?
+regular: ¿He dejado de defender a los marginados y débiles pudiendo hacerlo?
+regular: ¿He tratado con desdén a ancianos o personas necesitadas?
+mucho: ¿He despreciado a otros por ser extranjeros o de otra raza?
+mucho: ¿He humillado o ridiculizado a alguien?
+mucho: ¿He mirado hacia otro lado ante una injusticia?
+
+* Mentira | Mentiras, calumnias o no guardar un secreto.
+poco: ¿He faltado a la verdad?
+regular: ¿He dicho mentiras?
+regular: ¿He contado algún secreto que me confiaron?
+mucho: ¿He perjudicado a alguien con palabras falsas o calumnias?
+mucho: ¿He engañado a mi novio/a?
+mucho: ¿He faltado a la fidelidad en mi noviazgo?
+
+* Estudio y trabajo | No ser justo, trabajador u honesto.
+poco: ¿He descuidado mi estudio o mi trabajo?
+regular: ¿He sido perezoso en el estudio o en el trabajo?
+regular: ¿He sido poco honesto en el estudio o en el trabajo?
+mucho: ¿He sido injusto con compañeros o con quienes dependen de mí?
+mucho: ¿He engañado o defraudado en mi trabajo?
+mucho: ¿He puesto el trabajo o el éxito por encima de Dios y de las personas?
+
+* Impureza | Pensamientos, deseos o actos impuros; relaciones sexuales.
+poco: ¿He faltado a la pureza?
+regular: ¿He sido impuro en mis pensamientos, deseos o conversaciones?
+regular: ¿He cometido actos impuros solo?
+mucho: ¿He mantenido relaciones sexuales?
+mucho: ¿He utilizado anticonceptivos abortivos —píldora del día después, DIU…—?
+mucho: ¿He presionado a mi novio/a para hacer algo que no quería?
+
+* Aborto | Cometer, facilitar o incitar al aborto.
+poco: ¿He tomado a la ligera el valor de la vida desde la concepción?
+regular: ¿He aconsejado o incitado a alguien al aborto?
+regular: ¿He usado la píldora del día después?
+mucho: ¿He cometido un aborto?
+mucho: ¿He facilitado o pagado un aborto?
+mucho: ¿He presionado a alguien para abortar?
+
+* Malas diversiones | Lecturas, espectáculos o forma de vestir que llevan al pecado.
+poco: ¿He buscado diversiones poco sanas?
+regular: ¿He mantenido conversaciones o hecho lecturas contrarias a la honestidad humana y cristiana?
+regular: ¿He asistido a espectáculos y diversiones contrarias a la honestidad humana y cristiana?
+mucho: ¿He incitado al pecado a otros con mi forma de hablar, de vestir o de actuar?
+mucho: ¿He consumido pornografía?
+mucho: ¿He puesto a mi novio/a en ocasiones de pecado?
+
+* Contra la conciencia | Actuar contra mi conciencia por miedo o hipocresía.
+poco: ¿He actuado contra mi conciencia?
+regular: ¿He actuado contra mi conciencia por temor?
+regular: ¿He actuado contra mi conciencia por quedar bien?
+mucho: ¿He sido hipócrita, aparentando una vida cristiana que no vivo?
+mucho: ¿He acallado mi conciencia para no tener que cambiar?
+mucho: ¿He llevado a otros a actuar contra su conciencia?
+
+= Adultos
+
+* Sin rezar | Dejar la oración o rezar con desgana.
+poco: Rezo poco o con desgana.
+regular: He dejado de rezar con frecuencia.
+regular: Mi relación con Dios es fría.
+mucho: He dudado o negado las verdades de la fe católica.
+mucho: Dirías que te has olvidado de Dios.
+mucho: He abandonado mi vida espiritual.
+
+* Superstición | Horóscopos, amuletos, buscar la suerte fuera de Dios.
+poco: Soy supersticioso/a de cualquier forma.
+regular: Consulto horóscopos, cartas o cosas de suerte.
+regular: Creo en la mala suerte o amuletos.
+mucho: Consulto horóscopos, cartas o prácticas mágicas.
+mucho: Tengo amuletos o atribuyo poder mágico a cosas religiosas.
+mucho: He practicado el espiritismo.
+
+* Sin Misa | Faltar a Misa el domingo o comulgar sin estar preparado.
+poco: He faltado a Misa o llegado tarde.
+regular: No voy a Misa los domingos.
+regular: He comulgado alguna vez sin haberme confesado antes.
+mucho: He dejado la Misa dominical.
+mucho: He callado en la confesión por vergüenza algún pecado mortal.
+mucho: He sido causante de que otros tampoco vayan a la Santa Misa.
+
+* Blasfemia | Insultar o burlarse de Dios y de lo sagrado.
+poco: He dicho blasfemias o maltratado con palabras o mi actitud a Dios o sus cosas santas.
+regular: He dicho blasfemias o hecho burla de las cosas de Dios.
+regular: He menospreciado la Iglesia, los sacramentos, el Papa o los sacerdotes.
+mucho: He dicho blasfemias.
+mucho: He jurado en falso o de cualquier forma.
+mucho: He menospreciado a la Iglesia, los sacramentos, el Papa, los sacerdotes.
+
+* Soberbia | Creerme por encima de los demás y querer quedar siempre bien.
+poco: He reaccionado alguna vez con mala cara cuando me he sentido humillado.
+regular: Me enfado cuando me dicen algo que me humilla.
+regular: Quiero quedar siempre por encima de los demás y dejo a otros por debajo de mí.
+mucho: Me siento, con frecuencia, superior a los demás y incluso menospreciándoles.
+mucho: Reclamo la atención y los halagos de los demás. me enfado cuando me critican o me hacen de menos.
+mucho: Insisto siempre hasta que me salgo con la mía y/o me enfado si no me hacen caso.
+
+* Desobediencia | No obedecer a quien tiene autoridad sobre mí.
+poco: He desobedecido a quienes están en una posición de autoridad sobre mí.
+regular: He desobedecido a mis padres, profesores, o personas que están sobre mí.
+regular: He generado mal ambiente o actitudes de desobediencia ante aquellos que ejercen la autoridad de manera legítima y correcta sobre mi o los míos.
+mucho: He dado mal ejemplo de obediencia y respeto a las personas que me rodean.
+mucho: He generado mal ambiente o actitudes de desobediencia ante aquellos que ejercen la autoridad de manera legítima y correcta sobre mi o los míos.
+mucho: He faltado al respeto que debo a padres, profesores, sacerdotes/obispos, responsables políticos o cualquiera de los que tienen una posición de autoridad sobre mí.
+
+* Contestaciones | Responder mal o con desprecio a quien me corrige.
+poco: He contestado mal a quien tiene autoridad sobre mí.
+regular: He contestado mal a quien tiene autoridad sobre mí.
+regular: No he manifestado respeto y cariño a mis padres y familiares.
+mucho: Soy amable con los extraños, pero me falta esa amabilidad en la vida de familia.
+mucho: He sido irrespetuoso.
+mucho: He respondido con violencia o soberbia o de malas maneras.
+
+* Aborto | Abortar, usar abortivos o colaborar en un aborto.
+poco: He abortado o tomado medicamentos abortivos (DIU, píldora del día después...). He colaborado de cualquier forma en el crimen del aborto.
+regular: He abortado o tomado medicamentos abortivos (DIU, píldora del día después...).
+regular: He colaborado de cualquier forma en el crimen del aborto.
+mucho: He tomado medicamentos abortivos (DIU, píldora del día después, etc...).
+mucho: He abortado.
+mucho: He colaborado de cualquier forma en el crimen del aborto.
+
+* Odio | Guardar rencor, desear el mal o negarme a perdonar.
+poco: He guardado rencor, resentimiento u odio hacia alguna persona en mi corazón.
+regular: Deseo el mal a alguien (que le pase algo malo, que sufra, que fracase).
+regular: Me estoy negando a perdonar a alguna persona por el daño que me ha causado a mí o a gente a la que quiero.
+mucho: He dejado que las diferencias políticas o profesionales degeneren en malquerencia u odio hacia las personas.
+mucho: Me niego a perdonar a alguna persona por el daño que me ha causado a mí o a gente a la que quiero.
+mucho: Consiento en mi corazón el deseo de cualquier tipo de mal a alguna persona que conozco.
+
+* Ira | Enfados, gritos, insultos o violencia.
+poco: Me enfado o me quejo en casa y creo mal ambiente entre los míos.
+regular: Me he enfadado gritando, insultando o con malos modos.
+regular: He sido violento con las personas de mi entorno por mi enfado.
+mucho: He corregido a los míos con cólera o injustamente.
+mucho: He sido violento en mis gestos o mis reacciones debido al enfado.
+mucho: He hecho daño a otras personas emocionalmente (insultos, humillaciones, etc.) o físicamente (agresiones).
+
+* Crítica | Juzgar con dureza o hablar mal de los demás.
+poco: Participo en ocasiones participo en cotilleos o críticas.
+regular: He hablado mal de alguna persona de mi entorno.
+regular: He sido indiscreto en mis comentarios con otras personas.
+mucho: He juzgado temerariamente o con dureza a los demás atribuyéndoles malas intenciones sin pruebas suficientes, o condenándolos en mi corazón sin caridad.
+mucho: He hablado mal de alguien a sus espaldas (murmuración), revelando defectos reales o exagerándolos, o criticando destructivamente sin necesidad ni con ánimo de ayudar.
+mucho: He escuchado con gusto o participado en conversaciones donde se critica, se murmura o se juzga a otros, sin defender al ausente ni poner remedio., he sembrado discordia con mis comentarios negativos.
+
+* Chisme | Cotillear o difundir defectos ajenos.
+poco: He hablado de otros o criticado. He participado en conversaciones en las que se criticaba.
+regular: He criticado o hablado mal de alguien incluso siendo verdad lo que decía -aunque innecesario-.
+regular: He dado a entender cosas malas de otras personas. He exagerado sus defectos o atribuído hechos malos de los que no estoy seguro.
+mucho: No he reparado el daño causado con mis palabras.
+mucho: He calumniado o difamado a alguien dando a entender lo que no es o diciendo, directamente, cosas que no son verdad.
+mucho: He participado en conversaciones en las que se habla mal de otras personas sin tratar de cortarlas o sin irme de esos ambientes.
+
+* Bullying | Humillar, acosar o burlarme de alguien.
+poco: He tratado mal a compañeros, amigos o conocidos.
+regular: He humillado a alguien en la escuela, universidad o trabajo.
+regular: He hecho críticas a las espaldas de otras personas deteriorando su imagen y perjudicandoles en su vida social.
+mucho: He hecho bullying o dejado de ayudar a quien lo sufría.
+mucho: He humillado a alguien en la escuela, universidad o trabajo.
+mucho: He hecho críticas a las espaldas de otras personas deteriorando su imagen y perjudicandoles en su vida social.
+
+* Xenofobia | Despreciar o discriminar por origen, raza o religión.
+poco: He tenido pensamientos xenófobos.
+regular: He tenido pensamientos xenófobos.
+regular: He discriminado por origen, raza, religión, etc.
+mucho: He tenido pensamientos xenófobos.
+mucho: He discriminado por origen, raza, religión, etc.
+mucho: He hecho comentarios o cometido actos racistas.
+
+* Drogas | Consumir drogas o facilitarlas a otros.
+poco: He consumido drogas o sustancias adictivas.
+regular: He consumido drogas sintéticas o naturales.
+regular: He facilitado drogas a otros.
+mucho: He consumido drogas.
+mucho: He facilitado drogas a otros.
+mucho: He abusado de alcohol, tabaco u otras sustancias.
+
+* Embriaguez | Beber en exceso o emborracharme.
+poco: He consumido alcohol en exceso.
+regular: Me he emborrachado.
+regular: He conducido bajo efectos del alcohol.
+mucho: Me he emborrachado o he consumido alcohol en exceso.
+mucho: He puesto en riesgo mi vida o la de otros por alcohol.
+mucho: He engañado a otros para hacerles creer que no estoy bebiendo.
+
+* Gula | Comer, beber o consumir sin medida, también pantallas.
+poco: He comido o bebido más de lo debido solo por puro gusto, sin moderación.
+regular: He comido con avidez y glotonería, sin moderación y si agradecer a Dios lo recibido.
+regular: He dañado mi salud por comer o beber en exceso.
+mucho: He abusado del alcohol, refrescos, dulces, redes sociales, series o videojuegos hasta perder el control del tiempo.
+mucho: No he cumplido los días de ayuno y abstinencia.
+mucho: He comido tan en exceso que he terminado vomitando o dañando mi cuerpo de cualquier otra forma.
+
+* Pornografía | Buscar o ver imágenes o vídeos sexuales.
+poco: He visto alguna cosa impura en el móvil o en tv.
+regular: He visto imágenes impuras explicitas en internet.
+regular: He visto escenas o vídeos con alto contenido sexual.
+mucho: He consentido pensamientos o deseos impuros.
+mucho: He buscado y visto vídeos pornográficos.
+mucho: He entrado en páginas web de contenido pornográfico (incluso pagando por ello).
+
+* Impureza | Actos impuros, a solas o con otros.
+poco: He cometido algún acto impuro yo solo/a o en compañía de otros/as.
+regular: He caído en pecado de masturbación o en tocamientos impuros.
+regular: He mantenido relaciones sexuales con otras personas (incluso de mi propio sexo) (incluso estando casado).
+mucho: No he tratado de conocer, aceptar y vivir la doctrina de la Iglesia en esta materia.
+mucho: He mantenido relaciones sexuales con otras personas (incluso de mi mismo sexo) (incluso estando casado o siendo consagrado).
+mucho: He acudido a la prostitución o prácticas similares.
+
+* Sexo | Relaciones fuera del matrimonio o infidelidad.
+poco: He tenido conductas sexuales inapropiadas.
+regular: He tenido relaciones sexuales fuera del matrimonio.
+regular: He utilizado anticonceptivos.
+mucho: He tenido relaciones sexuales sin estar casado.
+mucho: He sido infiel en mi matrimonio.
+mucho: He incitado a otras personas a comportamientos impuros.
+
+* Robo | Quedarme con lo ajeno o no ser honrado.
+poco: He robado algo o he maltratado las cosas que tengo o los medios que tengo a mi disposición.
+regular: Me he apropiado de lo que no es mío. He robado en tiendas, internet o de cualquier otro medio.
+regular: He maltratado las cosas que tengo o desaprovechado los medios que tengo a mi disposición.
+mucho: Me he apropiado de lo que no es mío. He robado en tiendas, internet o de cualquier otro medio. He estafado al estado o he sido poco honrado en mi trabajo.
+mucho: He maltratado las cosas que tengo perdiéndolas, estropeándolas, o de cualquier forma.
+mucho: He desaprovechado los medios que tengo a mi disposición.
+
+* Avaricia | Apego al dinero; no compartir pudiendo hacerlo.
+poco: Soy avaricioso.
+regular: Me importa demasiado el dinero.
+regular: No ayudo pudiendo hacerlo.
+mucho: Amo el dinero más que a los demás.
+mucho: No comparto con los necesitados.
+mucho: Busco ganar dinero a costa de lo que sea, incluso de hacer daño a otros o a mí mismo, o mis principios y creencias.
+
+* Materialista | Gastar sin necesidad, vivir para tener cosas.
+poco: He hecho gastos excesivos.
+regular: He hecho gastos excesivos.
+regular: Compro cosas innecesarias.
+mucho: He hecho gastos excesivos.
+mucho: Compro cosas innecesarias.
+mucho: Soy consumista extremo.
+
+* Egoísmo | Pensar solo en mí y usar a los demás.
+poco: Me encierro en mí mismo ignorando a los demás.
+regular: Solo busco mi beneficio en mis relaciones.
+regular: Soy egoísta en mis decisiones.
+mucho: No me he preocupado de hacer más cristiano el ambiente a mi alrededor, por respetos humanos.
+mucho: Manipulo o uso a otros para mi beneficio.
+mucho: Me he despreocupado de la formación religiosa y moral de los que viven en mi casa o dependen de mí.
+
+* Pereza | Dejar para luego lo importante, hacer las cosas mal.
+poco: Me dejo llevar por el desorden, la procastinación o la chapuza en mis trabajos.
+regular: Retraso habitualmente las cosas que más me cuestan. Termino mal lo que hago sobretodo cuando estoy cansado.
+regular: He pospuesto cosas importante porque no me apetecía perdiendo, sin embargo, el tiempo en cosas que me gustan pero que no eran necesarias.
+mucho: He sido flojo o perezoso para levantarme, hacer mis tareas o cumplir mis obligaciones.
+mucho: He pospuesto cosas importantes (estudio, trabajo, ayudar en casa, rezar) diciendo -luego lo hago-. He perdido el tiempo con cosas inútiles.
+mucho: No he sido ejemplar en mi trabajo.
+
+* Mentira | Engañar, fingir o esconder la verdad.
+poco: He dicho alguna mentira o no he sido suficientemnte transparente.
+regular: He engañado de cualquier forma a otros para hacerles creer algo que no es verdad.
+regular: He fingido con palabras, obras o gestos con falsedad.
+mucho: He dicho mentiras. He engañado de cualquier forma.
+mucho: He esquivado el decir la verdad cuando tenía que hacerlo porque era incómoda.
+mucho: He dicho falso testimonio en cuestiones legales o profesionales. He copiado en exámenes.
+
+* Envidia | Entristecerme por el bien de otros o alegrarme de su mal.
+poco: Tengo envidia o celos de alguna persona.
+regular: He consentido los celos o la envidia en mi corazón por lo que tienen los demás (dinero, amigos, éxitos, regalos, cualidades), sin luchar contra ese sentimiento.
+regular: He comparado mi vida con la de otros y fomentando el sentimiento de que yo soy inferior o resentido con Dios por eso.
+mucho: Me ha molestado o entristecido que a otra persona le vaya bien (en estudios, trabajo, familia, apariencia, talentos) y he hecho algo malo o no he luchad contra ese sentimiento.
+mucho: Me he alegrado en secreto cuando a alguien le ha ido mal o ha tenido un fracaso.
+mucho: He consentido el pensamiento de que a mí Dios no me quiere tanto como a otros que les da lo que yo querría tener.
+
+= Matrimonios
+
+* Sin oración | No poner a Dios primero ni rezar en familia.
+poco: ¿He descuidado mi relación con Dios?
+regular: ¿He dejado de rezar en familia?
+regular: ¿Me he callado por vergüenza en vez de rezar con los míos?
+mucho: ¿He puesto otras cosas por encima de amar a Dios sobre todas las cosas?
+mucho: ¿He pasado días sin rezar?
+mucho: ¿He dejado a mis hijos sin el ejemplo de mi oración?
+
+* Sin Misa | Faltar a Misa o hacer que mis hijos falten.
+poco: ¿He faltado a Misa algún domingo?
+regular: ¿He faltado a Misa en domingo o día de fiesta?
+regular: ¿He ido a Misa solo por cumplir, sin participar?
+mucho: ¿He hecho que mis hijos falten a Misa por mi culpa?
+mucho: ¿He puesto los planes familiares por delante de la Misa?
+mucho: ¿He faltado a Misa con frecuencia?
+
+* Mis padres | No cuidar ni honrar a mis padres.
+poco: ¿He descuidado a mis padres?
+regular: ¿He dejado de cuidar y honrar a mis padres según sus necesidades?
+regular: ¿He tenido poca paciencia con mis padres mayores?
+mucho: ¿He desatendido a mis padres en su vejez o enfermedad?
+mucho: ¿He discutido con mis padres de malas maneras?
+mucho: ¿He enfrentado a mi cónyuge con mis padres, o a mis padres con mi cónyuge?
+
+* Tiempo en familia | Ser egoísta con mi tiempo de descanso.
+poco: ¿He dedicado poco tiempo a mi familia?
+regular: ¿He dejado de dar tiempo a la familia para cenar juntos o divertirnos?
+regular: ¿He sido egoísta con mis ratos de descanso?
+mucho: ¿He preferido las pantallas a estar con los míos?
+mucho: ¿He dejado solo a mi cónyuge con las tareas de la casa y de los hijos?
+mucho: ¿He hecho sentir a mi familia que solo les dedico lo que me sobra?
+
+* Malas influencias | No proteger mi casa de las malas influencias.
+poco: ¿He descuidado el ambiente de mi casa?
+regular: ¿He dejado de proteger mi casa y a los míos de las malas influencias del ambiente?
+regular: ¿He dejado a mis hijos usar las pantallas sin control?
+mucho: ¿He metido en casa contenidos contrarios a la fe o a la moral?
+mucho: ¿He sido yo mismo una mala influencia para mis hijos?
+mucho: ¿Me he despreocupado de conocer las amistades y ambientes de mis hijos?
+
+* Manipulación | Usar mis enfados para salirme con la mía.
+poco: ¿He usado mis enfados para salirme con la mía?
+regular: ¿He manipulado con mis estados de ánimo y enfados para que se haga lo que quiero?
+regular: ¿He usado el silencio como castigo?
+mucho: ¿He chantajeado emocionalmente a mi esposo/a o a mis hijos?
+mucho: ¿He creado mal ambiente en casa para imponer mi voluntad?
+mucho: ¿He utilizado a mis hijos en contra de mi esposo/a?
+
+* Prioridades | Poner trabajo, amigos o aficiones por delante del matrimonio.
+poco: ¿He descuidado mi matrimonio?
+regular: ¿Doy más importancia al trabajo que a mi propio matrimonio?
+regular: ¿Doy más importancia a los amigos o aficiones que a mi propio matrimonio?
+mucho: ¿He dado a otras personas el lugar que corresponde a mi esposo/a?
+mucho: ¿He dejado de cuidar los detalles con mi esposo/a?
+mucho: ¿He dado por hecho el amor de mi esposo/a sin cuidarlo?
+
+* Respeto al cónyuge | No honrar, escuchar ni compartir con mi esposo/a.
+poco: ¿He faltado al respeto a mi esposo/a?
+regular: ¿He dejado de compartir con mi esposo/a mis preocupaciones y alegrías?
+regular: ¿He dejado de escucharle con interés?
+mucho: ¿He dejado de honrar y respetar a mi esposo/a en algún momento?
+mucho: ¿He hablado mal de mi esposo/a delante de otros?
+mucho: ¿Le he humillado o despreciado?
+
+* Educación de los hijos | Descuidar la educación cristiana de mis hijos.
+poco: ¿He descuidado la educación de mis hijos?
+regular: ¿He dejado de enseñar a mis hijos la doctrina cristiana?
+regular: ¿He dejado de corregir a mis hijos cuando lo merecían?
+mucho: ¿He dado a mis hijos mal ejemplo de costumbres?
+mucho: ¿He corregido o castigado a mis hijos con ira o injustamente?
+mucho: ¿He dejado en manos de otros la educación cristiana de mis hijos?
+
+* Maltrato | Maltratar a mi esposo/a o faltar a la fidelidad.
+poco: ¿He tratado mal a mi esposo/a?
+regular: ¿He maltratado a mi esposo/a de palabra?
+regular: ¿He sido brusco o hiriente con él/ella?
+mucho: ¿He maltratado a mi esposo/a de obra?
+mucho: ¿He faltado a la fidelidad que prometí ante el altar?
+mucho: ¿He mantenido relaciones o conversaciones que ponen en peligro mi fidelidad?
+
+* Discordia | No buscar la paz en casa; desautorizar a mi esposo/a.
+poco: ¿He roto la paz en casa?
+regular: ¿He dejado de procurar la paz y buena armonía en familia por no ceder de mi derecho?
+regular: ¿He discutido delante de los hijos?
+mucho: ¿He desautorizado a mi esposo/a delante de los hijos?
+mucho: ¿He alimentado peleas entre hermanos o familiares?
+mucho: ¿He querido tener siempre la última palabra?
+
+* Enfados | Dejar que los enfados nos separen.
+poco: ¿He dejado que los enfados nos separen?
+regular: ¿He dejado que los enfados se interpongan entre nosotros, sin hablarnos?
+regular: ¿He tardado en pedir perdón o en perdonar?
+mucho: ¿Le he faltado al respeto en un enfado?
+mucho: ¿He hecho otros planes para castigarle?
+mucho: ¿Le he desobedecido o ignorado en cosa grave?
+
+* Dinero | Gastar en mí lo que es de la familia.
+poco: ¿He usado mal el dinero de la familia?
+regular: ¿He sido poco austero en mis gastos personales, olvidando que mi dinero es de la familia?
+regular: ¿He gastado sin contar con mi esposo/a?
+mucho: ¿He ocultado dinero o gastos a mi esposo/a?
+mucho: ¿Me he guardado para mí parte de lo que gano, sin compartirlo con mi esposo/a?
+mucho: ¿He puesto en riesgo la economía familiar con apuestas, caprichos o deudas?
+
+* Impureza | Pensamientos o actos impuros; anticonceptivos.
+poco: ¿He faltado a la pureza?
+regular: ¿He aceptado pensamientos o miradas impuras?
+regular: ¿He faltado a la castidad en el matrimonio?
+mucho: ¿He realizado actos impuros solo o con otras personas?
+mucho: ¿He utilizado anticonceptivos y especialmente métodos abortivos (DIU, píldora del día después)?
+mucho: ¿Me he negado a conocer, aceptar y vivir conforme a la doctrina de la Iglesia en esta materia?
+
+* Juicios | Mentir, juzgar, difamar o ridiculizar a otros.
+poco: ¿He juzgado o hablado mal del prójimo?
+regular: ¿He juzgado mal del prójimo sin suficiente motivo?
+regular: ¿He criticado a otros en casa delante de los hijos?
+mucho: ¿He mentido con perjuicio grave para el prójimo?
+mucho: ¿He difamado al prójimo?
+mucho: ¿He ridiculizado al prójimo?
+
+* Fe del cónyuge | No ayudar a mi esposo/a a acercarse a Dios.
+poco: ¿He descuidado la fe de mi esposo/a?
+regular: ¿He dejado de rezar por mi esposo/a?
+regular: ¿He dejado de animarle a acercarse al sacramento de la Confesión?
+mucho: ¿He olvidado que acercarle a Dios es el mayor acto de amor?
+mucho: ¿He puesto obstáculos a su vida de fe?
+mucho: ¿Me he burlado de su fe o de su piedad?
+
+* Deseos impuros | Falta de sinceridad o deseos impuros.
+poco: ¿He sido poco sincero en mi matrimonio?
+regular: ¿He consentido pensamientos o deseos impuros?
+regular: ¿He ocultado cosas importantes a mi esposo/a?
+mucho: ¿He mantenido conversaciones o relaciones inapropiadas, también en redes?
+mucho: ¿He alimentado deseos hacia otra persona?
+mucho: ¿He mentido a mi esposo/a para ocultarlo?
+
+* Envidia | Envidia o compararme sin amar lo que tengo.
+poco: ¿He tenido envidia?
+regular: ¿Me comparo innecesariamente sin amar lo que tengo?
+regular: ¿He consentido la envidia mala?
+mucho: ¿He envidiado el matrimonio o la familia de otros?
+mucho: ¿He hecho sentir a mi familia que no es suficiente para mí?
+mucho: ¿He criticado a otros por envidia?
+
+= Abuelos
+
+* Tibieza | Conformarme con la mediocridad en las cosas de Dios.
+poco: ¿Nos hemos conformado con poco en las cosas de Dios?
+regular: ¿Aceptamos la mediocridad en las cosas de Dios?
+regular: ¿Tenemos tendencia a confiar más en nosotros mismos que en la gracia?
+mucho: ¿Vivimos esquivando las cruces que nos santificarían?
+mucho: ¿Nos quejamos de la enfermedad o la soledad sin ofrecerlas a Dios?
+mucho: ¿Hemos dejado de luchar por ser santos pensando que ya es tarde?
+
+* Crítica a la Iglesia | Criticar a la Iglesia o a los consagrados.
+poco: ¿Hemos criticado a la Iglesia?
+regular: ¿Tenemos tendencia a criticar a la Iglesia?
+regular: ¿Hablamos mal de los sacerdotes de la parroquia?
+mucho: ¿Contribuimos al desprestigio de las personas consagradas a Dios?
+mucho: ¿Hemos alejado a hijos o nietos de la Iglesia con nuestras críticas?
+mucho: ¿Hemos sembrado división en la parroquia?
+
+* Tacañería | Ser tacaño con la Iglesia y con los pobres.
+poco: ¿Hemos sido poco generosos?
+regular: ¿Somos tacaños en la ayuda económica a la Iglesia?
+regular: ¿Exigimos mucho y damos poco?
+mucho: ¿No damos limosna ni por casualidad?
+mucho: ¿Vivimos apegados al dinero pensando solo en nuestra seguridad?
+mucho: ¿Hemos sido tacaños con nuestros hijos y nietos?
+
+* Misa y confesión | Llegar tarde a Misa, no confesarme, no ayunar.
+poco: ¿Hemos descuidado la Misa o la confesión?
+regular: ¿Llegamos habitualmente tarde a Misa?
+regular: ¿Descuidamos el ayuno y la abstinencia, cuando la salud lo permite?
+mucho: ¿Hemos estado demasiado tiempo sin confesar?
+mucho: ¿Hemos faltado a Misa pudiendo ir?
+mucho: ¿Hemos dejado de pedir que nos traigan la Comunión a casa estando enfermos?
+
+* Sin oración | Descuidar la oración y la formación.
+poco: ¿Hemos rezado poco?
+regular: ¿Descuidamos la oración personal?
+regular: ¿Hemos dejado de rezar por nuestros hijos y nietos?
+mucho: ¿No procuramos adquirir la debida formación religiosa?
+mucho: ¿Hemos desperdiciado el tiempo libre sin dedicarle un rato a Dios?
+mucho: ¿Rezamos solo para pedir, y nunca para dar gracias?
+
+* Apostolado | Pensar que hablar de Dios es cosa de otros.
+poco: ¿Hemos pensado que hablar de Dios es cosa de otros?
+regular: ¿Damos por supuesto que el apostolado es cosa de los otros?
+regular: ¿Hemos dejado de transmitir la fe a nuestros nietos?
+mucho: ¿Nos hemos callado por miedo a molestar a hijos o nietos?
+mucho: ¿Hemos dado un mal ejemplo de fe a nuestra familia?
+mucho: ¿Hemos desaprovechado ocasiones de acercar a alguien a Dios?
+
+* Familia | Descuidar al esposo o esposa, a los hijos y a los nietos.
+poco: ¿Hemos descuidado a la familia?
+regular: ¿Somos negligentes en la atención debida al esposo o esposa?
+regular: ¿Sólo nos preocupamos de que nuestros hijos nos complazcan, y rara vez les damos una alegría?
+mucho: ¿Somos negligentes en la educación de los hijos y de los nietos, quizá con el pretexto del mucho trabajo?
+mucho: ¿Hemos desautorizado a nuestros hijos delante de los nietos?
+mucho: ¿Hemos favorecido a unos hijos o nietos por encima de otros?
+
+* Caprichos | Cargar a los demás con caprichos.
+poco: ¿Hemos sido exigentes con nuestros caprichos?
+regular: ¿Aumentamos innecesariamente la carga de los demás con caprichos y nuevas necesidades?
+regular: ¿Nos quejamos sin motivo?
+mucho: ¿Hemos exigido atención continua sin pensar en los demás?
+mucho: ¿Hemos hecho sentir culpables a nuestros hijos por no hacer lo que queríamos?
+mucho: ¿Hemos rechazado ayuda por orgullo, complicando la vida a otros?
+
+* Pudor | Falta de pudor.
+poco: ¿Nos falta sentido del pudor?
+regular: ¿Hemos descuidado el pudor en el vestir o en las palabras?
+regular: ¿Hemos visto programas o contenidos indecentes?
+mucho: ¿Hemos contado chistes o tenido conversaciones impuras?
+mucho: ¿Hemos consentido pensamientos impuros?
+mucho: ¿Hemos dado mal ejemplo de pudor a los nietos?
+
+* Orgullo | Creer que siempre tengo razón; estar siempre enfadado.
+poco: ¿Hemos sido orgullosos?
+regular: ¿Estamos excesivamente seguros de las propias ideas?
+regular: ¿Siempre lo vemos todo desde el punto de vista propio?
+mucho: ¿Nos sentimos como reyes no reconocidos o injustamente destronados, y, en consecuencia, siempre enfadados?
+mucho: ¿Hemos impuesto nuestro criterio a hijos y nietos?
+mucho: ¿Nos negamos a pedir perdón?
+
+* Inquietud | Vivir angustiado por el futuro.
+poco: ¿Nos hemos preocupado en exceso?
+regular: ¿Vivimos exageradamente inquietos por el porvenir?
+regular: ¿Nos angustian la salud o la muerte sin confiar en Dios?
+mucho: ¿Hemos perdido la paz y se la hemos quitado a otros con nuestras preocupaciones?
+mucho: ¿Nos hemos negado a abandonarnos en la Providencia?
+mucho: ¿Hemos temido la muerte olvidando que Dios nos espera?
+
+* Indiferencia | No preocuparme del sufrimiento ajeno ni de la injusticia.
+poco: ¿Nos ha importado poco lo que sufren los demás?
+regular: ¿No nos preocupa el sufrimiento ajeno ni las injusticias?
+regular: ¿Carecemos del «sentido del otro»?
+mucho: ¿Pactamos fácilmente con la injusticia?
+mucho: ¿Hemos dejado solos a vecinos o amigos enfermos?
+mucho: ¿Hemos mirado hacia otro lado ante quien necesitaba ayuda?
+
+* Interés | Ser amable solo cuando me conviene; pasar factura.
+poco: ¿Hemos sido amables solo por interés?
+regular: ¿Sólo somos amables cuando nos conviene?
+regular: ¿Solemos pasar factura a los demás, por lo que hacemos o nos parece hacer por ellos?
+mucho: ¿Hemos echado en cara a hijos o nietos lo que hacemos por ellos?
+mucho: ¿Hemos usado nuestra ayuda o la herencia para controlar a los demás?
+mucho: ¿Hemos guardado rencor a quien no nos devolvió un favor?
