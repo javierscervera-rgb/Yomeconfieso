@@ -321,6 +321,14 @@
     '<circle cx="40" cy="92" r="12" fill="none" stroke="#9E3B52" stroke-width="2" stroke-dasharray="3 3"/>' +
     '<circle cx="80" cy="92" r="14" fill="#C7843A"/><circle cx="120" cy="92" r="12" fill="none" stroke="#5E8F6E" stroke-width="2" stroke-dasharray="3 3"/></svg>';
 
+  var DIBUJO_DIRECTO =
+    '<svg viewBox="0 0 160 110" aria-hidden="true"><rect x="1" y="1" width="158" height="108" rx="14" fill="#fff" stroke="#E4DEEC"/>' +
+    '<rect x="24" y="16" width="112" height="22" rx="6" fill="#F7F4EF" stroke="#E4DEEC"/><rect x="32" y="24" width="60" height="6" rx="3" fill="#2A2238"/>' +
+    '<rect x="24" y="44" width="112" height="22" rx="6" fill="#F7F4EF" stroke="#E4DEEC"/><rect x="32" y="52" width="72" height="6" rx="3" fill="#2A2238"/>' +
+    '<rect x="24" y="72" width="112" height="22" rx="6" fill="#F7F4EF" stroke="#E4DEEC"/><rect x="32" y="80" width="52" height="6" rx="3" fill="#2A2238"/>' +
+    '<circle cx="124" cy="27" r="5" fill="#5B4E86"/><circle cx="124" cy="55" r="5" fill="none" stroke="#5B4E86" stroke-width="2"/>' +
+    '<circle cx="124" cy="83" r="5" fill="#5B4E86"/></svg>';
+
   function abrirEleccion(alElegir) {
     var fondo = el("div", { class: "eleccion-fondo", role: "dialog", "aria-modal": "true", "aria-labelledby": "eleccion-titulo" });
     var caja = el("div", { class: "eleccion-caja" });
@@ -330,10 +338,13 @@
     [
       { id: "caida", titulo: "Juego de selección", texto: "Las palabras caen y tú mueves las cajas.", dibujo: DIBUJO_CAIDA },
       { id: "cartas", titulo: "Selección de cartas", texto: "Una carta cada vez: arrástrala a su cesta.", dibujo: DIBUJO_CARTAS }
-    ].forEach(function (o) {
+    ].concat(window.DIRECTO_PREGUNTAS ? [
+      { id: "directo", titulo: "Ir directamente a las preguntas", texto: "Sin juego: todas las preguntas del examen.", dibujo: DIBUJO_DIRECTO }
+    ] : []).forEach(function (o) {
       var b = el("button", { type: "button", class: "eleccion-opcion", "data-sistema": o.id });
       b.innerHTML = o.dibujo + '<strong>' + o.titulo + '</strong><span>' + o.texto + '</span>';
       b.addEventListener("click", function () {
+        if (o.id === "directo") { location.href = window.DIRECTO_PREGUNTAS; return; }
         try { localStorage.setItem("sistemaExamen", o.id); } catch (e) {}
         document.body.classList.remove("eleccion-abierta");
         fondo.remove();
