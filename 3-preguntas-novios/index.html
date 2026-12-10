@@ -185,90 +185,88 @@ let respuestasUsuario = {};
 const preguntasMap = {
 "Fe débil": {
   0: [],
-  1: ["¿Es firme mi fe en Dios?", "¿Me adhiero firmemente a la doctrina de la Iglesia?", "¿Tengo interés en mi formación cristiana escuchando la Palabra de Dios, evitando cuanto pudiera dañar mi fe?", "¿He manifestado mi condición de cristiano en la vida pública y privada?"],
-  2: ["¿Es firme mi fe en Dios?", "¿Me adhiero firmemente a la doctrina de la Iglesia?", "¿Tengo interés en mi formación cristiana escuchando la Palabra de Dios, evitando cuanto pudiera dañar mi fe?", "¿He manifestado mi condición de cristiano en la vida pública y privada?"],
-  3: ["¿Es firme mi fe en Dios?", "¿Me adhiero firmemente a la doctrina de la Iglesia?", "¿Tengo interés en mi formación cristiana escuchando la Palabra de Dios, evitando cuanto pudiera dañar mi fe?", "¿He manifestado mi condición de cristiano en la vida pública y privada?"]
+  1: ["¿He descuidado mi fe?"],
+  2: ["¿He dejado de adherirme firmemente a la doctrina de la Iglesia?", "¿He perdido el interés por mi formación cristiana y por escuchar la Palabra de Dios?"],
+  3: ["¿He dejado que mi fe se enfríe por comodidad o por no complicarme?", "¿He escondido mi condición de cristiano en la vida pública o privada?", "¿He buscado o consentido lo que podía dañar mi fe?"]
 },
 
 "Sin oración": {
   0: [],
-  1: ["¿He rezado por la mañana y por la noche?", "¿Mi oración es una auténtica conversación —de mente y corazón— con Dios o un puro rito exterior?", "¿He ofrecido a Dios mis trabajos, dolores y gozos?"],
-  2: ["¿He rezado por la mañana y por la noche?", "¿Mi oración es una auténtica conversación —de mente y corazón— con Dios o un puro rito exterior?", "¿He ofrecido a Dios mis trabajos, dolores y gozos?"],
-  3: ["¿He rezado por la mañana y por la noche?", "¿Mi oración es una auténtica conversación —de mente y corazón— con Dios o un puro rito exterior?", "¿He ofrecido a Dios mis trabajos, dolores y gozos?"]
+  1: ["¿He rezado poco?"],
+  2: ["¿He dejado de rezar por la mañana y por la noche?", "¿Ha sido mi oración un puro rito exterior más que una conversación de mente y corazón con Dios?"],
+  3: ["¿He pasado días sin acordarme de Dios?", "¿He dejado de ofrecer a Dios mis trabajos, dolores y gozos?", "¿He dejado de rezar con mi novio/a y por nuestro futuro matrimonio?"]
 },
 
 "Blasfemia": {
   0: [],
-  1: ["¿Tengo reverencia y amor hacia el nombre de Dios o le ofendo con blasfemia, falsos juramentos o usando su nombre en vano?"],
-  2: ["¿Tengo reverencia y amor hacia el nombre de Dios o le ofendo con blasfemia, falsos juramentos o usando su nombre en vano?"],
-  3: ["¿Tengo reverencia y amor hacia el nombre de Dios o le ofendo con blasfemia, falsos juramentos o usando su nombre en vano?"]
+  1: ["¿He faltado al respeto al nombre de Dios?"],
+  2: ["¿He usado el nombre de Dios en vano?", "¿He hecho falsos juramentos?"],
+  3: ["¿He ofendido a Dios con blasfemias?", "¿Me he burlado de la fe o de las cosas sagradas?", "¿He reído o aplaudido las blasfemias de otros?"]
 },
 
 "Sin Misa": {
   0: [],
-  1: ["¿Guardo los domingos y días de fiesta de la Iglesia participando activa, atenta y piadosamente en la Santa Misa?", "¿He cumplido el precepto anual de la confesión?"],
-  2: ["¿Guardo los domingos y días de fiesta de la Iglesia participando activa, atenta y piadosamente en la Santa Misa?", "¿He cumplido el precepto anual de la confesión?"],
-  3: ["¿Guardo los domingos y días de fiesta de la Iglesia participando activa, atenta y piadosamente en la Santa Misa?", "¿He cumplido el precepto anual de la confesión?"]
+  1: ["¿He faltado a Misa algún domingo?"],
+  2: ["¿He faltado a Misa los domingos o días de fiesta de la Iglesia?", "¿He participado en la Misa de forma distraída, sin atención ni piedad?"],
+  3: ["¿He faltado a Misa con frecuencia por planes o comodidad?", "¿He dejado sin cumplir el precepto anual de la confesión?", "¿He llevado a mi novio/a a faltar a Misa?"]
 },
 
 "Familia": {
   0: [],
-  1: ["¿He contribuido, en el seno de mi familia, al bien y a la alegría de los demás con mi paciencia y verdadero amor?", "¿He sido respetuoso con mis padres, prestándoles atención y ayuda en sus necesidades?"],
-  2: ["¿He contribuido, en el seno de mi familia, al bien y a la alegría de los demás con mi paciencia y verdadero amor?", "¿He sido respetuoso con mis padres, prestándoles atención y ayuda en sus necesidades?"],
-  3: ["¿He contribuido, en el seno de mi familia, al bien y a la alegría de los demás con mi paciencia y verdadero amor?", "¿He sido respetuoso con mis padres, prestándoles atención y ayuda en sus necesidades?"]
+  1: ["¿He descuidado a mi familia?"],
+  2: ["¿He sido poco paciente o poco cariñoso en casa?", "¿He faltado al respeto a mis padres?"],
+  3: ["¿He dejado de prestar atención y ayuda a mis padres en sus necesidades?", "¿He quitado la alegría y la paz a mi familia?", "¿He despreciado a la familia de mi novio/a?"]
 },
 
 "Desprecio": {
   0: [],
-  1: ["¿Defiendo en lo que puedo a los marginados, estoy junto a los débiles o, por el contrario, he despreciado a mis prójimos, sobre todo a los ancianos, extranjeros y hombres de otras razas?"],
-  2: ["¿Defiendo en lo que puedo a los marginados, estoy junto a los débiles o, por el contrario, he despreciado a mis prójimos, sobre todo a los ancianos, extranjeros y hombres de otras razas?"],
-  3: ["¿Defiendo en lo que puedo a los marginados, estoy junto a los débiles o, por el contrario, he despreciado a mis prójimos, sobre todo a los ancianos, extranjeros y hombres de otras razas?"]
+  1: ["¿He despreciado a alguien?"],
+  2: ["¿He dejado de defender a los marginados y débiles pudiendo hacerlo?", "¿He tratado con desdén a ancianos o personas necesitadas?"],
+  3: ["¿He despreciado a otros por ser extranjeros o de otra raza?", "¿He humillado o ridiculizado a alguien?", "¿He mirado hacia otro lado ante una injusticia?"]
 },
 
 "Mentira": {
   0: [],
-  1: ["¿He mantenido la verdad y la fidelidad o he perjudicado a alguien con palabras falsas, con calumnias, mentiras o violación de algún secreto?"],
-  2: ["¿He mantenido la verdad y la fidelidad o he perjudicado a alguien con palabras falsas, con calumnias, mentiras o violación de algún secreto?"],
-  3: ["¿He mantenido la verdad y la fidelidad o he perjudicado a alguien con palabras falsas, con calumnias, mentiras o violación de algún secreto?"]
+  1: ["¿He faltado a la verdad?"],
+  2: ["¿He dicho mentiras?", "¿He contado algún secreto que me confiaron?"],
+  3: ["¿He perjudicado a alguien con palabras falsas o calumnias?", "¿He engañado a mi novio/a?", "¿He faltado a la fidelidad en mi noviazgo?"]
 },
 
 "Estudio y trabajo": {
   0: [],
-  1: ["¿En mi estudio o trabajo soy justo, laborioso, honesto?"],
-  2: ["¿En mi estudio o trabajo soy justo, laborioso, honesto?"],
-  3: ["¿En mi estudio o trabajo soy justo, laborioso, honesto?"]
+  1: ["¿He descuidado mi estudio o mi trabajo?"],
+  2: ["¿He sido perezoso en el estudio o en el trabajo?", "¿He sido poco honesto en el estudio o en el trabajo?"],
+  3: ["¿He sido injusto con compañeros o con quienes dependen de mí?", "¿He engañado o defraudado en mi trabajo?", "¿He puesto el trabajo o el éxito por encima de Dios y de las personas?"]
 },
 
 "Impureza": {
   0: [],
-  1: ["¿He sido impuro en mis pensamientos, deseos o conversaciones?", "¿He cometido actos impuros solo?", "¿He mantenido relaciones sexuales?", "En ese caso, ¿he utilizado anticonceptivos abortivos —píldora del día después, DIU…—?"],
-  2: ["¿He sido impuro en mis pensamientos, deseos o conversaciones?", "¿He cometido actos impuros solo?", "¿He mantenido relaciones sexuales?", "En ese caso, ¿he utilizado anticonceptivos abortivos —píldora del día después, DIU…—?"],
-  3: ["¿He sido impuro en mis pensamientos, deseos o conversaciones?", "¿He cometido actos impuros solo?", "¿He mantenido relaciones sexuales?", "En ese caso, ¿he utilizado anticonceptivos abortivos —píldora del día después, DIU…—?"]
+  1: ["¿He faltado a la pureza?"],
+  2: ["¿He sido impuro en mis pensamientos, deseos o conversaciones?", "¿He cometido actos impuros solo?"],
+  3: ["¿He mantenido relaciones sexuales?", "¿He utilizado anticonceptivos abortivos —píldora del día después, DIU…—?", "¿He presionado a mi novio/a para hacer algo que no quería?"]
 },
 
 "Aborto": {
   0: [],
-  1: ["¿He cometido, facilitado o incitado al aborto?"],
-  2: ["¿He cometido, facilitado o incitado al aborto?"],
-  3: ["¿He cometido, facilitado o incitado al aborto?"]
+  1: ["¿He tomado a la ligera el valor de la vida desde la concepción?"],
+  2: ["¿He aconsejado o incitado a alguien al aborto?", "¿He usado la píldora del día después?"],
+  3: ["¿He cometido un aborto?", "¿He facilitado o pagado un aborto?", "¿He presionado a alguien para abortar?"]
 },
 
 "Malas diversiones": {
   0: [],
-  1: ["¿He mantenido conversaciones, realizado lecturas o asistido a espectáculos y diversiones contrarias a la honestidad humana y cristiana?", "¿He incitado al pecado a otros con mi forma de hablar, de vestir, de actuar, etc.?"],
-  2: ["¿He mantenido conversaciones, realizado lecturas o asistido a espectáculos y diversiones contrarias a la honestidad humana y cristiana?", "¿He incitado al pecado a otros con mi forma de hablar, de vestir, de actuar, etc.?"],
-  3: ["¿He mantenido conversaciones, realizado lecturas o asistido a espectáculos y diversiones contrarias a la honestidad humana y cristiana?", "¿He incitado al pecado a otros con mi forma de hablar, de vestir, de actuar, etc.?"]
+  1: ["¿He buscado diversiones poco sanas?"],
+  2: ["¿He mantenido conversaciones o hecho lecturas contrarias a la honestidad humana y cristiana?", "¿He asistido a espectáculos y diversiones contrarias a la honestidad humana y cristiana?"],
+  3: ["¿He incitado al pecado a otros con mi forma de hablar, de vestir o de actuar?", "¿He consumido pornografía?", "¿He puesto a mi novio/a en ocasiones de pecado?"]
 },
 
 "Contra la conciencia": {
   0: [],
-  1: ["¿He actuado alguna vez contra mi conciencia, por temor o por hipocresía?"],
-  2: ["¿He actuado alguna vez contra mi conciencia, por temor o por hipocresía?"],
-  3: ["¿He actuado alguna vez contra mi conciencia, por temor o por hipocresía?"]
+  1: ["¿He actuado contra mi conciencia?"],
+  2: ["¿He actuado contra mi conciencia por temor?", "¿He actuado contra mi conciencia por quedar bien?"],
+  3: ["¿He sido hipócrita, aparentando una vida cristiana que no vivo?", "¿He acallado mi conciencia para no tener que cambiar?", "¿He llevado a otros a actuar contra su conciencia?"]
 }
 };
-
-const preguntasPositivas = new Set(["¿Es firme mi fe en Dios?", "¿Me adhiero firmemente a la doctrina de la Iglesia?", "¿Tengo interés en mi formación cristiana escuchando la Palabra de Dios, evitando cuanto pudiera dañar mi fe?", "¿He manifestado mi condición de cristiano en la vida pública y privada?", "¿He rezado por la mañana y por la noche?", "¿He ofrecido a Dios mis trabajos, dolores y gozos?", "¿Guardo los domingos y días de fiesta de la Iglesia participando activa, atenta y piadosamente en la Santa Misa?", "¿He cumplido el precepto anual de la confesión?", "¿He contribuido, en el seno de mi familia, al bien y a la alegría de los demás con mi paciencia y verdadero amor?", "¿He sido respetuoso con mis padres, prestándoles atención y ayuda en sus necesidades?", "¿En mi estudio o trabajo soy justo, laborioso, honesto?"]);
 
 function iniciarChat() {
     document.querySelector(".start").style.display = "none";
@@ -354,8 +352,7 @@ function guardarRespuestasBackend() {
     let textoFinal = "";
 
     Object.entries(respuestasUsuario).forEach(([pregunta, valor]) => {
-        const apuntar = preguntasPositivas.has(pregunta) ? valor !== "Muchas veces." : valor !== "Nunca.";
-        if (apuntar) {
+        if (valor !== "Nunca.") {
             textoFinal += "• " + valor.replace(/\.$/, ":") + " " + pregunta + "\n";
         }
     });

@@ -7,7 +7,7 @@ Web [www.yomeconfieso.es](https://www.yomeconfieso.es): guía para el examen de 
 - `index.html` — portada
 - `saber-mas/` — antes de empezar: qué es la confesión, sus cinco partes, dudas y vídeos
 - Las cinco partes de la confesión:
-  1. Examen de conciencia — `2-examen*/` (juego de selección o selección de cartas) y `3-preguntas*/`, en seis versiones: niños (`-primaria`), jóvenes (`-jovenes`), novios (`-novios`), adultos (sin sufijo), matrimonios (`-matrimonios`) y abuelos (`-abuelos`). Las preguntas vienen del examen de la [Parroquia San Sebastián Mártir](https://www.sansebastianmartir.es/confesion#examen) y están en `herramientas/niveles.py`
+  1. Examen de conciencia — `2-examen*/` (juego de selección o selección de cartas) y `3-preguntas*/`, en seis versiones: niños (`-primaria`), jóvenes (`-jovenes`), novios (`-novios`), adultos (sin sufijo), matrimonios (`-matrimonios`) y abuelos (`-abuelos`). Las palabras y preguntas (1 genérica para «Poco», 2 concretas para «Regular», 3 incisivas para «Mucho») están en `herramientas/examenes.txt`, basadas en el examen de la [Parroquia San Sebastián Mártir](https://www.sansebastianmartir.es/confesion#examen)
   2. Dolor de los pecados — `dolor/`
   3. Propósito de la enmienda — `proposito/`
   4. Decir los pecados al confesor — `5-ayudas/` (antes de entrar) y `6-paso-a-paso/`

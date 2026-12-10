@@ -185,174 +185,172 @@ let respuestasUsuario = {};
 const preguntasMap = {
 "NO REZO": {
   0: [],
-  1: ["¿He dejado de rezar mis oraciones a Dios, a la Virgen o al Ángel de la guarda?"],
-  2: ["¿He dejado de rezar mis oraciones a Dios, a la Virgen o al Ángel de la guarda?"],
-  3: ["¿He dejado de rezar mis oraciones a Dios, a la Virgen o al Ángel de la guarda?"]
+  1: ["¿Me he olvidado alguna vez de rezar?"],
+  2: ["¿He dejado de rezar mis oraciones a Dios, a la Virgen o al Ángel de la guarda?", "¿He rezado deprisa y sin pensar en lo que decía?"],
+  3: ["¿Me he pasado días enteros sin hablar con Dios?", "¿Me he olvidado de dar gracias a Dios al levantarme y al acostarme?", "¿Me ha dado pereza o vergüenza rezar delante de otros?"]
 },
 
 "SIN MISA": {
   0: [],
-  1: ["¿He faltado a Misa los domingos por flojera?"],
-  2: ["¿He faltado a Misa los domingos por flojera?"],
-  3: ["¿He faltado a Misa los domingos por flojera?"]
+  1: ["¿He faltado a Misa algún domingo?"],
+  2: ["¿He faltado a Misa los domingos por flojera?", "¿He puesto excusas a mis padres para no ir a Misa?"],
+  3: ["¿He faltado a Misa muchos domingos aunque podía ir?", "¿He mentido o me he escondido para no tener que ir a Misa?", "¿He pensado que la Misa es un rollo, olvidando que Jesús me espera allí?"]
 },
 
 "EN LA IGLESIA": {
   0: [],
-  1: ["¿Me he portado mal en la Iglesia o he hablado con otros niños?"],
-  2: ["¿Me he portado mal en la Iglesia o he hablado con otros niños?"],
-  3: ["¿Me he portado mal en la Iglesia o he hablado con otros niños?"]
+  1: ["¿Me he portado mal en la iglesia?"],
+  2: ["¿He hablado o jugado con otros niños durante la Misa?", "¿He estado distraído sin escuchar lo que se decía?"],
+  3: ["¿He molestado a otros mientras rezaban?", "¿Me he reído o he hecho tonterías en la Consagración o en la Comunión?", "¿He tratado sin respeto las cosas de la iglesia?"]
 },
 
 "NO RESPETAR": {
   0: [],
-  1: ["¿He faltado al respeto y cariño hacia familiares y profesores?"],
-  2: ["¿He faltado al respeto y cariño hacia familiares y profesores?"],
-  3: ["¿He faltado al respeto y cariño hacia familiares y profesores?"]
+  1: ["¿He faltado al respeto a alguien de mi familia o a algún profesor?"],
+  2: ["¿He contestado mal a mis familiares?", "¿He faltado al respeto y al cariño a mis profesores?"],
+  3: ["¿Me he burlado de mis profesores o de personas mayores?", "¿He dicho palabras feas o insultos a mi familia?", "¿He tratado mal a mis abuelos o a otras personas mayores?"]
 },
 
 "DESOBEDIENCIA": {
   0: [],
-  1: ["¿He desobedecido a mis padres o les he faltado al respeto de palabra o con el pensamiento?"],
-  2: ["¿He desobedecido a mis padres o les he faltado al respeto de palabra o con el pensamiento?"],
-  3: ["¿He desobedecido a mis padres o les he faltado al respeto de palabra o con el pensamiento?"]
+  1: ["¿He desobedecido a mis padres?"],
+  2: ["¿He tardado en obedecer o lo he hecho con mala cara?", "¿He faltado al respeto a mis padres de palabra?"],
+  3: ["¿He hecho a escondidas lo que mis padres me habían prohibido?", "¿He pensado mal de mis padres o les he faltado al respeto con el pensamiento?", "¿He desobedecido a propósito para hacerles enfadar?"]
 },
 
 "PELEAS": {
   0: [],
-  1: ["¿Peleo frecuentemente con mis hermanos o amigos?"],
-  2: ["¿Peleo frecuentemente con mis hermanos o amigos?"],
-  3: ["¿Peleo frecuentemente con mis hermanos o amigos?"]
+  1: ["¿Me he peleado con mis hermanos o amigos?"],
+  2: ["¿Peleo con frecuencia con mis hermanos?", "¿He discutido con mis amigos por tonterías?"],
+  3: ["¿He pegado o hecho daño a alguien en una pelea?", "¿He empezado yo las peleas o he hecho rabiar a otros a propósito?", "¿He seguido enfadado sin querer hacer las paces?"]
 },
 
 "NO AYUDO EN CASA": {
   0: [],
-  1: ["¿He dejado de ayudar en casa, o he sido desordenado con las cosas materiales?"],
-  2: ["¿He dejado de ayudar en casa, o he sido desordenado con las cosas materiales?"],
-  3: ["¿He dejado de ayudar en casa, o he sido desordenado con las cosas materiales?"]
+  1: ["¿He dejado de ayudar en casa?"],
+  2: ["¿He dejado mis cosas desordenadas para que otros las recojan?", "¿Me he escaqueado cuando me pedían ayuda?"],
+  3: ["¿He protestado cada vez que me han pedido ayuda?", "¿He tratado mal las cosas de casa o las he roto por descuido?", "¿He dejado que mis padres lo hagan todo sin pensar en lo cansados que están?"]
 },
 
 "CAPRICHOS": {
   0: [],
-  1: ["¿He comido más de lo necesario?", "¿Me he dejado llevar por caprichos?"],
-  2: ["¿He comido más de lo necesario?", "¿Me he dejado llevar por caprichos?"],
-  3: ["¿He comido más de lo necesario?", "¿Me he dejado llevar por caprichos?"]
+  1: ["¿Me he dejado llevar por caprichos?"],
+  2: ["¿He comido más de lo necesario?", "¿He protestado por la comida o he dejado lo que no me gustaba?"],
+  3: ["¿He pedido cosas sin parar hasta que me las han dado?", "¿He montado una rabieta cuando no me han dado un capricho?", "¿He comido golosinas a escondidas?"]
 },
 
 "GASTAR DINERO": {
   0: [],
-  1: ["¿He gastado en cosas innecesarias o no devuelvo el dinero que me sobra de lo que me dejan?"],
-  2: ["¿He gastado en cosas innecesarias o no devuelvo el dinero que me sobra de lo que me dejan?"],
-  3: ["¿He gastado en cosas innecesarias o no devuelvo el dinero que me sobra de lo que me dejan?"]
+  1: ["¿He gastado dinero en cosas que no necesitaba?"],
+  2: ["¿He gastado en cosas innecesarias?", "¿Me he quedado el dinero que me sobraba de lo que me dejaron?"],
+  3: ["¿He cogido dinero de casa sin permiso?", "¿He mentido sobre lo que me había gastado?", "¿He pedido dinero sin parar a mis padres o abuelos para caprichos?"]
 },
 
 "NO COMPARTO": {
   0: [],
-  1: ["¿No he dado limosna en la Iglesia o a gente necesitada?"],
-  2: ["¿No he dado limosna en la Iglesia o a gente necesitada?"],
-  3: ["¿No he dado limosna en la Iglesia o a gente necesitada?"]
+  1: ["¿He dejado de ayudar a quien lo necesitaba?"],
+  2: ["¿He dejado de dar limosna en la Iglesia pudiendo darla?", "¿He pasado de largo ante alguien que necesitaba ayuda?"],
+  3: ["¿Me he guardado todo para mí sin pensar en los pobres?", "¿Me he reído de alguien por ser pobre o por su ropa?", "¿He gastado en caprichos lo que podía haber compartido con gente necesitada?"]
 },
 
 "A ESCONDIDAS": {
   0: [],
-  1: ["¿He visto o hecho cosas inconvenientes que no haría delante de mis padres?"],
-  2: ["¿He visto o hecho cosas inconvenientes que no haría delante de mis padres?"],
-  3: ["¿He visto o hecho cosas inconvenientes que no haría delante de mis padres?"]
+  1: ["¿He visto o hecho cosas que no haría delante de mis padres?"],
+  2: ["¿He visto vídeos o imágenes que sé que no están bien?", "¿He dicho o escuchado palabras o chistes feos?"],
+  3: ["¿He buscado a propósito cosas impuras en el móvil o en internet?", "¿He hecho cosas impuras, solo o con otros?", "¿He enseñado a otros niños cosas que no están bien?"]
 },
 
 "PANTALLAS": {
   0: [],
-  1: ["¿Dedico mucho tiempo a la televisión o a los juegos sin estudiar o hacer los deberes?"],
-  2: ["¿Dedico mucho tiempo a la televisión o a los juegos sin estudiar o hacer los deberes?"],
-  3: ["¿Dedico mucho tiempo a la televisión o a los juegos sin estudiar o hacer los deberes?"]
+  1: ["¿He pasado demasiado tiempo con la tele, el móvil o los juegos?"],
+  2: ["¿Dedico mucho tiempo a la televisión o a los juegos sin estudiar o hacer los deberes?", "¿Me he enfadado cuando me han quitado la pantalla?"],
+  3: ["¿He jugado o visto la tele a escondidas cuando no me dejaban?", "¿He mentido sobre el tiempo que pasaba con las pantallas?", "¿He preferido las pantallas antes que estar con mi familia o rezar?"]
 },
 
 "ROBAR": {
   0: [],
-  1: ["¿He robado cosas a mis compañeros o en las tiendas?"],
-  2: ["¿He robado cosas a mis compañeros o en las tiendas?"],
-  3: ["¿He robado cosas a mis compañeros o en las tiendas?"]
+  1: ["¿He cogido algo que no era mío?"],
+  2: ["¿He cogido cosas de mis compañeros sin permiso?", "¿Me he quedado algo que encontré sin intentar devolverlo?"],
+  3: ["¿He robado cosas en las tiendas?", "¿He robado cosas a mis compañeros o en casa?", "¿Todavía tengo algo robado sin devolverlo?"]
 },
 
 "MENTIROSO/A": {
   0: [],
-  1: ["¿He dicho mentiras a mis padres, profesores o amigos?"],
-  2: ["¿He dicho mentiras a mis padres, profesores o amigos?"],
-  3: ["¿He dicho mentiras a mis padres, profesores o amigos?"]
+  1: ["¿He dicho mentiras?"],
+  2: ["¿He dicho mentiras a mis padres?", "¿He mentido a mis profesores o amigos para librarme de un castigo?"],
+  3: ["¿He echado la culpa a otro de algo que hice yo?", "¿He inventado cosas para quedar bien o para hacer daño a alguien?", "¿Miento tanto que ya me cuesta decir la verdad?"]
 },
 
 "ENVIDIOSO/A": {
   0: [],
   1: ["¿He tenido envidia?"],
-  2: ["¿He tenido envidia?"],
-  3: ["¿He tenido envidia?"]
+  2: ["¿Me ha dado rabia que otros tengan cosas que yo no tengo?", "¿Me he puesto triste cuando a otro le iba bien?"],
+  3: ["¿Me he alegrado cuando a otro le ha ido mal?", "¿He estropeado o criticado algo de otro por envidia?", "¿He dejado de ser amigo de alguien por envidia?"]
 },
 
 "ORGULLOSO/A": {
   0: [],
-  1: ["¿He sido orgulloso?", "¿He despreciado a otros niños creyéndome más que ellos?"],
-  2: ["¿He sido orgulloso?", "¿He despreciado a otros niños creyéndome más que ellos?"],
-  3: ["¿He sido orgulloso?", "¿He despreciado a otros niños creyéndome más que ellos?"]
+  1: ["¿He sido orgulloso?"],
+  2: ["¿Me he creído mejor que otros niños?", "¿Me he enfadado cuando me corregían?"],
+  3: ["¿He despreciado a otros niños creyéndome más que ellos?", "¿He dejado fuera de los juegos a alguien por creerme más?", "¿Me cuesta mucho reconocer que me he equivocado?"]
 },
 
 "DEBERES": {
   0: [],
-  1: ["¿He hecho los deberes mal, sin prestar atención, sin esforzarme?", "¿Me he olvidado de ofrecerle a Dios mis estudios?", "¿He dejado de luchar por sacar buenas calificaciones?"],
-  2: ["¿He hecho los deberes mal, sin prestar atención, sin esforzarme?", "¿Me he olvidado de ofrecerle a Dios mis estudios?", "¿He dejado de luchar por sacar buenas calificaciones?"],
-  3: ["¿He hecho los deberes mal, sin prestar atención, sin esforzarme?", "¿Me he olvidado de ofrecerle a Dios mis estudios?", "¿He dejado de luchar por sacar buenas calificaciones?"]
+  1: ["¿He hecho mal los deberes?"],
+  2: ["¿He hecho los deberes mal, sin prestar atención, sin esforzarme?", "¿Me he olvidado de ofrecerle a Dios mis estudios?"],
+  3: ["¿He dejado de luchar por sacar buenas calificaciones?", "¿He copiado en exámenes o deberes?", "¿He molestado en clase sin dejar estudiar a los demás?"]
 },
 
 "SUPERSTICIÓN": {
   0: [],
   1: ["¿He jugado con cosas supersticiosas?"],
-  2: ["¿He jugado con cosas supersticiosas?"],
-  3: ["¿He jugado con cosas supersticiosas?"]
+  2: ["¿He creído en la suerte, los amuletos o los horóscopos?", "¿He jugado a juegos de espíritus o de magia?"],
+  3: ["¿He confiado en la suerte o en amuletos en vez de confiar en Dios?", "¿He tenido más miedo de esas cosas que confianza en Dios?", "¿He animado a otros niños a jugar con esas cosas?"]
 },
 
 "COMULGAR MAL": {
   0: [],
-  1: ["¿He comulgado sabiendo que tenía algún pecado mortal?"],
-  2: ["¿He comulgado sabiendo que tenía algún pecado mortal?"],
-  3: ["¿He comulgado sabiendo que tenía algún pecado mortal?"]
+  1: ["¿He comulgado sin estar bien preparado?"],
+  2: ["¿He comulgado distraído o sin pensar en Jesús?", "¿He comulgado sin guardar el ayuno de una hora antes?"],
+  3: ["¿He comulgado sabiendo que tenía algún pecado mortal?", "¿He callado algún pecado en la confesión por vergüenza?", "¿He comulgado solo para que no me vieran quedarme en el banco?"]
 },
 
 "NO PERDONO": {
   0: [],
-  1: ["¿Me he negado a pedir perdón cuando lo he hecho mal?", "¿Me he negado a perdonar a otros?"],
+  1: ["¿Me ha costado pedir perdón o perdonar?"],
   2: ["¿Me he negado a pedir perdón cuando lo he hecho mal?", "¿Me he negado a perdonar a otros?"],
-  3: ["¿Me he negado a pedir perdón cuando lo he hecho mal?", "¿Me he negado a perdonar a otros?"]
+  3: ["¿Sigo enfadado con alguien desde hace mucho tiempo?", "¿He querido vengarme de alguien?", "¿He deseado que le pasen cosas malas a quien me hizo daño?"]
 },
 
 "MAL EJEMPLO": {
   0: [],
   1: ["¿He dado mal ejemplo a los demás?"],
-  2: ["¿He dado mal ejemplo a los demás?"],
-  3: ["¿He dado mal ejemplo a los demás?"]
+  2: ["¿He dado mal ejemplo a mis hermanos pequeños?", "¿He animado a otros a portarse mal?"],
+  3: ["¿He enseñado a otros a decir palabrotas o a hacer cosas malas?", "¿Me he burlado de quien se portaba bien?", "¿He llevado a algún amigo a desobedecer a sus padres?"]
 },
 
 "TRAMPAS": {
   0: [],
-  1: ["¿He sido injusto o tramposo en los deportes y juegos en casa o en el colegio?"],
-  2: ["¿He sido injusto o tramposo en los deportes y juegos en casa o en el colegio?"],
-  3: ["¿He sido injusto o tramposo en los deportes y juegos en casa o en el colegio?"]
+  1: ["¿He hecho trampas?"],
+  2: ["¿He sido tramposo en los juegos en casa o en el colegio?", "¿He sido injusto en los deportes?"],
+  3: ["¿He hecho trampas para ganar aunque otros salieran perdiendo?", "¿He hecho daño a otros jugando sucio?", "¿Me he enfadado o he insultado a otros al perder?"]
 },
 
 "ESTROPEAR": {
   0: [],
-  1: ["¿He maltratado las cosas que no eran mías?"],
-  2: ["¿He maltratado las cosas que no eran mías?"],
-  3: ["¿He maltratado las cosas que no eran mías?"]
+  1: ["¿He tratado mal cosas que no eran mías?"],
+  2: ["¿He maltratado las cosas que no eran mías?", "¿He estropeado cosas del colegio o de la calle?"],
+  3: ["¿He roto algo a propósito?", "¿He roto algo y no he dicho que fui yo?", "¿He pintado o destrozado cosas de otros para hacer gracia?"]
 },
 
 "EGOÍSTA": {
   0: [],
-  1: ["¿He sido egoísta y me he negado a compartir mis cosas?"],
-  2: ["¿He sido egoísta y me he negado a compartir mis cosas?"],
-  3: ["¿He sido egoísta y me he negado a compartir mis cosas?"]
+  1: ["¿He sido egoísta?"],
+  2: ["¿Me he negado a compartir mis cosas?", "¿He querido siempre lo mejor para mí?"],
+  3: ["¿He dejado solo a algún compañero que no tenía con quién estar?", "¿He pensado solo en mí sin preocuparme de los demás?", "¿Me he enfadado cuando no se hacía lo que yo quería?"]
 }
 };
-
-const preguntasPositivas = new Set([]);
 
 function iniciarChat() {
     document.querySelector(".start").style.display = "none";
@@ -438,8 +436,7 @@ function guardarRespuestasBackend() {
     let textoFinal = "";
 
     Object.entries(respuestasUsuario).forEach(([pregunta, valor]) => {
-        const apuntar = preguntasPositivas.has(pregunta) ? valor !== "Muchas veces." : valor !== "Nunca.";
-        if (apuntar) {
+        if (valor !== "Nunca.") {
             textoFinal += "• " + valor.replace(/\.$/, ":") + " " + pregunta + "\n";
         }
     });

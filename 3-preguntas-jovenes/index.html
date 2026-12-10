@@ -185,97 +185,95 @@ let respuestasUsuario = {};
 const preguntasMap = {
 "Comulgar mal": {
   0: [],
-  1: ["¿Me he acercado estando en pecado grave o mortal a recibir la Comunión?", "¿He callado por vergüenza algún pecado mortal en mis confesiones anteriores?"],
-  2: ["¿Me he acercado estando en pecado grave o mortal a recibir la Comunión?", "¿He callado por vergüenza algún pecado mortal en mis confesiones anteriores?"],
-  3: ["¿Me he acercado estando en pecado grave o mortal a recibir la Comunión?", "¿He callado por vergüenza algún pecado mortal en mis confesiones anteriores?"]
+  1: ["¿Me he preparado poco para recibir los sacramentos?"],
+  2: ["¿Me he acercado a comulgar sin estar bien preparado?", "¿He dejado pasar mucho tiempo sin confesarme?"],
+  3: ["¿Me he acercado estando en pecado grave o mortal a recibir la Comunión?", "¿He callado por vergüenza algún pecado mortal en mis confesiones anteriores?", "¿He comulgado por quedar bien delante de otros, sabiendo que no debía?"]
 },
 
 "Dudas de fe": {
   0: [],
-  1: ["¿He dudado o negado las verdades de la fe católica?", "¿He puesto en peligro mi fe leyendo libros o revistas contrarias a la fe católica o he asistido a reuniones de sectas que no son católicas?"],
-  2: ["¿He dudado o negado las verdades de la fe católica?", "¿He puesto en peligro mi fe leyendo libros o revistas contrarias a la fe católica o he asistido a reuniones de sectas que no son católicas?"],
-  3: ["¿He dudado o negado las verdades de la fe católica?", "¿He puesto en peligro mi fe leyendo libros o revistas contrarias a la fe católica o he asistido a reuniones de sectas que no son católicas?"]
+  1: ["¿He descuidado mi fe?"],
+  2: ["¿He dudado de las verdades de la fe católica sin buscar respuestas?", "¿Me he avergonzado de ser cristiano delante de mis amigos?"],
+  3: ["¿He negado las verdades de la fe católica?", "¿He puesto en peligro mi fe con libros, redes o contenidos contrarios a la fe católica?", "¿He asistido a reuniones de sectas que no son católicas?"]
 },
 
 "Superstición": {
   0: [],
-  1: ["¿He sido supersticioso o practicado el espiritismo?"],
-  2: ["¿He sido supersticioso o practicado el espiritismo?"],
-  3: ["¿He sido supersticioso o practicado el espiritismo?"]
+  1: ["¿He dado importancia a cosas supersticiosas?"],
+  2: ["¿He creído en horóscopos, amuletos o en la suerte?", "¿He consultado el tarot, videntes o cosas parecidas?"],
+  3: ["¿He practicado el espiritismo o la ouija?", "¿He buscado en lo oculto respuestas que solo Dios puede dar?", "¿He llevado a otros a esas prácticas?"]
 },
 
 "Blasfemia": {
   0: [],
-  1: ["¿He tomado el nombre de Dios en vano?", "¿He blasfemado?", "¿He jurado sin necesidad o sin verdad?"],
-  2: ["¿He tomado el nombre de Dios en vano?", "¿He blasfemado?", "¿He jurado sin necesidad o sin verdad?"],
-  3: ["¿He tomado el nombre de Dios en vano?", "¿He blasfemado?", "¿He jurado sin necesidad o sin verdad?"]
+  1: ["¿He usado el nombre de Dios sin respeto?"],
+  2: ["¿He tomado el nombre de Dios en vano?", "¿He jurado sin necesidad o sin verdad?"],
+  3: ["¿He blasfemado contra Dios, la Virgen o los santos?", "¿Me he burlado de las cosas sagradas o de alguien por su fe?", "¿He jurado en falso para engañar a alguien?"]
 },
 
 "Sin Misa": {
   0: [],
-  1: ["¿He faltado a Misa los domingos o días festivos por mi culpa y sin una razón grave?", "¿He cumplido los días de ayuno y abstinencia?"],
-  2: ["¿He faltado a Misa los domingos o días festivos por mi culpa y sin una razón grave?", "¿He cumplido los días de ayuno y abstinencia?"],
-  3: ["¿He faltado a Misa los domingos o días festivos por mi culpa y sin una razón grave?", "¿He cumplido los días de ayuno y abstinencia?"]
+  1: ["¿He faltado a Misa algún domingo?"],
+  2: ["¿He faltado a Misa los domingos o días festivos por mi culpa y sin una razón grave?", "¿He dejado de cumplir los días de ayuno y abstinencia?"],
+  3: ["¿He faltado a Misa muchas veces aunque podía ir?", "¿He puesto los planes con amigos, el deporte o el sueño por delante de la Misa?", "¿He estado en Misa con el móvil o sin ningún interés?"]
 },
 
 "Desobediencia": {
   0: [],
-  1: ["¿He desobedecido a mis padres o superiores en materias de importancia?", "¿Les he mentido u ocultado la verdad?"],
-  2: ["¿He desobedecido a mis padres o superiores en materias de importancia?", "¿Les he mentido u ocultado la verdad?"],
-  3: ["¿He desobedecido a mis padres o superiores en materias de importancia?", "¿Les he mentido u ocultado la verdad?"]
+  1: ["¿He desobedecido a mis padres o superiores?"],
+  2: ["¿He desobedecido a mis padres o superiores en materias de importancia?", "¿He contestado mal a mis padres?"],
+  3: ["¿Les he mentido u ocultado la verdad?", "¿He hecho a escondidas lo que me habían prohibido?", "¿He hecho sufrir a mis padres con mi forma de tratarles?"]
 },
 
 "Rencor": {
   0: [],
-  1: ["¿Tengo enemistad, odio o rencor contra alguien?", "¿Rehúso perdonarle?", "¿He causado daño a alguien?"],
-  2: ["¿Tengo enemistad, odio o rencor contra alguien?", "¿Rehúso perdonarle?", "¿He causado daño a alguien?"],
-  3: ["¿Tengo enemistad, odio o rencor contra alguien?", "¿Rehúso perdonarle?", "¿He causado daño a alguien?"]
+  1: ["¿He guardado rencor a alguien?"],
+  2: ["¿Tengo enemistad, odio o rencor contra alguien?", "¿Rehúso perdonar a alguien?"],
+  3: ["¿He causado daño a alguien de palabra, de obra o en redes?", "¿He deseado el mal o buscado vengarme de alguien?", "¿He humillado, excluido o acosado a alguien?"]
 },
 
 "Alcohol y drogas": {
   0: [],
-  1: ["¿Me he embriagado, bebido con exceso o tomado drogas?"],
-  2: ["¿Me he embriagado, bebido con exceso o tomado drogas?"],
-  3: ["¿Me he embriagado, bebido con exceso o tomado drogas?"]
+  1: ["¿He bebido más de la cuenta?"],
+  2: ["¿Me he embriagado o he bebido con exceso?", "¿Me he subido a un coche con quien había bebido, o he conducido después de beber?"],
+  3: ["¿He tomado drogas?", "¿He animado o facilitado a otros que beban o tomen drogas?", "¿He puesto en peligro mi vida o la de otros por el alcohol o las drogas?"]
 },
 
 "Aborto": {
   0: [],
-  1: ["¿He practicado, aconsejado o facilitado el grave crimen del aborto?"],
-  2: ["¿He practicado, aconsejado o facilitado el grave crimen del aborto?"],
-  3: ["¿He practicado, aconsejado o facilitado el grave crimen del aborto?"]
+  1: ["¿He tomado a la ligera el valor de la vida desde la concepción?"],
+  2: ["¿He aconsejado a alguien abortar?", "¿He usado la píldora del día después?"],
+  3: ["¿He practicado el grave crimen del aborto?", "¿He facilitado, pagado o presionado a alguien para abortar?", "¿He callado este pecado en la confesión por miedo o vergüenza?"]
 },
 
 "Impureza": {
   0: [],
-  1: ["¿He aceptado pensamientos o miradas impuras?", "¿He visto películas inmorales?", "¿He tenido conversaciones vulgares o impuras?", "¿He realizado actos impuros? ¿Solo o con otra persona?", "¿He tomado píldoras anticonceptivas o preservativos?"],
-  2: ["¿He aceptado pensamientos o miradas impuras?", "¿He visto películas inmorales?", "¿He tenido conversaciones vulgares o impuras?", "¿He realizado actos impuros? ¿Solo o con otra persona?", "¿He tomado píldoras anticonceptivas o preservativos?"],
-  3: ["¿He aceptado pensamientos o miradas impuras?", "¿He visto películas inmorales?", "¿He tenido conversaciones vulgares o impuras?", "¿He realizado actos impuros? ¿Solo o con otra persona?", "¿He tomado píldoras anticonceptivas o preservativos?"]
+  1: ["¿He faltado a la pureza?"],
+  2: ["¿He aceptado pensamientos o miradas impuras?", "¿He visto películas, series o imágenes inmorales?"],
+  3: ["¿He tenido conversaciones vulgares o impuras?", "¿He realizado actos impuros, solo o con otra persona?", "¿He tomado píldoras anticonceptivas o usado preservativos?"]
 },
 
 "Robo": {
   0: [],
-  1: ["¿He tomado dinero o cosas que no son mías? ¿Cuánto?", "¿He restituido o reparado por el daño causado?", "¿He sido honrado en mis negocios?"],
-  2: ["¿He tomado dinero o cosas que no son mías? ¿Cuánto?", "¿He restituido o reparado por el daño causado?", "¿He sido honrado en mis negocios?"],
-  3: ["¿He tomado dinero o cosas que no son mías? ¿Cuánto?", "¿He restituido o reparado por el daño causado?", "¿He sido honrado en mis negocios?"]
+  1: ["¿Me he quedado con algo que no era mío?"],
+  2: ["¿He tomado dinero o cosas que no son mías?", "¿He dejado de ser honrado en mis negocios o compras?"],
+  3: ["¿He robado algo de valor? ¿Cuánto?", "¿He dejado sin restituir o reparar el daño causado?", "¿He pirateado, copiado o defraudado sabiendo que era injusto?"]
 },
 
 "Mentira": {
   0: [],
   1: ["¿He dicho mentiras?"],
-  2: ["¿He dicho mentiras?"],
-  3: ["¿He dicho mentiras?"]
+  2: ["¿He mentido para librarme de un problema?", "¿He mentido para quedar bien?"],
+  3: ["¿He mentido haciendo daño a otros?", "¿He llevado una doble vida, distinta en casa y fuera?", "¿He engañado a alguien que confiaba en mí?"]
 },
 
 "Calumnia": {
   0: [],
-  1: ["¿He calumniado o descubierto, sin causa justa, defectos graves de otra persona, aunque sean ciertos, pero no conocidos?", "¿He hecho juicios temerarios contra el prójimo?", "¿He reparado el daño que haya podido seguirse?"],
-  2: ["¿He calumniado o descubierto, sin causa justa, defectos graves de otra persona, aunque sean ciertos, pero no conocidos?", "¿He hecho juicios temerarios contra el prójimo?", "¿He reparado el daño que haya podido seguirse?"],
-  3: ["¿He calumniado o descubierto, sin causa justa, defectos graves de otra persona, aunque sean ciertos, pero no conocidos?", "¿He hecho juicios temerarios contra el prójimo?", "¿He reparado el daño que haya podido seguirse?"]
+  1: ["¿He hablado mal de otros?"],
+  2: ["¿He hecho juicios temerarios contra el prójimo?", "¿He criticado a otros por la espalda o en redes?"],
+  3: ["¿He calumniado o descubierto, sin causa justa, defectos graves de otra persona, aunque sean ciertos, pero no conocidos?", "¿He difundido rumores, mensajes o fotos que dañaban a alguien?", "¿He dejado sin reparar el daño que haya podido seguirse?"]
 }
 };
-
-const preguntasPositivas = new Set(["¿He cumplido los días de ayuno y abstinencia?", "¿He restituido o reparado por el daño causado?", "¿He sido honrado en mis negocios?", "¿He reparado el daño que haya podido seguirse?"]);
 
 function iniciarChat() {
     document.querySelector(".start").style.display = "none";
@@ -361,8 +359,7 @@ function guardarRespuestasBackend() {
     let textoFinal = "";
 
     Object.entries(respuestasUsuario).forEach(([pregunta, valor]) => {
-        const apuntar = preguntasPositivas.has(pregunta) ? valor !== "Muchas veces." : valor !== "Nunca.";
-        if (apuntar) {
+        if (valor !== "Nunca.") {
             textoFinal += "• " + valor.replace(/\.$/, ":") + " " + pregunta + "\n";
         }
     });

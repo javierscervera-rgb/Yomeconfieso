@@ -185,97 +185,95 @@ let respuestasUsuario = {};
 const preguntasMap = {
 "Tibieza": {
   0: [],
-  1: ["¿Aceptamos la mediocridad en las cosas de Dios?", "¿Vivimos esquivando las cruces que nos santificarían?", "¿Tenemos tendencia a confiar más en nosotros mismos que en la gracia?"],
-  2: ["¿Aceptamos la mediocridad en las cosas de Dios?", "¿Vivimos esquivando las cruces que nos santificarían?", "¿Tenemos tendencia a confiar más en nosotros mismos que en la gracia?"],
-  3: ["¿Aceptamos la mediocridad en las cosas de Dios?", "¿Vivimos esquivando las cruces que nos santificarían?", "¿Tenemos tendencia a confiar más en nosotros mismos que en la gracia?"]
+  1: ["¿Nos hemos conformado con poco en las cosas de Dios?"],
+  2: ["¿Aceptamos la mediocridad en las cosas de Dios?", "¿Tenemos tendencia a confiar más en nosotros mismos que en la gracia?"],
+  3: ["¿Vivimos esquivando las cruces que nos santificarían?", "¿Nos quejamos de la enfermedad o la soledad sin ofrecerlas a Dios?", "¿Hemos dejado de luchar por ser santos pensando que ya es tarde?"]
 },
 
 "Crítica a la Iglesia": {
   0: [],
-  1: ["¿Tenemos tendencia a criticar a la Iglesia?", "¿Contribuimos al desprestigio de las personas consagradas a Dios?"],
-  2: ["¿Tenemos tendencia a criticar a la Iglesia?", "¿Contribuimos al desprestigio de las personas consagradas a Dios?"],
-  3: ["¿Tenemos tendencia a criticar a la Iglesia?", "¿Contribuimos al desprestigio de las personas consagradas a Dios?"]
+  1: ["¿Hemos criticado a la Iglesia?"],
+  2: ["¿Tenemos tendencia a criticar a la Iglesia?", "¿Hablamos mal de los sacerdotes de la parroquia?"],
+  3: ["¿Contribuimos al desprestigio de las personas consagradas a Dios?", "¿Hemos alejado a hijos o nietos de la Iglesia con nuestras críticas?", "¿Hemos sembrado división en la parroquia?"]
 },
 
 "Tacañería": {
   0: [],
-  1: ["¿Somos tacaños en la ayuda económica a la Iglesia?", "¿No damos limosna ni por casualidad?", "¿Exigimos mucho y damos poco?"],
-  2: ["¿Somos tacaños en la ayuda económica a la Iglesia?", "¿No damos limosna ni por casualidad?", "¿Exigimos mucho y damos poco?"],
-  3: ["¿Somos tacaños en la ayuda económica a la Iglesia?", "¿No damos limosna ni por casualidad?", "¿Exigimos mucho y damos poco?"]
+  1: ["¿Hemos sido poco generosos?"],
+  2: ["¿Somos tacaños en la ayuda económica a la Iglesia?", "¿Exigimos mucho y damos poco?"],
+  3: ["¿No damos limosna ni por casualidad?", "¿Vivimos apegados al dinero pensando solo en nuestra seguridad?", "¿Hemos sido tacaños con nuestros hijos y nietos?"]
 },
 
 "Misa y confesión": {
   0: [],
-  1: ["¿Llegamos habitualmente tarde a Misa?", "¿Hemos estado demasiado tiempo sin confesar?", "¿Descuidamos el ayuno y la abstinencia?"],
-  2: ["¿Llegamos habitualmente tarde a Misa?", "¿Hemos estado demasiado tiempo sin confesar?", "¿Descuidamos el ayuno y la abstinencia?"],
-  3: ["¿Llegamos habitualmente tarde a Misa?", "¿Hemos estado demasiado tiempo sin confesar?", "¿Descuidamos el ayuno y la abstinencia?"]
+  1: ["¿Hemos descuidado la Misa o la confesión?"],
+  2: ["¿Llegamos habitualmente tarde a Misa?", "¿Descuidamos el ayuno y la abstinencia, cuando la salud lo permite?"],
+  3: ["¿Hemos estado demasiado tiempo sin confesar?", "¿Hemos faltado a Misa pudiendo ir?", "¿Hemos dejado de pedir que nos traigan la Comunión a casa estando enfermos?"]
 },
 
 "Sin oración": {
   0: [],
-  1: ["¿Descuidamos la oración personal?", "¿No procuramos adquirir la debida formación religiosa?"],
-  2: ["¿Descuidamos la oración personal?", "¿No procuramos adquirir la debida formación religiosa?"],
-  3: ["¿Descuidamos la oración personal?", "¿No procuramos adquirir la debida formación religiosa?"]
+  1: ["¿Hemos rezado poco?"],
+  2: ["¿Descuidamos la oración personal?", "¿Hemos dejado de rezar por nuestros hijos y nietos?"],
+  3: ["¿No procuramos adquirir la debida formación religiosa?", "¿Hemos desperdiciado el tiempo libre sin dedicarle un rato a Dios?", "¿Rezamos solo para pedir, y nunca para dar gracias?"]
 },
 
 "Apostolado": {
   0: [],
-  1: ["¿Damos por supuesto que el apostolado es cosa de los otros?"],
-  2: ["¿Damos por supuesto que el apostolado es cosa de los otros?"],
-  3: ["¿Damos por supuesto que el apostolado es cosa de los otros?"]
+  1: ["¿Hemos pensado que hablar de Dios es cosa de otros?"],
+  2: ["¿Damos por supuesto que el apostolado es cosa de los otros?", "¿Hemos dejado de transmitir la fe a nuestros nietos?"],
+  3: ["¿Nos hemos callado por miedo a molestar a hijos o nietos?", "¿Hemos dado un mal ejemplo de fe a nuestra familia?", "¿Hemos desaprovechado ocasiones de acercar a alguien a Dios?"]
 },
 
 "Familia": {
   0: [],
-  1: ["¿Somos negligentes en la atención debida al esposo o esposa?", "¿Somos negligentes en la educación de los hijos y de los nietos, quizá con el pretexto del mucho trabajo?", "¿Sólo nos preocupamos de que nuestros hijos nos complazcan, y rara vez les damos una alegría?"],
-  2: ["¿Somos negligentes en la atención debida al esposo o esposa?", "¿Somos negligentes en la educación de los hijos y de los nietos, quizá con el pretexto del mucho trabajo?", "¿Sólo nos preocupamos de que nuestros hijos nos complazcan, y rara vez les damos una alegría?"],
-  3: ["¿Somos negligentes en la atención debida al esposo o esposa?", "¿Somos negligentes en la educación de los hijos y de los nietos, quizá con el pretexto del mucho trabajo?", "¿Sólo nos preocupamos de que nuestros hijos nos complazcan, y rara vez les damos una alegría?"]
+  1: ["¿Hemos descuidado a la familia?"],
+  2: ["¿Somos negligentes en la atención debida al esposo o esposa?", "¿Sólo nos preocupamos de que nuestros hijos nos complazcan, y rara vez les damos una alegría?"],
+  3: ["¿Somos negligentes en la educación de los hijos y de los nietos, quizá con el pretexto del mucho trabajo?", "¿Hemos desautorizado a nuestros hijos delante de los nietos?", "¿Hemos favorecido a unos hijos o nietos por encima de otros?"]
 },
 
 "Caprichos": {
   0: [],
-  1: ["¿Aumentamos innecesariamente la carga de los demás con caprichos y nuevas necesidades?"],
-  2: ["¿Aumentamos innecesariamente la carga de los demás con caprichos y nuevas necesidades?"],
-  3: ["¿Aumentamos innecesariamente la carga de los demás con caprichos y nuevas necesidades?"]
+  1: ["¿Hemos sido exigentes con nuestros caprichos?"],
+  2: ["¿Aumentamos innecesariamente la carga de los demás con caprichos y nuevas necesidades?", "¿Nos quejamos sin motivo?"],
+  3: ["¿Hemos exigido atención continua sin pensar en los demás?", "¿Hemos hecho sentir culpables a nuestros hijos por no hacer lo que queríamos?", "¿Hemos rechazado ayuda por orgullo, complicando la vida a otros?"]
 },
 
 "Pudor": {
   0: [],
   1: ["¿Nos falta sentido del pudor?"],
-  2: ["¿Nos falta sentido del pudor?"],
-  3: ["¿Nos falta sentido del pudor?"]
+  2: ["¿Hemos descuidado el pudor en el vestir o en las palabras?", "¿Hemos visto programas o contenidos indecentes?"],
+  3: ["¿Hemos contado chistes o tenido conversaciones impuras?", "¿Hemos consentido pensamientos impuros?", "¿Hemos dado mal ejemplo de pudor a los nietos?"]
 },
 
 "Orgullo": {
   0: [],
-  1: ["¿Estamos excesivamente seguros de las propias ideas?", "¿Nos sentimos como reyes no reconocidos o injustamente destronados, y, en consecuencia, siempre enfadados?", "¿Siempre lo vemos todo desde el punto de vista propio?"],
-  2: ["¿Estamos excesivamente seguros de las propias ideas?", "¿Nos sentimos como reyes no reconocidos o injustamente destronados, y, en consecuencia, siempre enfadados?", "¿Siempre lo vemos todo desde el punto de vista propio?"],
-  3: ["¿Estamos excesivamente seguros de las propias ideas?", "¿Nos sentimos como reyes no reconocidos o injustamente destronados, y, en consecuencia, siempre enfadados?", "¿Siempre lo vemos todo desde el punto de vista propio?"]
+  1: ["¿Hemos sido orgullosos?"],
+  2: ["¿Estamos excesivamente seguros de las propias ideas?", "¿Siempre lo vemos todo desde el punto de vista propio?"],
+  3: ["¿Nos sentimos como reyes no reconocidos o injustamente destronados, y, en consecuencia, siempre enfadados?", "¿Hemos impuesto nuestro criterio a hijos y nietos?", "¿Nos negamos a pedir perdón?"]
 },
 
 "Inquietud": {
   0: [],
-  1: ["¿Vivimos exageradamente inquietos por el porvenir?"],
-  2: ["¿Vivimos exageradamente inquietos por el porvenir?"],
-  3: ["¿Vivimos exageradamente inquietos por el porvenir?"]
+  1: ["¿Nos hemos preocupado en exceso?"],
+  2: ["¿Vivimos exageradamente inquietos por el porvenir?", "¿Nos angustian la salud o la muerte sin confiar en Dios?"],
+  3: ["¿Hemos perdido la paz y se la hemos quitado a otros con nuestras preocupaciones?", "¿Nos hemos negado a abandonarnos en la Providencia?", "¿Hemos temido la muerte olvidando que Dios nos espera?"]
 },
 
 "Indiferencia": {
   0: [],
-  1: ["¿No nos preocupa el sufrimiento ajeno ni las injusticias?", "¿Carecemos del «sentido del otro»?", "¿Pactamos fácilmente con la injusticia?"],
-  2: ["¿No nos preocupa el sufrimiento ajeno ni las injusticias?", "¿Carecemos del «sentido del otro»?", "¿Pactamos fácilmente con la injusticia?"],
-  3: ["¿No nos preocupa el sufrimiento ajeno ni las injusticias?", "¿Carecemos del «sentido del otro»?", "¿Pactamos fácilmente con la injusticia?"]
+  1: ["¿Nos ha importado poco lo que sufren los demás?"],
+  2: ["¿No nos preocupa el sufrimiento ajeno ni las injusticias?", "¿Carecemos del «sentido del otro»?"],
+  3: ["¿Pactamos fácilmente con la injusticia?", "¿Hemos dejado solos a vecinos o amigos enfermos?", "¿Hemos mirado hacia otro lado ante quien necesitaba ayuda?"]
 },
 
 "Interés": {
   0: [],
-  1: ["¿Sólo somos amables cuando nos conviene?", "¿Solemos pasar factura a los demás, por lo que hacemos o nos parece hacer por ellos?"],
+  1: ["¿Hemos sido amables solo por interés?"],
   2: ["¿Sólo somos amables cuando nos conviene?", "¿Solemos pasar factura a los demás, por lo que hacemos o nos parece hacer por ellos?"],
-  3: ["¿Sólo somos amables cuando nos conviene?", "¿Solemos pasar factura a los demás, por lo que hacemos o nos parece hacer por ellos?"]
+  3: ["¿Hemos echado en cara a hijos o nietos lo que hacemos por ellos?", "¿Hemos usado nuestra ayuda o la herencia para controlar a los demás?", "¿Hemos guardado rencor a quien no nos devolvió un favor?"]
 }
 };
-
-const preguntasPositivas = new Set([]);
 
 function iniciarChat() {
     document.querySelector(".start").style.display = "none";
@@ -361,8 +359,7 @@ function guardarRespuestasBackend() {
     let textoFinal = "";
 
     Object.entries(respuestasUsuario).forEach(([pregunta, valor]) => {
-        const apuntar = preguntasPositivas.has(pregunta) ? valor !== "Muchas veces." : valor !== "Nunca.";
-        if (apuntar) {
+        if (valor !== "Nunca.") {
             textoFinal += "• " + valor.replace(/\.$/, ":") + " " + pregunta + "\n";
         }
     });

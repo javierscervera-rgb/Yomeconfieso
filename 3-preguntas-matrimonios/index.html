@@ -185,132 +185,130 @@ let respuestasUsuario = {};
 const preguntasMap = {
 "Sin oración": {
   0: [],
-  1: ["¿Procuro amar a Dios sobre todas las cosas?", "¿Rezo todos los días en familia o me callo por vergüenza?"],
-  2: ["¿Procuro amar a Dios sobre todas las cosas?", "¿Rezo todos los días en familia o me callo por vergüenza?"],
-  3: ["¿Procuro amar a Dios sobre todas las cosas?", "¿Rezo todos los días en familia o me callo por vergüenza?"]
+  1: ["¿He descuidado mi relación con Dios?"],
+  2: ["¿He dejado de rezar en familia?", "¿Me he callado por vergüenza en vez de rezar con los míos?"],
+  3: ["¿He puesto otras cosas por encima de amar a Dios sobre todas las cosas?", "¿He pasado días sin rezar?", "¿He dejado a mis hijos sin el ejemplo de mi oración?"]
 },
 
 "Sin Misa": {
   0: [],
-  1: ["¿He faltado a Misa en domingo o día de fiesta?", "¿He hecho que mis hijos falten a Misa por mi culpa?"],
-  2: ["¿He faltado a Misa en domingo o día de fiesta?", "¿He hecho que mis hijos falten a Misa por mi culpa?"],
-  3: ["¿He faltado a Misa en domingo o día de fiesta?", "¿He hecho que mis hijos falten a Misa por mi culpa?"]
+  1: ["¿He faltado a Misa algún domingo?"],
+  2: ["¿He faltado a Misa en domingo o día de fiesta?", "¿He ido a Misa solo por cumplir, sin participar?"],
+  3: ["¿He hecho que mis hijos falten a Misa por mi culpa?", "¿He puesto los planes familiares por delante de la Misa?", "¿He faltado a Misa con frecuencia?"]
 },
 
 "Mis padres": {
   0: [],
-  1: ["¿Obedezco, cuido y honro a mis padres según mi edad y sus necesidades?"],
-  2: ["¿Obedezco, cuido y honro a mis padres según mi edad y sus necesidades?"],
-  3: ["¿Obedezco, cuido y honro a mis padres según mi edad y sus necesidades?"]
+  1: ["¿He descuidado a mis padres?"],
+  2: ["¿He dejado de cuidar y honrar a mis padres según sus necesidades?", "¿He tenido poca paciencia con mis padres mayores?"],
+  3: ["¿He desatendido a mis padres en su vejez o enfermedad?", "¿He discutido con mis padres de malas maneras?", "¿He enfrentado a mi cónyuge con mis padres, o a mis padres con mi cónyuge?"]
 },
 
 "Tiempo en familia": {
   0: [],
-  1: ["¿Doy tiempo a la familia para cenar juntos, diversiones... o estoy siendo egoísta con mis ratos de descanso?"],
-  2: ["¿Doy tiempo a la familia para cenar juntos, diversiones... o estoy siendo egoísta con mis ratos de descanso?"],
-  3: ["¿Doy tiempo a la familia para cenar juntos, diversiones... o estoy siendo egoísta con mis ratos de descanso?"]
+  1: ["¿He dedicado poco tiempo a mi familia?"],
+  2: ["¿He dejado de dar tiempo a la familia para cenar juntos o divertirnos?", "¿He sido egoísta con mis ratos de descanso?"],
+  3: ["¿He preferido las pantallas a estar con los míos?", "¿He dejado solo a mi cónyuge con las tareas de la casa y de los hijos?", "¿He hecho sentir a mi familia que solo les dedico lo que me sobra?"]
 },
 
 "Malas influencias": {
   0: [],
-  1: ["¿Protejo mi casa y los míos de las malas influencias del ambiente?"],
-  2: ["¿Protejo mi casa y los míos de las malas influencias del ambiente?"],
-  3: ["¿Protejo mi casa y los míos de las malas influencias del ambiente?"]
+  1: ["¿He descuidado el ambiente de mi casa?"],
+  2: ["¿He dejado de proteger mi casa y a los míos de las malas influencias del ambiente?", "¿He dejado a mis hijos usar las pantallas sin control?"],
+  3: ["¿He metido en casa contenidos contrarios a la fe o a la moral?", "¿He sido yo mismo una mala influencia para mis hijos?", "¿Me he despreocupado de conocer las amistades y ambientes de mis hijos?"]
 },
 
 "Manipulación": {
   0: [],
-  1: ["¿He manipulado con mis estados de ánimo y enfados para que se haga lo que quiero?"],
-  2: ["¿He manipulado con mis estados de ánimo y enfados para que se haga lo que quiero?"],
-  3: ["¿He manipulado con mis estados de ánimo y enfados para que se haga lo que quiero?"]
+  1: ["¿He usado mis enfados para salirme con la mía?"],
+  2: ["¿He manipulado con mis estados de ánimo y enfados para que se haga lo que quiero?", "¿He usado el silencio como castigo?"],
+  3: ["¿He chantajeado emocionalmente a mi esposo/a o a mis hijos?", "¿He creado mal ambiente en casa para imponer mi voluntad?", "¿He utilizado a mis hijos en contra de mi esposo/a?"]
 },
 
 "Prioridades": {
   0: [],
-  1: ["¿Doy más importancia al trabajo, amigos o aficiones u otras personas que a mi propio matrimonio?"],
-  2: ["¿Doy más importancia al trabajo, amigos o aficiones u otras personas que a mi propio matrimonio?"],
-  3: ["¿Doy más importancia al trabajo, amigos o aficiones u otras personas que a mi propio matrimonio?"]
+  1: ["¿He descuidado mi matrimonio?"],
+  2: ["¿Doy más importancia al trabajo que a mi propio matrimonio?", "¿Doy más importancia a los amigos o aficiones que a mi propio matrimonio?"],
+  3: ["¿He dado a otras personas el lugar que corresponde a mi esposo/a?", "¿He dejado de cuidar los detalles con mi esposo/a?", "¿He dado por hecho el amor de mi esposo/a sin cuidarlo?"]
 },
 
 "Respeto al cónyuge": {
   0: [],
-  1: ["¿Honro y respeto a mi esposo/a en todo momento?", "¿He compartido con mi esposo/a mis preocupaciones y alegrías?", "¿Le escucho con interés?"],
-  2: ["¿Honro y respeto a mi esposo/a en todo momento?", "¿He compartido con mi esposo/a mis preocupaciones y alegrías?", "¿Le escucho con interés?"],
-  3: ["¿Honro y respeto a mi esposo/a en todo momento?", "¿He compartido con mi esposo/a mis preocupaciones y alegrías?", "¿Le escucho con interés?"]
+  1: ["¿He faltado al respeto a mi esposo/a?"],
+  2: ["¿He dejado de compartir con mi esposo/a mis preocupaciones y alegrías?", "¿He dejado de escucharle con interés?"],
+  3: ["¿He dejado de honrar y respetar a mi esposo/a en algún momento?", "¿He hablado mal de mi esposo/a delante de otros?", "¿Le he humillado o despreciado?"]
 },
 
 "Educación de los hijos": {
   0: [],
-  1: ["¿Procuro educar cristianamente a mis hijos: enseñándoles la doctrina cristiana, dándoles ejemplo de buenas costumbres, corrigiéndolos y castigándolos cuando lo merecen?"],
-  2: ["¿Procuro educar cristianamente a mis hijos: enseñándoles la doctrina cristiana, dándoles ejemplo de buenas costumbres, corrigiéndolos y castigándolos cuando lo merecen?"],
-  3: ["¿Procuro educar cristianamente a mis hijos: enseñándoles la doctrina cristiana, dándoles ejemplo de buenas costumbres, corrigiéndolos y castigándolos cuando lo merecen?"]
+  1: ["¿He descuidado la educación de mis hijos?"],
+  2: ["¿He dejado de enseñar a mis hijos la doctrina cristiana?", "¿He dejado de corregir a mis hijos cuando lo merecían?"],
+  3: ["¿He dado a mis hijos mal ejemplo de costumbres?", "¿He corregido o castigado a mis hijos con ira o injustamente?", "¿He dejado en manos de otros la educación cristiana de mis hijos?"]
 },
 
 "Maltrato": {
   0: [],
-  1: ["¿He maltratado a mi esposo/a de palabra o de obra?", "¿Le he guardado la fidelidad que prometí ante el altar?"],
-  2: ["¿He maltratado a mi esposo/a de palabra o de obra?", "¿Le he guardado la fidelidad que prometí ante el altar?"],
-  3: ["¿He maltratado a mi esposo/a de palabra o de obra?", "¿Le he guardado la fidelidad que prometí ante el altar?"]
+  1: ["¿He tratado mal a mi esposo/a?"],
+  2: ["¿He maltratado a mi esposo/a de palabra?", "¿He sido brusco o hiriente con él/ella?"],
+  3: ["¿He maltratado a mi esposo/a de obra?", "¿He faltado a la fidelidad que prometí ante el altar?", "¿He mantenido relaciones o conversaciones que ponen en peligro mi fidelidad?"]
 },
 
 "Discordia": {
   0: [],
-  1: ["¿He procurado conservar la paz y buena armonía en familia, aun cediendo de mi derecho?", "¿He desautorizado a mi esposo/a delante de los hijos?"],
-  2: ["¿He procurado conservar la paz y buena armonía en familia, aun cediendo de mi derecho?", "¿He desautorizado a mi esposo/a delante de los hijos?"],
-  3: ["¿He procurado conservar la paz y buena armonía en familia, aun cediendo de mi derecho?", "¿He desautorizado a mi esposo/a delante de los hijos?"]
+  1: ["¿He roto la paz en casa?"],
+  2: ["¿He dejado de procurar la paz y buena armonía en familia por no ceder de mi derecho?", "¿He discutido delante de los hijos?"],
+  3: ["¿He desautorizado a mi esposo/a delante de los hijos?", "¿He alimentado peleas entre hermanos o familiares?", "¿He querido tener siempre la última palabra?"]
 },
 
 "Enfados": {
   0: [],
-  1: ["¿Le he desobedecido en cosa grave?", "¿He dejado que los enfados se interpongan entre nosotros sin hablarnos, faltando al respeto, haciendo otros planes?"],
-  2: ["¿Le he desobedecido en cosa grave?", "¿He dejado que los enfados se interpongan entre nosotros sin hablarnos, faltando al respeto, haciendo otros planes?"],
-  3: ["¿Le he desobedecido en cosa grave?", "¿He dejado que los enfados se interpongan entre nosotros sin hablarnos, faltando al respeto, haciendo otros planes?"]
+  1: ["¿He dejado que los enfados nos separen?"],
+  2: ["¿He dejado que los enfados se interpongan entre nosotros, sin hablarnos?", "¿He tardado en pedir perdón o en perdonar?"],
+  3: ["¿Le he faltado al respeto en un enfado?", "¿He hecho otros planes para castigarle?", "¿Le he desobedecido o ignorado en cosa grave?"]
 },
 
 "Dinero": {
   0: [],
-  1: ["¿Soy austero en mis gastos personales sabiendo que mi dinero es de la familia?", "¿Comparto todo lo que gano con mi esposo/a?"],
-  2: ["¿Soy austero en mis gastos personales sabiendo que mi dinero es de la familia?", "¿Comparto todo lo que gano con mi esposo/a?"],
-  3: ["¿Soy austero en mis gastos personales sabiendo que mi dinero es de la familia?", "¿Comparto todo lo que gano con mi esposo/a?"]
+  1: ["¿He usado mal el dinero de la familia?"],
+  2: ["¿He sido poco austero en mis gastos personales, olvidando que mi dinero es de la familia?", "¿He gastado sin contar con mi esposo/a?"],
+  3: ["¿He ocultado dinero o gastos a mi esposo/a?", "¿Me he guardado para mí parte de lo que gano, sin compartirlo con mi esposo/a?", "¿He puesto en riesgo la economía familiar con apuestas, caprichos o deudas?"]
 },
 
 "Impureza": {
   0: [],
-  1: ["¿He aceptado pensamientos o miradas impuras?", "¿He realizado actos impuros solo o con otras personas?", "¿He faltado a la castidad en el matrimonio?", "¿He utilizado anticonceptivos y especialmente métodos abortivos (DIU, píldora del día después)?", "¿Trato de conocer, aceptar y vivir conforme a la doctrina de la Iglesia en esta materia?"],
-  2: ["¿He aceptado pensamientos o miradas impuras?", "¿He realizado actos impuros solo o con otras personas?", "¿He faltado a la castidad en el matrimonio?", "¿He utilizado anticonceptivos y especialmente métodos abortivos (DIU, píldora del día después)?", "¿Trato de conocer, aceptar y vivir conforme a la doctrina de la Iglesia en esta materia?"],
-  3: ["¿He aceptado pensamientos o miradas impuras?", "¿He realizado actos impuros solo o con otras personas?", "¿He faltado a la castidad en el matrimonio?", "¿He utilizado anticonceptivos y especialmente métodos abortivos (DIU, píldora del día después)?", "¿Trato de conocer, aceptar y vivir conforme a la doctrina de la Iglesia en esta materia?"]
+  1: ["¿He faltado a la pureza?"],
+  2: ["¿He aceptado pensamientos o miradas impuras?", "¿He faltado a la castidad en el matrimonio?"],
+  3: ["¿He realizado actos impuros solo o con otras personas?", "¿He utilizado anticonceptivos y especialmente métodos abortivos (DIU, píldora del día después)?", "¿Me he negado a conocer, aceptar y vivir conforme a la doctrina de la Iglesia en esta materia?"]
 },
 
 "Juicios": {
   0: [],
-  1: ["¿He mentido con perjuicio grave para el prójimo?", "¿He juzgado mal del prójimo sin suficiente motivo?", "¿He difamado o ridiculizado al prójimo?"],
-  2: ["¿He mentido con perjuicio grave para el prójimo?", "¿He juzgado mal del prójimo sin suficiente motivo?", "¿He difamado o ridiculizado al prójimo?"],
-  3: ["¿He mentido con perjuicio grave para el prójimo?", "¿He juzgado mal del prójimo sin suficiente motivo?", "¿He difamado o ridiculizado al prójimo?"]
+  1: ["¿He juzgado o hablado mal del prójimo?"],
+  2: ["¿He juzgado mal del prójimo sin suficiente motivo?", "¿He criticado a otros en casa delante de los hijos?"],
+  3: ["¿He mentido con perjuicio grave para el prójimo?", "¿He difamado al prójimo?", "¿He ridiculizado al prójimo?"]
 },
 
 "Fe del cónyuge": {
   0: [],
-  1: ["¿He procurado que mi esposo/a se acerque al sacramento de la Confesión?", "¿Rezo por él/ella sabiendo que acercarle a Dios es el mayor acto de amor?"],
-  2: ["¿He procurado que mi esposo/a se acerque al sacramento de la Confesión?", "¿Rezo por él/ella sabiendo que acercarle a Dios es el mayor acto de amor?"],
-  3: ["¿He procurado que mi esposo/a se acerque al sacramento de la Confesión?", "¿Rezo por él/ella sabiendo que acercarle a Dios es el mayor acto de amor?"]
+  1: ["¿He descuidado la fe de mi esposo/a?"],
+  2: ["¿He dejado de rezar por mi esposo/a?", "¿He dejado de animarle a acercarse al sacramento de la Confesión?"],
+  3: ["¿He olvidado que acercarle a Dios es el mayor acto de amor?", "¿He puesto obstáculos a su vida de fe?", "¿Me he burlado de su fe o de su piedad?"]
 },
 
 "Deseos impuros": {
   0: [],
-  1: ["¿Soy honesto y sincero en mi matrimonio o consiento pensamientos o deseos impuros?"],
-  2: ["¿Soy honesto y sincero en mi matrimonio o consiento pensamientos o deseos impuros?"],
-  3: ["¿Soy honesto y sincero en mi matrimonio o consiento pensamientos o deseos impuros?"]
+  1: ["¿He sido poco sincero en mi matrimonio?"],
+  2: ["¿He consentido pensamientos o deseos impuros?", "¿He ocultado cosas importantes a mi esposo/a?"],
+  3: ["¿He mantenido conversaciones o relaciones inapropiadas, también en redes?", "¿He alimentado deseos hacia otra persona?", "¿He mentido a mi esposo/a para ocultarlo?"]
 },
 
 "Envidia": {
   0: [],
-  1: ["¿He consentido la envidia mala o me comparo innecesariamente sin amar lo que tengo?"],
-  2: ["¿He consentido la envidia mala o me comparo innecesariamente sin amar lo que tengo?"],
-  3: ["¿He consentido la envidia mala o me comparo innecesariamente sin amar lo que tengo?"]
+  1: ["¿He tenido envidia?"],
+  2: ["¿Me comparo innecesariamente sin amar lo que tengo?", "¿He consentido la envidia mala?"],
+  3: ["¿He envidiado el matrimonio o la familia de otros?", "¿He hecho sentir a mi familia que no es suficiente para mí?", "¿He criticado a otros por envidia?"]
 }
 };
-
-const preguntasPositivas = new Set(["¿Procuro amar a Dios sobre todas las cosas?", "¿Obedezco, cuido y honro a mis padres según mi edad y sus necesidades?", "¿Protejo mi casa y los míos de las malas influencias del ambiente?", "¿Honro y respeto a mi esposo/a en todo momento?", "¿He compartido con mi esposo/a mis preocupaciones y alegrías?", "¿Le escucho con interés?", "¿Procuro educar cristianamente a mis hijos: enseñándoles la doctrina cristiana, dándoles ejemplo de buenas costumbres, corrigiéndolos y castigándolos cuando lo merecen?", "¿Le he guardado la fidelidad que prometí ante el altar?", "¿He procurado conservar la paz y buena armonía en familia, aun cediendo de mi derecho?", "¿Soy austero en mis gastos personales sabiendo que mi dinero es de la familia?", "¿Comparto todo lo que gano con mi esposo/a?", "¿Trato de conocer, aceptar y vivir conforme a la doctrina de la Iglesia en esta materia?", "¿He procurado que mi esposo/a se acerque al sacramento de la Confesión?", "¿Rezo por él/ella sabiendo que acercarle a Dios es el mayor acto de amor?"]);
 
 function iniciarChat() {
     document.querySelector(".start").style.display = "none";
@@ -396,8 +394,7 @@ function guardarRespuestasBackend() {
     let textoFinal = "";
 
     Object.entries(respuestasUsuario).forEach(([pregunta, valor]) => {
-        const apuntar = preguntasPositivas.has(pregunta) ? valor !== "Muchas veces." : valor !== "Nunca.";
-        if (apuntar) {
+        if (valor !== "Nunca.") {
             textoFinal += "• " + valor.replace(/\.$/, ":") + " " + pregunta + "\n";
         }
     });
