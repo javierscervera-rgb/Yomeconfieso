@@ -728,7 +728,13 @@ body.eleccion-abierta { overflow: hidden; }
 .eleccion-opcion svg { width: 100%; height: auto; display: block; margin-bottom: 4px; }
 .eleccion-opcion strong { font-size: 16px; }
 .eleccion-opcion span { font-size: 13px; line-height: 1.35; color: var(--gris); }
-@media (max-width: 360px) { .eleccion-opciones { grid-template-columns: 1fr; } }
+.eleccion-opciones:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 600px) {
+  .eleccion-opciones:has(> :nth-child(3)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .eleccion-opcion[data-sistema="directo"] { grid-column: 1 / -1; }
+  .eleccion-opcion[data-sistema="directo"] svg { max-height: 64px; width: auto; margin: 0 auto 4px; }
+}
+@media (max-width: 360px) { .eleccion-opciones, .eleccion-opciones:has(> :nth-child(3)) { grid-template-columns: 1fr; } }
 
 /* Parroquias cercanas */
 body.yc .parroquia-item { display: flex; flex-direction: column; gap: 6px; border: 1px solid #E4DEEC; box-shadow: none; }

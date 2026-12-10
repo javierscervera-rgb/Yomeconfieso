@@ -178,9 +178,10 @@ def pagina_examen(plantilla, n):
     lista = ",\n".join("    " + json.dumps(p, ensure_ascii=False) for p in palabras)
     s = sub1(r"const wordList = \[.*?\];", "const wordList = [\n" + lista + "\n            ];", s, re.S)
     descripciones = {p: d for p, d, _ in n["palabras"]}
-    s = sub1(r"<script>window\.PALABRAS_EXAMEN = .*?;\n(?:window\.DESCRIPCIONES_EXAMEN = .*?;\n)?",
+    s = sub1(r"<script>window\.PALABRAS_EXAMEN = .*?;\n(?:window\.DESCRIPCIONES_EXAMEN = .*?;\n)?(?:window\.DIRECTO_PREGUNTAS = .*?;\n)?",
              "<script>window.PALABRAS_EXAMEN = " + json.dumps(palabras, ensure_ascii=False) + ";\n"
-             "window.DESCRIPCIONES_EXAMEN = " + json.dumps(descripciones, ensure_ascii=False) + ";\n", s, re.S)
+             "window.DESCRIPCIONES_EXAMEN = " + json.dumps(descripciones, ensure_ascii=False) + ";\n"
+             "window.DIRECTO_PREGUNTAS = " + json.dumps(f"../examen-completo{suf}/") + ";\n", s, re.S)
     return s
 
 
