@@ -34,7 +34,7 @@
   </header>
   <main class="yc-principal">
 <header class="yc-titular"><nav class="yc-pasos" aria-label="Las cinco partes de la confesión"><ol><li class="activo"><span class="yc-num">1</span><span class="yc-nom">Examen de conciencia</span></li><li class=""><span class="yc-num">2</span><span class="yc-nom">Dolor de los pecados</span></li><li class=""><span class="yc-num">3</span><span class="yc-nom">Propósito de la enmienda</span></li><li class=""><span class="yc-num">4</span><span class="yc-nom">Decir los pecados al confesor</span></li><li class=""><span class="yc-num">5</span><span class="yc-nom">Cumplir la penitencia</span></li></ol></nav><p class="yc-etiqueta">Parte 1 de 5 · Examen de conciencia · Preguntas</p><h1>Algunas preguntas preparadas para ti</h1></header>
-<div class="yc-texto"><p>Vamos con las preguntas sobre la lista 📋 que has ordenado antes.&nbsp;</p><p>En cada pregunta piensa, desde la última vez que te has confesado, si has cometido ese pecado “Muchas veces”, “Algunas veces”, “Pocas veces” o “Nunca”. Cada vez que selecciones la frecuencia de una pregunta saldrá la siguiente y así hasta completar todas.</p><p>Al finalizar verás un botón para continuar con tu preparación.</p><p class="yc-mini">Preguntas tomadas del examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p></div>
+<div class="yc-texto"><p>Vamos con las preguntas sobre la lista 📋 que has ordenado antes.&nbsp;</p><p>En cada pregunta piensa, desde la última vez que te has confesado, si has cometido ese pecado “Muchas veces”, “Algunas veces”, “Pocas veces” o “Nunca”. Cada vez que selecciones la frecuencia de una pregunta saldrá la siguiente y así hasta completar todas.</p><p>Al finalizar verás un botón para continuar con tu preparación.</p><p class="yc-mini">Con preguntas basadas en el examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p><p class="yc-mini">Con preguntas basadas en el examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p></div>
 <div class="pagina">
 <style>
 .pagina #chat {
@@ -183,130 +183,193 @@ let index = 0;
 let respuestasUsuario = {};
 
 const preguntasMap = {
-"Dudas de fe": {
+"Sin rezar": {
   0: [],
-  1: ["¿He descuidado mi fe?"],
-  2: ["¿He dudado de las verdades de la fe católica?", "¿He dejado de formarme en la fe?"],
-  3: ["¿He negado verdades de la fe católica?", "¿Me he avergonzado de mi fe ante los demás?", "¿He alejado a otros de la fe con mis palabras o mi ejemplo?"]
+  1: ["Rezo poco o con desgana."],
+  2: ["He dejado de rezar con frecuencia.", "Mi relación con Dios es fría."],
+  3: ["He dudado o negado las verdades de la fe católica.", "Dirías que te has olvidado de Dios.", "He abandonado mi vida espiritual."]
 },
 
 "Superstición": {
   0: [],
-  1: ["¿He dado crédito a la superstición?"],
-  2: ["¿He creído en horóscopos, amuletos o en la suerte?", "¿He consultado videntes, el tarot o cosas parecidas?"],
-  3: ["¿He practicado la superstición o el espiritismo?", "¿He puesto mi confianza en esas prácticas más que en Dios?", "¿He llevado a otros a ellas?"]
-},
-
-"Sacramentos": {
-  0: [],
-  1: ["¿He recibido los sacramentos sin la debida preparación?"],
-  2: ["¿Me he acercado a comulgar distraído o por rutina?", "¿He dejado pasar mucho tiempo sin confesarme?"],
-  3: ["¿Me he acercado indignamente a recibir algún sacramento?", "¿He callado en la confesión por vergüenza algún pecado mortal?", "¿He comulgado en pecado grave?"]
-},
-
-"Blasfemia": {
-  0: [],
-  1: ["¿He faltado al respeto al nombre de Dios?"],
-  2: ["¿He jurado sin necesidad?", "¿He usado el nombre de Dios en vano?"],
-  3: ["¿He blasfemado?", "¿He jurado sin verdad?", "¿Me he burlado de la religión o de las personas consagradas a Dios?"]
-},
-
-"Desgana": {
-  0: [],
-  1: ["¿Hago con desgana las cosas que se refieren a Dios?"],
-  2: ["¿He rezado con prisa o solo por cumplir?", "¿He dejado la oración por falta de tiempo?"],
-  3: ["¿He dejado a Dios para lo último en mi vida?", "¿He pasado días enteros sin rezar?", "¿He vivido como si Dios no existiera?"]
+  1: ["Soy supersticioso/a de cualquier forma."],
+  2: ["Consulto horóscopos, cartas o cosas de suerte.", "Creo en la mala suerte o amuletos."],
+  3: ["Consulto horóscopos, cartas o prácticas mágicas.", "Tengo amuletos o atribuyo poder mágico a cosas religiosas.", "He practicado el espiritismo."]
 },
 
 "Sin Misa": {
   0: [],
-  1: ["¿He faltado a Misa algún domingo?"],
-  2: ["¿He faltado a Misa los domingos o días festivos?", "¿He dejado de cumplir los días de ayuno y abstinencia?"],
-  3: ["¿He faltado a Misa con frecuencia sin un motivo grave?", "¿He puesto el trabajo, el ocio o los viajes por delante de la Misa?", "¿He sido causa de que otros de mi familia falten a Misa?"]
+  1: ["He faltado a Misa o llegado tarde."],
+  2: ["No voy a Misa los domingos.", "He comulgado alguna vez sin haberme confesado antes."],
+  3: ["He dejado la Misa dominical.", "He callado en la confesión por vergüenza algún pecado mortal.", "He sido causante de que otros tampoco vayan a la Santa Misa."]
 },
 
-"Familia": {
+"Blasfemia": {
   0: [],
-  1: ["¿He descuidado el cariño en mi familia?"],
-  2: ["¿He dejado de manifestar respeto y cariño a mis padres y familiares?", "¿Soy amable con los extraños y me falta esa amabilidad en la vida de familia?"],
-  3: ["¿He desatendido a mis padres mayores en sus necesidades?", "¿He roto la relación con algún familiar?", "¿He tratado con dureza o desprecio a los de casa?"]
+  1: ["He dicho blasfemias o maltratado con palabras o mi actitud a Dios o sus cosas santas."],
+  2: ["He dicho blasfemias o hecho burla de las cosas de Dios.", "He menospreciado la Iglesia, los sacramentos, el Papa o los sacerdotes."],
+  3: ["He dicho blasfemias.", "He jurado en falso o de cualquier forma.", "He menospreciado a la Iglesia, los sacramentos, el Papa, los sacerdotes."]
 },
 
-"Mal ejemplo": {
+"Soberbia": {
   0: [],
-  1: ["¿He dado mal ejemplo?"],
-  2: ["¿Me quejo en casa?", "¿Corrijo a los míos con cólera o injustamente?"],
-  3: ["¿He dado mal ejemplo a las personas que me rodean?", "¿Me he despreocupado de la formación religiosa y moral de las personas que viven en mi casa o que dependen de mí?", "¿He escandalizado a otros con mis palabras o mi conducta?"]
+  1: ["He reaccionado alguna vez con mala cara cuando me he sentido humillado."],
+  2: ["Me enfado cuando me dicen algo que me humilla.", "Quiero quedar siempre por encima de los demás y dejo a otros por debajo de mí."],
+  3: ["Me siento, con frecuencia, superior a los demás y incluso menospreciándoles.", "Reclamo la atención y los halagos de los demás. me enfado cuando me critican o me hacen de menos.", "Insisto siempre hasta que me salgo con la mía y/o me enfado si no me hacen caso."]
+},
+
+"Desobediencia": {
+  0: [],
+  1: ["He desobedecido a quienes están en una posición de autoridad sobre mí."],
+  2: ["He desobedecido a mis padres, profesores, o personas que están sobre mí.", "He generado mal ambiente o actitudes de desobediencia ante aquellos que ejercen la autoridad de manera legítima y correcta sobre mi o los míos."],
+  3: ["He dado mal ejemplo de obediencia y respeto a las personas que me rodean.", "He generado mal ambiente o actitudes de desobediencia ante aquellos que ejercen la autoridad de manera legítima y correcta sobre mi o los míos.", "He faltado al respeto que debo a padres, profesores, sacerdotes/obispos, responsables políticos o cualquiera de los que tienen una posición de autoridad sobre mí."]
+},
+
+"Contestaciones": {
+  0: [],
+  1: ["He contestado mal a quien tiene autoridad sobre mí."],
+  2: ["He contestado mal a quien tiene autoridad sobre mí.", "No he manifestado respeto y cariño a mis padres y familiares."],
+  3: ["Soy amable con los extraños, pero me falta esa amabilidad en la vida de familia.", "He sido irrespetuoso.", "He respondido con violencia o soberbia o de malas maneras."]
+},
+
+"Aborto": {
+  0: [],
+  1: ["He abortado o tomado medicamentos abortivos (DIU, píldora del día después...). He colaborado de cualquier forma en el crimen del aborto."],
+  2: ["He abortado o tomado medicamentos abortivos (DIU, píldora del día después...).", "He colaborado de cualquier forma en el crimen del aborto."],
+  3: ["He tomado medicamentos abortivos (DIU, píldora del día después, etc...).", "He abortado.", "He colaborado de cualquier forma en el crimen del aborto."]
 },
 
 "Odio": {
   0: [],
-  1: ["¿He hecho daño a otros?"],
-  2: ["¿He dejado que las diferencias políticas o profesionales degeneren en indisposición o malquerencia?", "¿He hecho daño a otros de palabra?"],
-  3: ["¿He llegado a odiar a personas por sus ideas?", "¿He hecho daño a otros de obra?", "¿He usado la violencia, física o verbal?"]
+  1: ["He guardado rencor, resentimiento u odio hacia alguna persona en mi corazón."],
+  2: ["Deseo el mal a alguien (que le pase algo malo, que sufra, que fracase).", "Me estoy negando a perdonar a alguna persona por el daño que me ha causado a mí o a gente a la que quiero."],
+  3: ["He dejado que las diferencias políticas o profesionales degeneren en malquerencia u odio hacia las personas.", "Me niego a perdonar a alguna persona por el daño que me ha causado a mí o a gente a la que quiero.", "Consiento en mi corazón el deseo de cualquier tipo de mal a alguna persona que conozco."]
 },
 
-"Rencor": {
+"Ira": {
   0: [],
-  1: ["¿He guardado rencor?"],
-  2: ["¿Guardo rencor contra alguien?", "¿Me cuesta perdonar?"],
-  3: ["¿Guardo odio contra alguien?", "¿Hay alguien a quien no haya perdonado o desee mal?", "¿He buscado vengarme?"]
+  1: ["Me enfado o me quejo en casa y creo mal ambiente entre los míos."],
+  2: ["Me he enfadado gritando, insultando o con malos modos.", "He sido violento con las personas de mi entorno por mi enfado."],
+  3: ["He corregido a los míos con cólera o injustamente.", "He sido violento en mis gestos o mis reacciones debido al enfado.", "He hecho daño a otras personas emocionalmente (insultos, humillaciones, etc.) o físicamente (agresiones)."]
 },
 
 "Crítica": {
   0: [],
-  1: ["¿He hablado mal de otros?"],
-  2: ["¿He hablado o pensado mal de otros?", "¿He juzgado a otros sin motivo?"],
-  3: ["¿He descubierto, sin causa justa, defectos graves de otras personas?", "¿He calumniado?", "¿He dejado sin reparar la fama de alguien a quien he dañado?"]
+  1: ["Participo en ocasiones participo en cotilleos o críticas."],
+  2: ["He hablado mal de alguna persona de mi entorno.", "He sido indiscreto en mis comentarios con otras personas."],
+  3: ["He juzgado temerariamente o con dureza a los demás atribuyéndoles malas intenciones sin pruebas suficientes, o condenándolos en mi corazón sin caridad.", "He hablado mal de alguien a sus espaldas (murmuración), revelando defectos reales o exagerándolos, o criticando destructivamente sin necesidad ni con ánimo de ayudar.", "He escuchado con gusto o participado en conversaciones donde se critica, se murmura o se juzga a otros, sin defender al ausente ni poner remedio., he sembrado discordia con mis comentarios negativos."]
+},
+
+"Chisme": {
+  0: [],
+  1: ["He hablado de otros o criticado. He participado en conversaciones en las que se criticaba."],
+  2: ["He criticado o hablado mal de alguien incluso siendo verdad lo que decía -aunque innecesario-.", "He dado a entender cosas malas de otras personas. He exagerado sus defectos o atribuído hechos malos de los que no estoy seguro."],
+  3: ["No he reparado el daño causado con mis palabras.", "He calumniado o difamado a alguien dando a entender lo que no es o diciendo, directamente, cosas que no son verdad.", "He participado en conversaciones en las que se habla mal de otras personas sin tratar de cortarlas o sin irme de esos ambientes."]
+},
+
+"Bullying": {
+  0: [],
+  1: ["He tratado mal a compañeros, amigos o conocidos."],
+  2: ["He humillado a alguien en la escuela, universidad o trabajo.", "He hecho críticas a las espaldas de otras personas deteriorando su imagen y perjudicandoles en su vida social."],
+  3: ["He hecho bullying o dejado de ayudar a quien lo sufría.", "He humillado a alguien en la escuela, universidad o trabajo.", "He hecho críticas a las espaldas de otras personas deteriorando su imagen y perjudicandoles en su vida social."]
+},
+
+"Xenofobia": {
+  0: [],
+  1: ["He tenido pensamientos xenófobos."],
+  2: ["He tenido pensamientos xenófobos.", "He discriminado por origen, raza, religión, etc."],
+  3: ["He tenido pensamientos xenófobos.", "He discriminado por origen, raza, religión, etc.", "He hecho comentarios o cometido actos racistas."]
+},
+
+"Drogas": {
+  0: [],
+  1: ["He consumido drogas o sustancias adictivas."],
+  2: ["He consumido drogas sintéticas o naturales.", "He facilitado drogas a otros."],
+  3: ["He consumido drogas.", "He facilitado drogas a otros.", "He abusado de alcohol, tabaco u otras sustancias."]
+},
+
+"Embriaguez": {
+  0: [],
+  1: ["He consumido alcohol en exceso."],
+  2: ["Me he emborrachado.", "He conducido bajo efectos del alcohol."],
+  3: ["Me he emborrachado o he consumido alcohol en exceso.", "He puesto en riesgo mi vida o la de otros por alcohol.", "He engañado a otros para hacerles creer que no estoy bebiendo."]
+},
+
+"Gula": {
+  0: [],
+  1: ["He comido o bebido más de lo debido solo por puro gusto, sin moderación."],
+  2: ["He comido con avidez y glotonería, sin moderación y si agradecer a Dios lo recibido.", "He dañado mi salud por comer o beber en exceso."],
+  3: ["He abusado del alcohol, refrescos, dulces, redes sociales, series o videojuegos hasta perder el control del tiempo.", "No he cumplido los días de ayuno y abstinencia.", "He comido tan en exceso que he terminado vomitando o dañando mi cuerpo de cualquier otra forma."]
+},
+
+"Pornografía": {
+  0: [],
+  1: ["He visto alguna cosa impura en el móvil o en tv."],
+  2: ["He visto imágenes impuras explicitas en internet.", "He visto escenas o vídeos con alto contenido sexual."],
+  3: ["He consentido pensamientos o deseos impuros.", "He buscado y visto vídeos pornográficos.", "He entrado en páginas web de contenido pornográfico (incluso pagando por ello)."]
 },
 
 "Impureza": {
   0: [],
-  1: ["¿He faltado a la pureza?"],
-  2: ["¿He aceptado pensamientos o miradas impuras?", "¿He visto pornografía?"],
-  3: ["¿He realizado actos impuros solo o con otras personas, dentro o fuera del matrimonio?", "¿Utilizo anticonceptivos y especialmente métodos abortivos (DIU, píldora del día después)?", "¿Me he negado a conocer, aceptar y vivir conforme a la doctrina de la Iglesia en esta materia?"]
+  1: ["He cometido algún acto impuro yo solo/a o en compañía de otros/as."],
+  2: ["He caído en pecado de masturbación o en tocamientos impuros.", "He mantenido relaciones sexuales con otras personas (incluso de mi propio sexo) (incluso estando casado)."],
+  3: ["No he tratado de conocer, aceptar y vivir la doctrina de la Iglesia en esta materia.", "He mantenido relaciones sexuales con otras personas (incluso de mi mismo sexo) (incluso estando casado o siendo consagrado).", "He acudido a la prostitución o prácticas similares."]
+},
+
+"Sexo": {
+  0: [],
+  1: ["He tenido conductas sexuales inapropiadas."],
+  2: ["He tenido relaciones sexuales fuera del matrimonio.", "He utilizado anticonceptivos."],
+  3: ["He tenido relaciones sexuales sin estar casado.", "He sido infiel en mi matrimonio.", "He incitado a otras personas a comportamientos impuros."]
+},
+
+"Robo": {
+  0: [],
+  1: ["He robado algo o he maltratado las cosas que tengo o los medios que tengo a mi disposición."],
+  2: ["Me he apropiado de lo que no es mío. He robado en tiendas, internet o de cualquier otro medio.", "He maltratado las cosas que tengo o desaprovechado los medios que tengo a mi disposición."],
+  3: ["Me he apropiado de lo que no es mío. He robado en tiendas, internet o de cualquier otro medio. He estafado al estado o he sido poco honrado en mi trabajo.", "He maltratado las cosas que tengo perdiéndolas, estropeándolas, o de cualquier forma.", "He desaprovechado los medios que tengo a mi disposición."]
+},
+
+"Avaricia": {
+  0: [],
+  1: ["Soy avaricioso."],
+  2: ["Me importa demasiado el dinero.", "No ayudo pudiendo hacerlo."],
+  3: ["Amo el dinero más que a los demás.", "No comparto con los necesitados.", "Busco ganar dinero a costa de lo que sea, incluso de hacer daño a otros o a mí mismo, o mis principios y creencias."]
+},
+
+"Materialista": {
+  0: [],
+  1: ["He hecho gastos excesivos."],
+  2: ["He hecho gastos excesivos.", "Compro cosas innecesarias."],
+  3: ["He hecho gastos excesivos.", "Compro cosas innecesarias.", "Soy consumista extremo."]
+},
+
+"Egoísmo": {
+  0: [],
+  1: ["Me encierro en mí mismo ignorando a los demás."],
+  2: ["Solo busco mi beneficio en mis relaciones.", "Soy egoísta en mis decisiones."],
+  3: ["No me he preocupado de hacer más cristiano el ambiente a mi alrededor, por respetos humanos.", "Manipulo o uso a otros para mi beneficio.", "Me he despreocupado de la formación religiosa y moral de los que viven en mi casa o dependen de mí."]
 },
 
 "Pereza": {
   0: [],
-  1: ["¿He sido perezoso?"],
-  2: ["¿He sido perezoso en el cumplimiento de mis deberes?", "¿He dejado para luego lo importante?"],
-  3: ["¿He descuidado gravemente mis obligaciones de trabajo o de familia?", "¿He hecho mal las cosas sabiendo que perjudicaba a otros?", "¿He perdido mucho tiempo con las pantallas o el ocio?"]
-},
-
-"Dinero": {
-  0: [],
-  1: ["¿He usado mal el dinero?"],
-  2: ["¿He malgastado el dinero?", "¿He dejado de dar limosna según mi posición?"],
-  3: ["¿He sido deshonesto en mi trabajo o con el dinero?", "¿He defraudado, cobrado o pagado injustamente?", "¿He vivido apegado al dinero sin pensar en los pobres?"]
+  1: ["Me dejo llevar por el desorden, la procastinación o la chapuza en mis trabajos."],
+  2: ["Retraso habitualmente las cosas que más me cuestan. Termino mal lo que hago sobretodo cuando estoy cansado.", "He pospuesto cosas importante porque no me apetecía perdiendo, sin embargo, el tiempo en cosas que me gustan pero que no eran necesarias."],
+  3: ["He sido flojo o perezoso para levantarme, hacer mis tareas o cumplir mis obligaciones.", "He pospuesto cosas importantes (estudio, trabajo, ayudar en casa, rezar) diciendo -luego lo hago-. He perdido el tiempo con cosas inútiles.", "No he sido ejemplar en mi trabajo."]
 },
 
 "Mentira": {
   0: [],
-  1: ["¿He dicho mentiras?"],
-  2: ["¿He mentido para salir de un apuro?", "¿He exagerado o engañado para quedar bien?"],
-  3: ["¿He mentido causando daño a alguien?", "¿He dejado sin reparar el daño que haya podido seguirse?", "¿He llevado una doble vida?"]
+  1: ["He dicho alguna mentira o no he sido suficientemnte transparente."],
+  2: ["He engañado de cualquier forma a otros para hacerles creer algo que no es verdad.", "He fingido con palabras, obras o gestos con falsedad."],
+  3: ["He dicho mentiras. He engañado de cualquier forma.", "He esquivado el decir la verdad cuando tenía que hacerlo porque era incómoda.", "He dicho falso testimonio en cuestiones legales o profesionales. He copiado en exámenes."]
 },
 
-"Trabajo": {
+"Envidia": {
   0: [],
-  1: ["¿He descuidado la integridad en mi trabajo?"],
-  2: ["¿He dejado de ser ejemplar en mi trabajo?", "¿He tratado mal a compañeros o subordinados?"],
-  3: ["¿He cometido o cooperado formalmente en una injusticia por no sufrir una merma en mi reputación profesional?", "¿He engañado a clientes, a la empresa o a Hacienda?", "¿He puesto el trabajo por encima de Dios y de mi familia?"]
-},
-
-"Matrimonio": {
-  0: [],
-  1: ["¿He descuidado mi matrimonio?"],
-  2: ["¿He sido poco honesto o poco sincero en mi matrimonio?", "¿Consiento pensamientos o deseos impuros?"],
-  3: ["¿He ocultado cosas importantes a mi cónyuge?", "¿He faltado a la fidelidad de pensamiento o de obra?", "¿He tratado a mi cónyuge con desprecio?"]
-},
-
-"Respetos humanos": {
-  0: [],
-  1: ["¿He callado mi fe por respetos humanos?"],
-  2: ["¿Me he despreocupado de influir, con naturalidad, para hacer más cristiano el ambiente a mi alrededor?", "¿He evitado hablar de Dios por el qué dirán?"],
-  3: ["¿Me he avergonzado de ser cristiano en el trabajo o con los amigos?", "¿He aprobado con mi silencio lo que sabía que estaba mal?", "¿He dejado de ayudar a alguien a acercarse a Dios pudiendo hacerlo?"]
+  1: ["Tengo envidia o celos de alguna persona."],
+  2: ["He consentido los celos o la envidia en mi corazón por lo que tienen los demás (dinero, amigos, éxitos, regalos, cualidades), sin luchar contra ese sentimiento.", "He comparado mi vida con la de otros y fomentando el sentimiento de que yo soy inferior o resentido con Dios por eso."],
+  3: ["Me ha molestado o entristecido que a otra persona le vaya bien (en estudios, trabajo, familia, apariencia, talentos) y he hecho algo malo o no he luchad contra ese sentimiento.", "Me he alegrado en secreto cuando a alguien le ha ido mal o ha tenido un fracaso.", "He consentido el pensamiento de que a mí Dios no me quiere tanto como a otros que les da lo que yo querría tener."]
 }
 };
 

@@ -117,7 +117,7 @@ def leer_examenes():
     return datos
 
 
-FUENTE = ('<p class="yc-mini">Preguntas tomadas del examen de conciencia de la '
+FUENTE = ('<p class="yc-mini">Con preguntas basadas en el examen de conciencia de la '
           '<a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">'
           'Parroquia San Sebastián Mártir</a>.</p>')
 
@@ -183,7 +183,7 @@ def pagina_preguntas(plantilla, n):
     s = sub1(r"<h1>[^<]*</h1></header>", f"<h1>{n['h1']}</h1></header>", s)
     # párrafo propio del nivel y fuente, justo después de las instrucciones
     s = re.sub(r'<p class="yc-nivel-extra">.*?</p>', "", s)
-    s = re.sub(r'<p class="yc-mini">Preguntas tomadas del examen.*?</p>', "", s, flags=re.S)
+    s = re.sub(r'<p class="yc-mini">(?:Preguntas tomadas|Con preguntas basadas) del? examen.*?</p>', "", s, flags=re.S)
     extra = (f'<p class="yc-nivel-extra"><strong>{n["extra"]}</strong></p>' if n["extra"] else "") + FUENTE
     s = sub1(r"(?<=<p>Al finalizar verás un botón para continuar con tu preparación\.</p>)", extra, s)
     assert FUENTE in s

@@ -34,7 +34,7 @@
   </header>
   <main class="yc-principal">
 <header class="yc-titular"><nav class="yc-pasos" aria-label="Las cinco partes de la confesión"><ol><li class="activo"><span class="yc-num">1</span><span class="yc-nom">Examen de conciencia</span></li><li class=""><span class="yc-num">2</span><span class="yc-nom">Dolor de los pecados</span></li><li class=""><span class="yc-num">3</span><span class="yc-nom">Propósito de la enmienda</span></li><li class=""><span class="yc-num">4</span><span class="yc-nom">Decir los pecados al confesor</span></li><li class=""><span class="yc-num">5</span><span class="yc-nom">Cumplir la penitencia</span></li></ol></nav><p class="yc-etiqueta">Parte 1 de 5 · Examen de conciencia · Preguntas</p><h1>Algunas preguntas para niños como tú</h1></header>
-<div class="yc-texto"><p>Vamos con las preguntas sobre la lista 📋 que has ordenado antes.&nbsp;</p><p>En cada pregunta piensa, desde la última vez que te has confesado, si has cometido ese pecado “Muchas veces”, “Algunas veces”, “Pocas veces” o “Nunca”. Cada vez que selecciones la frecuencia de una pregunta saldrá la siguiente y así hasta completar todas.</p><p>Al finalizar verás un botón para continuar con tu preparación.</p><p class="yc-mini">Preguntas tomadas del examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p></div>
+<div class="yc-texto"><p>Vamos con las preguntas sobre la lista 📋 que has ordenado antes.&nbsp;</p><p>En cada pregunta piensa, desde la última vez que te has confesado, si has cometido ese pecado “Muchas veces”, “Algunas veces”, “Pocas veces” o “Nunca”. Cada vez que selecciones la frecuencia de una pregunta saldrá la siguiente y así hasta completar todas.</p><p>Al finalizar verás un botón para continuar con tu preparación.</p><p class="yc-mini">Con preguntas basadas en el examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p><p class="yc-mini">Con preguntas basadas en el examen de conciencia de la <a href="https://www.sansebastianmartir.es/confesion#examen" target="_blank" rel="noopener">Parroquia San Sebastián Mártir</a>.</p></div>
 <div class="pagina">
 <style>
 .pagina #chat {
@@ -185,170 +185,149 @@ let respuestasUsuario = {};
 const preguntasMap = {
 "NO REZO": {
   0: [],
-  1: ["¿Me he olvidado alguna vez de rezar?"],
-  2: ["¿He dejado de rezar mis oraciones a Dios, a la Virgen o al Ángel de la guarda?", "¿He rezado deprisa y sin pensar en lo que decía?"],
-  3: ["¿Me he pasado días enteros sin hablar con Dios?", "¿Me he olvidado de dar gracias a Dios al levantarme y al acostarme?", "¿Me ha dado pereza o vergüenza rezar delante de otros?"]
+  1: ["A veces no rezo."],
+  2: ["No rezo con atención todos los días, ni al levantarme ni al acostarme.", "No visito a Jesús en la Iglesia o el oratorio."],
+  3: ["No rezo nada en todo el día", "No le agradezco a Dios al comenzar el día ni al terminar", "No rezo a la Virgen ni al Ángel de la guarda, ni ofrezco a Dios mis estudios."]
+},
+
+"BLASFEMIA": {
+  0: [],
+  1: ["He dicho insultos con cosas de Dios."],
+  2: ["He dicho palabras que ofenden a Dios o a la Virgen Santísima.", "He jurado por Dios."],
+  3: ["He jugado con cosas supersticiosas.", "Me he burlado de las cosas de Dios o de la Iglesia", "He jurado por Dios."]
 },
 
 "SIN MISA": {
   0: [],
-  1: ["¿He faltado a Misa algún domingo?"],
-  2: ["¿He faltado a Misa los domingos por flojera?", "¿He puesto excusas a mis padres para no ir a Misa?"],
-  3: ["¿He faltado a Misa muchos domingos aunque podía ir?", "¿He mentido o me he escondido para no tener que ir a Misa?", "¿He pensado que la Misa es un rollo, olvidando que Jesús me espera allí?"]
-},
-
-"EN LA IGLESIA": {
-  0: [],
-  1: ["¿Me he portado mal en la iglesia?"],
-  2: ["¿He hablado o jugado con otros niños durante la Misa?", "¿He estado distraído sin escuchar lo que se decía?"],
-  3: ["¿He molestado a otros mientras rezaban?", "¿Me he reído o he hecho tonterías en la Consagración o en la Comunión?", "¿He tratado sin respeto las cosas de la iglesia?"]
-},
-
-"NO RESPETAR": {
-  0: [],
-  1: ["¿He faltado al respeto a alguien de mi familia o a algún profesor?"],
-  2: ["¿He contestado mal a mis familiares?", "¿He faltado al respeto y al cariño a mis profesores?"],
-  3: ["¿Me he burlado de mis profesores o de personas mayores?", "¿He dicho palabras feas o insultos a mi familia?", "¿He tratado mal a mis abuelos o a otras personas mayores?"]
+  1: ["He dejado de ir a Misa por pereza, aunque podía hacerlo."],
+  2: ["Me he portado mal en la Iglesia o he hablado con otros niños.", "He preferido callarme o mentir a los mayores para no tener que ir a Misa."],
+  3: ["He comulgado sabiendo que tenía algún pecado mortal.", "He estado distraído o jugando en Misa", "He preferido callarme o mentir a los mayores para no tener que ir a Misa."]
 },
 
 "DESOBEDIENCIA": {
   0: [],
-  1: ["¿He desobedecido a mis padres?"],
-  2: ["¿He tardado en obedecer o lo he hecho con mala cara?", "¿He faltado al respeto a mis padres de palabra?"],
-  3: ["¿He hecho a escondidas lo que mis padres me habían prohibido?", "¿He pensado mal de mis padres o les he faltado al respeto con el pensamiento?", "¿He desobedecido a propósito para hacerles enfadar?"]
+  1: ["No obedezco a mis padres/profesores, etc."],
+  2: ["No obedezco a mis padres en todo lo que me mandan.", "Obedezco a mis padres pero quejándome, tarde y con mala cara."],
+  3: ["He faltado al respeto a mis padres de palabra o con el pensamiento.", "He dejado de ayudar en casa o he sido desordenado con mis cosas.", "No obedezco o lo hago mal a mis profesores, cuidadores, hermanos mayores…"]
+},
+
+"NO RESPETAR": {
+  0: [],
+  1: ["Falto al respeto con algunas personas"],
+  2: ["No trato con respeto a los profesores.", "No trato con respeto a algunas personas mayores."],
+  3: ["He faltado al respeto y al cariño a mi familia.", "He maltratado las cosas que no eran mías.", "Me burlo de profesores o de otros mayores."]
+},
+
+"HABLAR MAL": {
+  0: [],
+  1: ["He hablado mal de otras personas."],
+  2: ["He insultado o hablado mal de otras personas.", "He contado a otros los fallos de mis compañeros."],
+  3: ["He hablado mal de otras personas.", "He insultado a compañeros o amigos.", "He dicho cosas falsas de otras personas."]
 },
 
 "PELEAS": {
   0: [],
-  1: ["¿Me he peleado con mis hermanos o amigos?"],
-  2: ["¿Peleo con frecuencia con mis hermanos?", "¿He discutido con mis amigos por tonterías?"],
-  3: ["¿He pegado o hecho daño a alguien en una pelea?", "¿He empezado yo las peleas o he hecho rabiar a otros a propósito?", "¿He seguido enfadado sin querer hacer las paces?"]
+  1: ["Me he peleado con hermanos o amigos."],
+  2: ["Me he peleado con mis hermanos.", "Me he peleado con mis amigos o compañeros."],
+  3: ["Me he peleado con mis hermanos.", "Me he peleado con mis amigos o compañeros.", "He hecho rabiar a hermanos, amigos o compañeros."]
 },
 
-"NO AYUDO EN CASA": {
+"BURLAS": {
   0: [],
-  1: ["¿He dejado de ayudar en casa?"],
-  2: ["¿He dejado mis cosas desordenadas para que otros las recojan?", "¿Me he escaqueado cuando me pedían ayuda?"],
-  3: ["¿He protestado cada vez que me han pedido ayuda?", "¿He tratado mal las cosas de casa o las he roto por descuido?", "¿He dejado que mis padres lo hagan todo sin pensar en lo cansados que están?"]
+  1: ["Me he reído de otras personas."],
+  2: ["Me he reído de los defectos de otros.", "Deseaba que a otros les pasen cosas malas."],
+  3: ["He dado mal ejemplo o he animado a otros a portarse mal.", "He hecho burla de hermanos, amigos o compañeros.", "Deseaba que a otros les pasen cosas malas."]
 },
 
-"CAPRICHOS": {
+"ENFADOS": {
   0: [],
-  1: ["¿Me he dejado llevar por caprichos?"],
-  2: ["¿He comido más de lo necesario?", "¿He protestado por la comida o he dejado lo que no me gustaba?"],
-  3: ["¿He pedido cosas sin parar hasta que me las han dado?", "¿He montado una rabieta cuando no me han dado un capricho?", "¿He comido golosinas a escondidas?"]
-},
-
-"GASTAR DINERO": {
-  0: [],
-  1: ["¿He gastado dinero en cosas que no necesitaba?"],
-  2: ["¿He gastado en cosas innecesarias?", "¿Me he quedado el dinero que me sobraba de lo que me dejaron?"],
-  3: ["¿He cogido dinero de casa sin permiso?", "¿He mentido sobre lo que me había gastado?", "¿He pedido dinero sin parar a mis padres o abuelos para caprichos?"]
-},
-
-"NO COMPARTO": {
-  0: [],
-  1: ["¿He dejado de ayudar a quien lo necesitaba?"],
-  2: ["¿He dejado de dar limosna en la Iglesia pudiendo darla?", "¿He pasado de largo ante alguien que necesitaba ayuda?"],
-  3: ["¿Me he guardado todo para mí sin pensar en los pobres?", "¿Me he reído de alguien por ser pobre o por su ropa?", "¿He gastado en caprichos lo que podía haber compartido con gente necesitada?"]
-},
-
-"A ESCONDIDAS": {
-  0: [],
-  1: ["¿He visto o hecho cosas que no haría delante de mis padres?"],
-  2: ["¿He visto vídeos o imágenes que sé que no están bien?", "¿He dicho o escuchado palabras o chistes feos?"],
-  3: ["¿He buscado a propósito cosas impuras en el móvil o en internet?", "¿He hecho cosas impuras, solo o con otros?", "¿He enseñado a otros niños cosas que no están bien?"]
-},
-
-"PANTALLAS": {
-  0: [],
-  1: ["¿He pasado demasiado tiempo con la tele, el móvil o los juegos?"],
-  2: ["¿Dedico mucho tiempo a la televisión o a los juegos sin estudiar o hacer los deberes?", "¿Me he enfadado cuando me han quitado la pantalla?"],
-  3: ["¿He jugado o visto la tele a escondidas cuando no me dejaban?", "¿He mentido sobre el tiempo que pasaba con las pantallas?", "¿He preferido las pantallas antes que estar con mi familia o rezar?"]
-},
-
-"ROBAR": {
-  0: [],
-  1: ["¿He cogido algo que no era mío?"],
-  2: ["¿He cogido cosas de mis compañeros sin permiso?", "¿Me he quedado algo que encontré sin intentar devolverlo?"],
-  3: ["¿He robado cosas en las tiendas?", "¿He robado cosas a mis compañeros o en casa?", "¿Todavía tengo algo robado sin devolverlo?"]
-},
-
-"MENTIROSO/A": {
-  0: [],
-  1: ["¿He dicho mentiras?"],
-  2: ["¿He dicho mentiras a mis padres?", "¿He mentido a mis profesores o amigos para librarme de un castigo?"],
-  3: ["¿He echado la culpa a otro de algo que hice yo?", "¿He inventado cosas para quedar bien o para hacer daño a alguien?", "¿Miento tanto que ya me cuesta decir la verdad?"]
-},
-
-"ENVIDIOSO/A": {
-  0: [],
-  1: ["¿He tenido envidia?"],
-  2: ["¿Me ha dado rabia que otros tengan cosas que yo no tengo?", "¿Me he puesto triste cuando a otro le iba bien?"],
-  3: ["¿Me he alegrado cuando a otro le ha ido mal?", "¿He estropeado o criticado algo de otro por envidia?", "¿He dejado de ser amigo de alguien por envidia?"]
-},
-
-"ORGULLOSO/A": {
-  0: [],
-  1: ["¿He sido orgulloso?"],
-  2: ["¿Me he creído mejor que otros niños?", "¿Me he enfadado cuando me corregían?"],
-  3: ["¿He despreciado a otros niños creyéndome más que ellos?", "¿He dejado fuera de los juegos a alguien por creerme más?", "¿Me cuesta mucho reconocer que me he equivocado?"]
-},
-
-"DEBERES": {
-  0: [],
-  1: ["¿He hecho mal los deberes?"],
-  2: ["¿He hecho los deberes mal, sin prestar atención, sin esforzarme?", "¿Me he olvidado de ofrecerle a Dios mis estudios?"],
-  3: ["¿He dejado de luchar por sacar buenas calificaciones?", "¿He copiado en exámenes o deberes?", "¿He molestado en clase sin dejar estudiar a los demás?"]
-},
-
-"SUPERSTICIÓN": {
-  0: [],
-  1: ["¿He jugado con cosas supersticiosas?"],
-  2: ["¿He creído en la suerte, los amuletos o los horóscopos?", "¿He jugado a juegos de espíritus o de magia?"],
-  3: ["¿He confiado en la suerte o en amuletos en vez de confiar en Dios?", "¿He tenido más miedo de esas cosas que confianza en Dios?", "¿He animado a otros niños a jugar con esas cosas?"]
-},
-
-"COMULGAR MAL": {
-  0: [],
-  1: ["¿He comulgado sin estar bien preparado?"],
-  2: ["¿He comulgado distraído o sin pensar en Jesús?", "¿He comulgado sin guardar el ayuno de una hora antes?"],
-  3: ["¿He comulgado sabiendo que tenía algún pecado mortal?", "¿He callado algún pecado en la confesión por vergüenza?", "¿He comulgado solo para que no me vieran quedarme en el banco?"]
+  1: ["Me enfado con frecuencia."],
+  2: ["Me enfado con frecuencia.", "Cuando me enfado grito y digo palabrotas."],
+  3: ["Me enfado con frecuencia.", "Cuando me enfado grito y digo palabrotas.", "He roto cosas y he sido violento cuando me enfadaba."]
 },
 
 "NO PERDONO": {
   0: [],
-  1: ["¿Me ha costado pedir perdón o perdonar?"],
-  2: ["¿Me he negado a pedir perdón cuando lo he hecho mal?", "¿Me he negado a perdonar a otros?"],
-  3: ["¿Sigo enfadado con alguien desde hace mucho tiempo?", "¿He querido vengarme de alguien?", "¿He deseado que le pasen cosas malas a quien me hizo daño?"]
+  1: ["No pido perdón a quien he hecho daño."],
+  2: ["No pido perdón a quien he hecho daño.", "No hago pronto las paces."],
+  3: ["No pido perdón a quien he hecho daño.", "No perdono enseguida a quien me disgusta, aunque el Señor me perdona a mí.", "No quiero hacer las paces cuando me enfado"]
 },
 
-"MAL EJEMPLO": {
+"RENCOROSO/A": {
   0: [],
-  1: ["¿He dado mal ejemplo a los demás?"],
-  2: ["¿He dado mal ejemplo a mis hermanos pequeños?", "¿He animado a otros a portarse mal?"],
-  3: ["¿He enseñado a otros a decir palabrotas o a hacer cosas malas?", "¿Me he burlado de quien se portaba bien?", "¿He llevado a algún amigo a desobedecer a sus padres?"]
+  1: ["Me cuesta olvidar cuando alguien me hace algo."],
+  2: ["Me guardo el enfado durante mucho tiempo.", "Echo en cara a otros lo que me hicieron."],
+  3: ["No quiero volver a hablar con alguien que me hizo daño.", "He deseado que a quien me molestó le pase algo malo.", "He buscado la manera de vengarme."]
 },
 
-"TRAMPAS": {
+"ORGULLOSO/A": {
   0: [],
-  1: ["¿He hecho trampas?"],
-  2: ["¿He sido tramposo en los juegos en casa o en el colegio?", "¿He sido injusto en los deportes?"],
-  3: ["¿He hecho trampas para ganar aunque otros salieran perdiendo?", "¿He hecho daño a otros jugando sucio?", "¿Me he enfadado o he insultado a otros al perder?"]
+  1: ["Me enfado cuando me dicen las cosas"],
+  2: ["No reconozco mis defectos y me enfado cuando me los dicen.", "Me creo que soy perfecto y no dejo que me corrijan."],
+  3: ["No reconozco mis defectos y me enfado cuando me los dicen.", "He despreciado a otros niños creyéndome más que ellos.", "Digo \"y tú más\" cuando me dicen algo."]
 },
 
-"ESTROPEAR": {
+"QUEJAS": {
   0: [],
-  1: ["¿He tratado mal cosas que no eran mías?"],
-  2: ["¿He maltratado las cosas que no eran mías?", "¿He estropeado cosas del colegio o de la calle?"],
-  3: ["¿He roto algo a propósito?", "¿He roto algo y no he dicho que fui yo?", "¿He pintado o destrozado cosas de otros para hacer gracia?"]
+  1: ["Me quejo mucho"],
+  2: ["Me quejo muchas veces.", "Siempre estoy en plan: Estoy cansado, no me gusta, tengo frío, etc"],
+  3: ["Me quejo muchas veces.", "Siempre estoy en plan: Estoy cansado, no me gusta, tengo frío, etc", "Me olvido de cómo están los demás y solo pienso en mí mismo."]
+},
+
+"IMPUREZA": {
+  0: [],
+  1: ["He visto, hablado o hecho cosas impuras"],
+  2: ["He visto o hecho cosas que no haría delante de mis padres.", "He tenido curiosidad y he mirado o escuchado cosas contra la pureza."],
+  3: ["He visto o he hecho cosas impuras", "He tenido conversaciones impuras que ofenden a Dios.", "He estado pensando pensamientos que van contra la pureza."]
+},
+
+"PEREZA": {
+  0: [],
+  1: ["Soy perezoso en las cosas que no me apetece"],
+  2: ["Dejo sin hacer las cosas que no me apetecen por pereza.", "He hecho los deberes mal, sin prestar atención, sin esforzarme."],
+  3: ["Me distraigo en clase y no presto atención.", "No hago las tareas cuando debo y me dejo llevar por la pereza.", "He sido perezoso al levantarme o al cumplir mis obligaciones."]
 },
 
 "EGOÍSTA": {
   0: [],
-  1: ["¿He sido egoísta?"],
-  2: ["¿Me he negado a compartir mis cosas?", "¿He querido siempre lo mejor para mí?"],
-  3: ["¿He dejado solo a algún compañero que no tenía con quién estar?", "¿He pensado solo en mí sin preocuparme de los demás?", "¿Me he enfadado cuando no se hacía lo que yo quería?"]
+  1: ["He sido egoísta cuando tenía que dejar mis cosas o estar con otros."],
+  2: ["He sido egoísta cuando tenía que dejar mis cosas.", "No estoy con los que no me caen bien aunque estén solos o lo estén pasando mal"],
+  3: ["No doy limosna en la Iglesia ni ayudo a la gente necesitada.", "No estoy con los que no me caen bien aunque estén solos o lo estén pasando mal", "Siempre quiero quedar por encima de los demás."]
+},
+
+"ME LO QUEDO": {
+  0: [],
+  1: ["He cogido cosas que no son mías"],
+  2: ["He cogido cosas que no son mías.", "No devuelvo enseguida las cosas que encuentro y no son mías."],
+  3: ["He robado cosas a mis compañeros o en las tiendas.", "He cogido dinero en casa que no era mío.", "No devuelvo enseguida las cosas que encuentro y no son mías."]
+},
+
+"CAPRICHOSO": {
+  0: [],
+  1: ["Siempre quiero tener más"],
+  2: ["Deseo tener cosas inútiles por puro capricho.", "Me enfado cuando no me dan lo que pido."],
+  3: ["Dedico mucho tiempo a la televisión o a los juegos.", "Gasto demasiado de mi dinero o del dinero de mis padres/abuelos solo en caprichos.", "He comido más de lo necesario."]
+},
+
+"MENTIROSO": {
+  0: [],
+  1: ["He engañado o he dicho mentiras"],
+  2: ["He dicho mentiras a mis padres, profesores o amigos.", "He mentido para quedar bien o para evitar una corrección."],
+  3: ["No digo la verdad y tengo miedo de reconocer mis defectos.", "He mentido para quedar bien o para evitar una corrección.", "Hago trampas en los juegos."]
+},
+
+"ENVIDIOSO": {
+  0: [],
+  1: ["Siento envidia y no hago nada para solucionarlo"],
+  2: ["Cuando siento envidia dejo que me ponga triste y no hago nada.", "Me da tristeza que otros tengan cosas que yo no tengo y me enfado."],
+  3: ["Cuando siento envidia dejo que me ponga triste y no hago nada.", "Me da tristeza que otros tengan cosas que yo no tengo y me enfado.", "A veces siento que no me quieren como a los demás pero no lo digo."]
+},
+
+"CABEZOTA": {
+  0: [],
+  1: ["Quiero llevar la razón y soy cabezota"],
+  2: ["Intento quedar por encima de los demás y llevar siempre la razón.", "Insisto con cabezonería cuando las cosas no son como a mi me gustaría."],
+  3: ["Intento quedar por encima de los demás.", "Quiero llevar siempre la razón y estoy insistiendo hasta que me dan la razón.", "Insisto con cabezonería cuando las cosas no son como a mi me gustaría."]
 }
 };
 
